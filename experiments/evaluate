@@ -17,6 +17,7 @@ for job in "$@";do
     compass|bridge0|bridge1|repeat)
        bin/lab run "$job" "$name" --effort off --endpoint isolated --artifact "$ARTIFACT" --model "$MODEL" > "$log"
        grep -m1 '"correct"' "$log";;
+    warm) python3 -B -m experiments.gateway "$name" smoke > "$log";;
     smoke|preserve|codecheck)
        python3 -B -m experiments.gateway "$name" "$job" > "$log";;
     dev|validation|final|dev-review|validation-review|final-review)

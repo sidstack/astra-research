@@ -42,7 +42,7 @@ def parity(tags):
         a,b=[tag+'-'+t for tag in tags]
         eq=equivalence(a,b);print(a,b,eq)
         assert not eq['changes']
-    for task in ['smoke']:
+    for task in ['warm']:
         u,v=[read(WORK/'smoke'/(tag+'-'+task)/'responses.json') for tag in tags]
         for x,y in zip(u,v,strict=True):
             for k in ['answer','finish','request','server']:assert x[k]==y[k]

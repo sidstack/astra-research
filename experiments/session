@@ -71,7 +71,7 @@ serve 'setsid /opt/radiance/bin/radiance --config /tmp/engine.yaml >/tmp/engine.
 serve 'setsid sh -c '\''p=$(cat /tmp/engine.pid); while kill -0 "$p" 2>/dev/null && ! grep -q "^State:.*Z" /proc/$p/status;do
    cat /sys/class/drm/card*/device/mem_info_vram_used; sleep 1;done'\'' >/tmp/peak.log 2>&1 </dev/null &'
 for i in {1..100};do
-    if curl -qfsS --max-time 3 http://127.0.0.1:28105/health > "$out/health" 2>/dev/null;then
+    if serve 'curl -qfsS --max-time 3 http://127.0.0.1:18105/health' > "$out/health" 2>/dev/null;then
         serve 'cat /tmp/engine.log' > "$out/startup"
         curl -qfsS http://127.0.0.1:28105/v1/models > "$out/models.json"
         grep -qF "$model" "$out/models.json"

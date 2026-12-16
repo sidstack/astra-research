@@ -53,6 +53,7 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
     }
     if(read){
         t.hi++;
+        if(t.mode==3&&fits(a->t,t.n,8192))take(23,h,t.n-1,1,8192,2,a->t[0].data,s);
         /* Only overwrite internal residual activations, never a weight. */
         if(t.mode==6&&t.patch_layer==h){
             if(fits(a->t,t.n,8192))substitute(a->t[0].data,t.n,8192,s);
@@ -67,7 +68,7 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
                 take(22,h,0,t.n,2048,2,a->t[5].data,s);
         }else t.bad++;
         if(fits(a->t,t.n,8192)){
-            if(t.mode==3)take(23,h,t.n-1,1,8192,2,a->t[0].data,s);
+
             if(t.mode==2&&h==t.patch_layer)take(24,h,0,t.n,8192,2,a->t[0].data,s);
         }else t.bad++;
     }
@@ -95,7 +96,9 @@ void capture_step(RadCtx*c,const RadBatch*b,void(*fn)(RadCtx*,const RadBatch*)){
     if((mode==4&&!b->enc)||(mode==5&&b->enc)||(mode==6&&!b->enc)){
         if(!donor(mode==4?2048:mode==5?1152:8192)){t.bad++;t.mode=1;}
     }
-    if(b->enc)take(1,-1,0,4,t.n,4,b->enc_coord,s);
+    if(b->enc){take(1,-1,0,4,t.n,4,b->enc_coord,s);
+        if(mode==2)take(9,-1,0,t.n,1536,2,b->enc_pixels,s);
+    }
     else{
         take(2,-1,0,1,t.n,4,b->token_ids,s);
         take(3,-1,0,1,t.n,4,b->positions,s);
@@ -103,7 +106,7 @@ void capture_step(RadCtx*c,const RadBatch*b,void(*fn)(RadCtx*,const RadBatch*)){
         if(t.mm){
             take(5,-1,0,1,t.mm,4,b->mm_rows,s);
             if(t.mode==4)substitute((void*)b->mm_embd,t.mm,2048,s);
-            if(mode!=3)take(6,-1,0,t.mm,2048,2,b->mm_embd,s);
+            if(mode!=3&&mode<=4)take(6,-1,0,t.mm,2048,2,b->mm_embd,s);
         }
     }
     fn(c,b);

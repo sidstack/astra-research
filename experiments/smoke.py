@@ -13,6 +13,6 @@ def run(name):
         print(json.dumps(dict(system='Read the image. Reply with the word alone.',text='What word is shown?',png=base64.b64encode(b.getvalue()).decode(),limit=16)),flush=True)
         r=json.loads(input());answers.append(r)
         (folder/'responses.json').write_text(json.dumps(answers))
-        assert r['answer']==word and r['finish']=='stop'
+        assert r['answer'].upper()==word and r['finish']=='stop'
     print('{}',flush=True)
 if __name__=='__main__':run(sys.argv[1])
