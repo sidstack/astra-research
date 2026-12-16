@@ -1,0 +1,19 @@
+{
+  "dev": {
+    "plus": [
+      -2,
+      -11.875
+    ],
+    "minus": [
+      -1,
+      -12.829
+    ],
+    "early": [
+      0,
+      -12.099499999999999
+    ]
+  },
+  "best": "early",
+  "validate": false,
+  "advance": false
+}

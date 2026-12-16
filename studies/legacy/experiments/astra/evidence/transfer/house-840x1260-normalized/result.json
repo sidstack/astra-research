@@ -1,0 +1,65 @@
+{
+  "kind": "house",
+  "dim": "840x1260",
+  "unit": "normalized",
+  "initial": "58faab0b255b149997d68dc11c839d9fa9b7329e42626071b2dec4d5c95de275",
+  "exit": 0,
+  "seconds": 4.3220849850040395,
+  "actions": 1,
+  "calls": [
+    {
+      "seconds": 0.5819600079848897,
+      "usage": {
+        "prompt_tokens": 2168,
+        "completion_tokens": 71,
+        "total_tokens": 2239,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    },
+    {
+      "seconds": 0.5458013399911579,
+      "usage": {
+        "prompt_tokens": 2224,
+        "completion_tokens": 65,
+        "total_tokens": 2289,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    },
+    {
+      "seconds": 0.731058995006606,
+      "usage": {
+        "prompt_tokens": 1367,
+        "completion_tokens": 97,
+        "total_tokens": 1464,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    }
+  ],
+  "hit": false,
+  "box": [
+    236,
+    207,
+    603,
+    955
+  ],
+  "precision": 0.40775988286969256,
+  "recall": 0.3526759226296428
+}

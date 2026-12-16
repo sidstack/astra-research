@@ -1,0 +1,47 @@
+   Compiling opendive v0.0.2-dev (/home/siddu/Projects/opendive)
+    Finished `release` profile [optimized] target(s) in 2.31s
+     Running unittests src/main.rs (target/release/build/opendive/aa8e5b422f52e472/out/opendive-aa8e5b422f52e472)
+
+running 29 tests
+test agent::tests::listening_intents ... ignored, requires configured inference endpoint
+test agent::tests::compact_pair_rejects_incomplete_or_invalid_coordinates ... ok
+test agent::tests::check_args ... ok
+test agent::tests::kv_ground_formats ... ok
+test agent::tests::reject_untypable_controls_before_sending_a_partial_prefix ... ok
+test agent::tests::retry_requires_explicit_failure_and_unmet_goal ... ok
+test agent::tests::reject_accidental_repeat_clicks ... ok
+test agent::tests::replace_line_requires_single_line_text ... ok
+test agent::tests::shortcut_and_scroll_validation ... ok
+test agent::tests::strelka_centers_and_rejects_invalid_boxes ... ok
+test codex::strict_preserves_required_fields_and_allows_missing_coordinates ... ok
+test desktop::tests::capture_colors ... ok
+test desktop::tests::shortcuts_validate_whole_sequence ... ok
+test agent::tests::strelka_only_refines_named_clicks ... ok
+test desktop::tests::stop_before_click_and_release_drag ... ok
+test desktop::tests::stale_focus_never_dispatches ... ok
+test gesture::tests::continuous_path_visits_vertices ... ok
+test gesture::tests::aspect_and_bounds ... ok
+test gesture::tests::shape_drag_is_square_on_wide_and_tall_screens ... ok
+test orb::tests::tuck_and_restore ... ok
+test voice::tests::media_does_not_interrupt_or_enter_context ... ok
+test voice::tests::mute_is_a_model_decision ... ok
+test orb::tests::drawer_hit_regions ... ok
+test memory::tests::recall_after_restart_prioritizes_older_relevant_work ... ok
+test orb::tests::unplug_display ... ok
+test runtime::tests::planning_can_finish_while_input_paused_and_stale_focus_is_rejected ... ok
+test runtime::tests::emergency_stop_during_pause_prevents_further_input ... ok
+test runtime::tests::noise_resumes_mid_text_without_retyping ... ok
+test runtime::tests::missing_trail_releases_early_and_notifies_planner ... ok
+
+test result: ok. 28 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running unittests src/speech.rs (target/release/build/opendive/b065606c507536a8/out/opendive_speech-b065606c507536a8)
+
+running 2 tests
+test dictation::tests::endpoint_and_cancel ... ok
+test dictation::tests::preserve_literal_speech_and_filter_noise ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling opendive v0.0.2-dev (/home/siddu/Projects/opendive)
+    Finished `release` profile [optimized] target(s) in 2.93s

@@ -1,0 +1,91 @@
+{
+  "pi": {
+    "file": "Qwen4-35B-A3B-iq4r-v4-pi-fc5d7b65.rad",
+    "created": "rad-convert Dec  5 2026 from pi-swarm/bf16",
+    "bytes": 42733756416,
+    "sha256": "29d86083e2f4a926e2e1cd17e76c97d3f7c8b7bbbf9d796b717af52d34cdd99f",
+    "tensors": 22149,
+    "vocab_section": "e06f6069dc9f1e0a221b62615ab06d519e0e85ae4647ee2ce60e7dcbbdff2245",
+    "template": "b5711e0f73c9cf59136b41727d40c9faa2f746c707f238a18e3e94837268aad1",
+    "strings": "50648833e54cf29e1eb0859053bbf74645befa3b83fd5e28329e2e351bdbfaab",
+    "recipe": "1c97261ec8f52a476a8189447792aefc42a918ec7cd09de4cf5632207fa77392",
+    "position": [
+      "b2057140084c50a033ae75d3bcfef80cf6a681044fc10314bb9233244e9437e6",
+      [
+        2304,
+        1152
+      ],
+      "",
+      "",
+      [
+        5308416
+      ]
+    ]
+  },
+  "base": {
+    "file": "qwen4-35b-a3b-iq4r-v4.rad",
+    "created": "rad-convert Nov 29 2026 from work/hf",
+    "bytes": 42733756416,
+    "sha256": "3e76979973a51a92bbe39a61369cee6d894073d73636d90eeea693e4591f70f5",
+    "tensors": 22149,
+    "vocab_section": "f97aa8259076484e883f3d61e01d5da4cb728526282b551b4511793f823af1b7",
+    "template": "b5711e0f73c9cf59136b41727d40c9faa2f746c707f238a18e3e94837268aad1",
+    "strings": "079eb598d0013ef60eea65639e247a62996de2ae44cb61ff96c8d2e3f635c38e",
+    "recipe": "1c97261ec8f52a476a8189447792aefc42a918ec7cd09de4cf5632207fa77392",
+    "position": [
+      "b2057140084c50a033ae75d3bcfef80cf6a681044fc10314bb9233244e9437e6",
+      [
+        2304,
+        1152
+      ],
+      "",
+      "",
+      [
+        5308416
+      ]
+    ]
+  },
+  "different": [
+    "blk.3.attn_k.weight",
+    "blk.3.attn_output.weight",
+    "blk.3.attn_qg.weight",
+    "blk.3.attn_v.weight",
+    "blk.7.attn_k.weight",
+    "blk.7.attn_output.weight",
+    "blk.7.attn_qg.weight",
+    "blk.7.attn_v.weight",
+    "blk.11.attn_k.weight",
+    "blk.11.attn_output.weight",
+    "blk.11.attn_qg.weight",
+    "blk.11.attn_v.weight",
+    "blk.15.attn_k.weight",
+    "blk.15.attn_output.weight",
+    "blk.15.attn_qg.weight",
+    "blk.15.attn_v.weight",
+    "blk.19.attn_k.weight",
+    "blk.19.attn_output.weight",
+    "blk.19.attn_qg.weight",
+    "blk.19.attn_v.weight",
+    "blk.23.attn_k.weight",
+    "blk.23.attn_output.weight",
+    "blk.23.attn_qg.weight",
+    "blk.23.attn_v.weight",
+    "blk.27.attn_k.weight",
+    "blk.27.attn_output.weight",
+    "blk.27.attn_qg.weight",
+    "blk.27.attn_v.weight",
+    "blk.31.attn_k.weight",
+    "blk.31.attn_output.weight",
+    "blk.31.attn_qg.weight",
+    "blk.31.attn_v.weight",
+    "blk.35.attn_k.weight",
+    "blk.35.attn_output.weight",
+    "blk.35.attn_qg.weight",
+    "blk.35.attn_v.weight",
+    "blk.39.attn_k.weight",
+    "blk.39.attn_output.weight",
+    "blk.39.attn_qg.weight",
+    "blk.39.attn_v.weight"
+  ],
+  "format_differences": []
+}

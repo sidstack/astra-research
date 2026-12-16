@@ -1,0 +1,5 @@
+The screenshot shows a large, symmetric plus sign drawn in blue on the Sketchbook canvas using the active pen. The shape is composed of a continuous outline representing five equal squares, meeting the requirements for symmetry, neatness, and scale.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[400,150],[600,150],[600,363],[812,363],[812,563],[600,563],[600,775],[400,775],[400,563],[188,563],[188,363],[400,363],[400,150]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

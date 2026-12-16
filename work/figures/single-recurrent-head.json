@@ -1,0 +1,5137 @@
+{
+  "sha256": "6a01f285fa33a205fa9b3329f64fdaab400e4f517248de0be6dbe92729d06fe3",
+  "metrics": {
+    "scores": [
+      {
+        "tag": "19-clean-pending-73-state-head",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "3c7ed57628f50ad74d2c40eb969de4fb9f8020bafd4f047de3931e85c2c530eb",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75032,
+        "norm": 0.026831047609448433,
+        "angle": 0.9484624862670898,
+        "delta": 0.009148452430963516,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          1.054512858390808,
+          1.0517075061798096
+        ],
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "full": [
+          2.461787223815918,
+          2.069913864135742
+        ],
+        "align": 0.0368276908993721,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-pending-73-state-orth",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "41f0c6fd360666adc5284ef31e83c10890e3cc31b06750f5e2c2a2ce7b85e157",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75032,
+        "norm": 0.026839224621653557,
+        "angle": 0.9485116600990295,
+        "delta": 0.009143833070993423,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.10879743099212646,
+          0.21067902445793152
+        ],
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "full": [
+          2.461787223815918,
+          2.069913864135742
+        ],
+        "align": -0.005538835655897856,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "19-pending-clean-73-state-head",
+        "case": 19,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "46c37518b8cf40050873d587ad2d87fb26b9599ac579be3933febba6ba6c50ad",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75034,
+        "norm": 0.028824925422668457,
+        "angle": 0.9484624862670898,
+        "delta": 0.009148452430963516,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          1.6231638193130493,
+          1.7223615646362305
+        ],
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "full": [
+          2.5625219345092773,
+          1.9924405813217163
+        ],
+        "align": 0.03961034119129181,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-pending-clean-73-state-orth",
+        "case": 19,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "230d2742cbce043528fecf05c12b99658472bfe0af0f1edebaa62811bb9b955d",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75034,
+        "norm": 0.02881927788257599,
+        "angle": 0.9484573602676392,
+        "delta": 0.009146803990006447,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.14329272508621216,
+          0.32107189297676086
+        ],
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "full": [
+          2.5625219345092773,
+          1.9924405813217163
+        ],
+        "align": 0.005628590006381273,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-wrong-73-state-head",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "5a1917f2220a1dd0ee1f8c5bc607105c20f1195bf4c6bfe02ef6b5919a4bb4ce",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75033,
+        "norm": 0.03116438537836075,
+        "angle": 0.9533687829971313,
+        "delta": 0.009447314776480198,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.8639477491378784,
+          0.7633168697357178
+        ],
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "full": [
+          1.679628610610962,
+          1.1285752058029175
+        ],
+        "align": 0.029133159667253494,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-wrong-73-state-orth",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "cf4504902ba2b537ce768bb11e85fe867b1031d8f6223eaf9f3b933d247253b6",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75033,
+        "norm": 0.03116883523762226,
+        "angle": 0.9533531069755554,
+        "delta": 0.009450540877878666,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.03539891168475151,
+          -0.06165770813822746
+        ],
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "full": [
+          1.679628610610962,
+          1.1285752058029175
+        ],
+        "align": 0.0002693212009035051,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "19-wrong-clean-73-state-head",
+        "case": 19,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "f9928ee871bdabd15e71c1d0982ca9a23cc0ed4494bcd79d90c336dc43d5de4d",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75037,
+        "norm": 0.028824925422668457,
+        "angle": 0.9533687829971313,
+        "delta": 0.009447314776480198,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.9878036975860596,
+          1.0294971466064453
+        ],
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "full": [
+          2.0809476375579834,
+          1.5814695358276367
+        ],
+        "align": 0.03129243850708008,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-wrong-clean-73-state-orth",
+        "case": 19,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "ed1bee1b6ae9ec9d1efb0af000cd3e3117b17dc25f7f26d7c26b24cb41c0ff77",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75037,
+        "norm": 0.028830716386437416,
+        "angle": 0.9534197449684143,
+        "delta": 0.009441922418773174,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          -0.005244683474302292,
+          -0.008292000740766525
+        ],
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "full": [
+          2.0809476375579834,
+          1.5814695358276367
+        ],
+        "align": 0.00045540553401224315,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-pending-77-state-head",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "326d0e308594d2c4c70da4c6c15e6552cce4adc50946fb1cf0bd2b7901dd987d",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79032,
+        "norm": 0.003318697214126587,
+        "angle": 0.8360868096351624,
+        "delta": 0.0020890559535473585,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.8640068769454956,
+          0.8452101945877075
+        ],
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "full": [
+          1.9040369987487793,
+          4.331961154937744
+        ],
+        "align": 0.10589820891618729,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-pending-77-state-orth",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "aec3eec6d9c2db0caa5d53249b859def178d115144e82bc1773f0cb54f3b9562",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79032,
+        "norm": 0.003318801987916231,
+        "angle": 0.8360869884490967,
+        "delta": 0.0020890613086521626,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.20683802664279938,
+          0.08263067901134491
+        ],
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "full": [
+          1.9040369987487793,
+          4.331961154937744
+        ],
+        "align": 0.025441668927669525,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "19-pending-clean-77-state-head",
+        "case": 19,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "07f8192518c3f8a21c75740167621f190df03cc4446f8696aae32ab3e896be2b",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79034,
+        "norm": 0.0037991541903465986,
+        "angle": 0.8360868096351624,
+        "delta": 0.0020890559535473585,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.6947254538536072,
+          0.856514036655426
+        ],
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "full": [
+          1.4632995128631592,
+          3.972809314727783
+        ],
+        "align": 0.10397874563932419,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-pending-clean-77-state-orth",
+        "case": 19,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "704f3d512911e744e441dab437cfddf138774e0c77806238ea9298c933d559ef",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79034,
+        "norm": 0.003798482473939657,
+        "angle": 0.8360785841941833,
+        "delta": 0.00208877632394433,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.5536559224128723,
+          0.7720873355865479
+        ],
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "full": [
+          1.4632995128631592,
+          3.972809314727783
+        ],
+        "align": 0.007120982278138399,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-wrong-77-state-head",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "bd87a96d73e0e9d66bead09c7aaa7a8dfc05cd5995e4a9640c5fd49bdc3209f8",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79033,
+        "norm": 0.0041517275385558605,
+        "angle": 0.7583634257316589,
+        "delta": 0.002783343195915222,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.5659725666046143,
+          0.773960292339325
+        ],
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "full": [
+          1.8677525520324707,
+          4.286145210266113
+        ],
+        "align": 0.15960679948329926,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-wrong-77-state-orth",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "bf2969e7a76eef1780c1af3d1d8caf3047d53840b4e5466a64fbf3d089b9e191",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79033,
+        "norm": 0.0041509815491735935,
+        "angle": 0.7582687735557556,
+        "delta": 0.0027835387736558914,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.19420909881591797,
+          0.8206974267959595
+        ],
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "full": [
+          1.8677525520324707,
+          4.286145210266113
+        ],
+        "align": 0.01233544759452343,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-wrong-clean-77-state-head",
+        "case": 19,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "10a6b9fae9ca074f53047adc84d93db48e56fba37016ecf24b79b9dd3e649c93",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79037,
+        "norm": 0.0037991541903465986,
+        "angle": 0.7583634257316589,
+        "delta": 0.002783343195915222,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.7166382074356079,
+          0.8729262351989746
+        ],
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "full": [
+          0.6107972860336304,
+          3.226196765899658
+        ],
+        "align": 0.1585734337568283,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-wrong-clean-77-state-orth",
+        "case": 19,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "5cb17ddd1e392a202638dcf1341ef94c6a49606bf17784b7b57868bc3d45fc18",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79037,
+        "norm": 0.0037997676990926266,
+        "angle": 0.7584769129753113,
+        "delta": 0.0027828433085232973,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.4271622598171234,
+          0.7282226085662842
+        ],
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "full": [
+          0.6107972860336304,
+          3.226196765899658
+        ],
+        "align": 0.029644005000591278,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-clean-pending-73-state-head",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "7822910e3b4898c41247d947adf70b62b326f2a78ac51dd20ac204fab1139f96",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75042,
+        "norm": 0.02945619449019432,
+        "angle": 0.9232019186019897,
+        "delta": 0.012010342441499233,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          1.9961941242218018,
+          1.788661241531372
+        ],
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "full": [
+          2.6393043994903564,
+          2.1636760234832764
+        ],
+        "align": 0.04483342915773392,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-clean-pending-73-state-orth",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "4047eac0030e3cfabb2211e7cabb121ad34d030e5413d9b569d95d732aa6e45e",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75042,
+        "norm": 0.029450057074427605,
+        "angle": 0.92313152551651,
+        "delta": 0.01201540045440197,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          -0.0062324851751327515,
+          -0.03245370090007782
+        ],
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "full": [
+          2.6393043994903564,
+          2.1636760234832764
+        ],
+        "align": 0.003406017553061247,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-pending-clean-73-state-head",
+        "case": 20,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "bad9111ce6709541927e25476499eb89fb84c40af5b8b73d32506edff59fe324",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75044,
+        "norm": 0.031205914914608,
+        "angle": 0.9232019186019897,
+        "delta": 0.012010342441499233,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          1.8323420286178589,
+          1.7318698167800903
+        ],
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "full": [
+          2.6665492057800293,
+          2.1591222286224365
+        ],
+        "align": 0.05355994403362274,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-pending-clean-73-state-orth",
+        "case": 20,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "e8d2f7fbffea6fdb7448f58c611d670d6dcb08997268366607a2ee6e669d3b23",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75044,
+        "norm": 0.031207937747240067,
+        "angle": 0.9232532978057861,
+        "delta": 0.01200709119439125,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.16671539843082428,
+          0.07542720437049866
+        ],
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "full": [
+          2.6665492057800293,
+          2.1591222286224365
+        ],
+        "align": -0.004490510560572147,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-clean-wrong-73-state-head",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "cadac7f9f5e3ddfc8b32698ec44eb2b1fa474fdd3783d3bc4b9d226884cf0983",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75043,
+        "norm": 0.029058149084448814,
+        "angle": 0.9423926472663879,
+        "delta": 0.010444512590765953,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          1.3923664093017578,
+          1.2273478507995605
+        ],
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "full": [
+          2.018399953842163,
+          1.568693995475769
+        ],
+        "align": 0.04255137965083122,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-clean-wrong-73-state-orth",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "060eafe6b6345f6f33892e176f6fabe395906c92a154b6c2bd4d745e04c52712",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75043,
+        "norm": 0.029066817834973335,
+        "angle": 0.9424245953559875,
+        "delta": 0.010441458784043789,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.21944132447242737,
+          -0.16692635416984558
+        ],
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "full": [
+          2.018399953842163,
+          1.568693995475769
+        ],
+        "align": 0.0035045866388827562,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-wrong-clean-73-state-head",
+        "case": 20,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "4cf248794844349a2d07be59efa89937795f765bab2c5a6cf43e1a3edfb6483b",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75047,
+        "norm": 0.031205914914608,
+        "angle": 0.9423926472663879,
+        "delta": 0.010444512590765953,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          1.8302497863769531,
+          1.7255949974060059
+        ],
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "full": [
+          2.539663791656494,
+          1.684224009513855
+        ],
+        "align": 0.04835886508226395,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-wrong-clean-73-state-orth",
+        "case": 20,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "19902a407b28671f7cce008d9c7cc6ed8ac071d2fe6ed79698ec9866d75750ce",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75047,
+        "norm": 0.031212182715535164,
+        "angle": 0.9423924088478088,
+        "delta": 0.010446831583976746,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.07722364366054535,
+          0.023565620183944702
+        ],
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "full": [
+          2.539663791656494,
+          1.684224009513855
+        ],
+        "align": -0.0019141475204378366,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-clean-pending-77-state-head",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "a8a6e48ee0778b47844c16134dc8ef74145548a537e6bf89e5d88e05b9f8efd8",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79042,
+        "norm": 0.0029362000059336424,
+        "angle": 0.729495644569397,
+        "delta": 0.0025116230826824903,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.5519702434539795,
+          0.6288836002349854
+        ],
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "full": [
+          0.23597246408462524,
+          1.0537171363830566
+        ],
+        "align": 0.15670299530029297,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-clean-pending-77-state-orth",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "56122a04fe13be13ae9c9b5ff84997a4fcca9e27949423cf32c4fbba360a1c85",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79042,
+        "norm": 0.0029367764946073294,
+        "angle": 0.7295700311660767,
+        "delta": 0.0025113685987889767,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.06909431517124176,
+          -0.2642442584037781
+        ],
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "full": [
+          0.23597246408462524,
+          1.0537171363830566
+        ],
+        "align": 0.038675084710121155,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-pending-clean-77-state-head",
+        "case": 20,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "37e9c6f7cc2a557bc3c925e682cd901310caa2f8a468bb0c892899a07f484cf2",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79044,
+        "norm": 0.0036502250004559755,
+        "angle": 0.729495644569397,
+        "delta": 0.0025116230826824903,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.22300709784030914,
+          0.592494010925293
+        ],
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "full": [
+          0.8126389980316162,
+          1.376624584197998
+        ],
+        "align": 0.15448911488056183,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-pending-clean-77-state-orth",
+        "case": 20,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "2b3e8b441b281c5d6ddd3be2a0c57cf8b1eb94b158bfb468413c65fe8302f95a",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79044,
+        "norm": 0.003649839898571372,
+        "angle": 0.729653537273407,
+        "delta": 0.002510717837139964,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          -0.92210853099823,
+          -1.0699275732040405
+        ],
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "full": [
+          0.8126389980316162,
+          1.376624584197998
+        ],
+        "align": 0.0027918063569813967,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-clean-wrong-77-state-head",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "87a931cf767b1ed535ca921a1c88717605281682270132291bafce80de16d739",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79043,
+        "norm": 0.004263298586010933,
+        "angle": 0.8133485317230225,
+        "delta": 0.0024870054330676794,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.6591442823410034,
+          0.8010295629501343
+        ],
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "full": [
+          0.5010446310043335,
+          1.5053635835647583
+        ],
+        "align": 0.11777754873037338,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-clean-wrong-77-state-orth",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "dd1eb9fb3d899e22268f9e0ecb26ea223a77b9f736492f1d60b737bda6bbe5a5",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79043,
+        "norm": 0.004263567738234997,
+        "angle": 0.8131707310676575,
+        "delta": 0.0024882585275918245,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.25250834226608276,
+          -0.12704147398471832
+        ],
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "full": [
+          0.5010446310043335,
+          1.5053635835647583
+        ],
+        "align": -0.003703482449054718,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-wrong-clean-77-state-head",
+        "case": 20,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "940c3f95c8d21fa0e0a596a5ebd4188912d0414f94322c1592022b0ab8b8607f",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79047,
+        "norm": 0.0036502250004559755,
+        "angle": 0.8133485317230225,
+        "delta": 0.0024870054330676794,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.5727993845939636,
+          0.8169083595275879
+        ],
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "full": [
+          1.1324015855789185,
+          1.7818140983581543
+        ],
+        "align": 0.11558761447668076,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-wrong-clean-77-state-orth",
+        "case": 20,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "f4d9e6391ab7763b4dd963809492cdf725f32e9f9d3a5c77f47d1859e02bd2b9",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79047,
+        "norm": 0.003648885292932391,
+        "angle": 0.8131675124168396,
+        "delta": 0.0024880394339561462,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.7704888582229614,
+          0.8815594911575317
+        ],
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "full": [
+          1.1324015855789185,
+          1.7818140983581543
+        ],
+        "align": 0.04006832093000412,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-clean-pending-73-state-head",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "9fde54b5e0b3084c6814070fe2b2a430d56fee4bbbebbf183998cc09ab9edd05",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75052,
+        "norm": 0.027681099250912666,
+        "angle": 0.939555823802948,
+        "delta": 0.013095861300826073,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          1.7684171199798584,
+          1.7077898979187012
+        ],
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "full": [
+          2.375537633895874,
+          2.6340651512145996
+        ],
+        "align": 0.04840444400906563,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "21-clean-pending-73-state-orth",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "b8f6c5fdcd36a3eaaf7ecbccd616f3d1a73cb937183e8d91f5b1f60d9246b70b",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75052,
+        "norm": 0.027678638696670532,
+        "angle": 0.9395707249641418,
+        "delta": 0.013095741160213947,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          -0.012530907988548279,
+          0.07892084121704102
+        ],
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "full": [
+          2.375537633895874,
+          2.6340651512145996
+        ],
+        "align": 0.0019559403881430626,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-pending-clean-73-state-head",
+        "case": 21,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "8bbe769db991d0ca25cbddd73abfe21c533594c41854c053b338fcebde27d84b",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75054,
+        "norm": 0.03504514694213867,
+        "angle": 0.939555823802948,
+        "delta": 0.013095861300826073,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          1.669030785560608,
+          1.65791916847229
+        ],
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "full": [
+          1.5320408344268799,
+          1.7009789943695068
+        ],
+        "align": 0.052381210029125214,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "21-pending-clean-73-state-orth",
+        "case": 21,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "49e84264bbf9edcaa2840faa01f82cbec68693630c4308e03bc72d350c0fd808",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75054,
+        "norm": 0.03503558412194252,
+        "angle": 0.9394686818122864,
+        "delta": 0.013095719739794731,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          -0.31801122426986694,
+          -0.16448211669921875
+        ],
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "full": [
+          1.5320408344268799,
+          1.7009789943695068
+        ],
+        "align": 0.007069889921694994,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "21-clean-wrong-73-state-head",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "bd9bb2b46d18e52d6bd1445843d9161746bb045ab686c5d75254d450cde52492",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75053,
+        "norm": 0.03013104386627674,
+        "angle": 0.9369754791259766,
+        "delta": 0.012539923191070557,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          1.9606029987335205,
+          1.982045292854309
+        ],
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "full": [
+          1.7982460260391235,
+          2.089189052581787
+        ],
+        "align": 0.049806397408246994,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-clean-wrong-73-state-orth",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "76748fe19e5453776e5f8c6b150194c34162f1ae4ab46b7ccf06ce61756dadf6",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75053,
+        "norm": 0.03012772649526596,
+        "angle": 0.9368977546691895,
+        "delta": 0.012547173537313938,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.08434045314788818,
+          -0.09715430438518524
+        ],
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "full": [
+          1.7982460260391235,
+          2.089189052581787
+        ],
+        "align": 0.009206067770719528,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-wrong-clean-73-state-head",
+        "case": 21,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "97c34284196d55043f0f825a0d8d1af8f2e50bfe4703c2f2ad220245697d892b",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75057,
+        "norm": 0.03504514694213867,
+        "angle": 0.9369754791259766,
+        "delta": 0.012539923191070557,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          2.078392505645752,
+          1.944948673248291
+        ],
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "full": [
+          1.7993531227111816,
+          1.8306729793548584
+        ],
+        "align": 0.05179353803396225,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-wrong-clean-73-state-orth",
+        "case": 21,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "2db9b2f101dfad092a7cbfa6f94b669ca9b07ac7d1e6c4f88b48414434d53dd6",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75057,
+        "norm": 0.03503057360649109,
+        "angle": 0.9370161890983582,
+        "delta": 0.012528570368885994,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.22177885472774506,
+          0.17399948835372925
+        ],
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "full": [
+          1.7993531227111816,
+          1.8306729793548584
+        ],
+        "align": 0.007666708901524544,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-clean-pending-77-state-head",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "ae888f450e23558f2dd50b8d82365ca8d8498f94dfbc08d9c2abe1d39bd50af0",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79052,
+        "norm": 0.0036797435022890568,
+        "angle": 0.7444578409194946,
+        "delta": 0.0028902096673846245,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.3298352062702179,
+          0.8592063784599304
+        ],
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "full": [
+          1.8153493404388428,
+          3.065546989440918
+        ],
+        "align": 0.1531168669462204,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-clean-pending-77-state-orth",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "334c6fae2fac26f69977409e989a43d768f831040d02f42a0b968517d9e14b44",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79052,
+        "norm": 0.0036790964659303427,
+        "angle": 0.7443880438804626,
+        "delta": 0.0028904753271490335,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.21456971764564514,
+          -0.007757917046546936
+        ],
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "full": [
+          1.8153493404388428,
+          3.065546989440918
+        ],
+        "align": 0.03262939304113388,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "21-pending-clean-77-state-head",
+        "case": 21,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "1f5060526a834ebbf9c6240267f9207db9e7aac3b2e320aa2e1fa61b141ed9d4",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79054,
+        "norm": 0.004261646419763565,
+        "angle": 0.7444578409194946,
+        "delta": 0.0028902096673846245,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.2839203476905823,
+          0.9043828248977661
+        ],
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "full": [
+          2.0367484092712402,
+          3.4157843589782715
+        ],
+        "align": 0.1535823494195938,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-pending-clean-77-state-orth",
+        "case": 21,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b32ceed22711f7105954baacb0eb3da53bf701c78e456f747d1fb3666ad2627d",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79054,
+        "norm": 0.004259341862052679,
+        "angle": 0.7444355487823486,
+        "delta": 0.002889118157327175,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          -0.2895737588405609,
+          0.09096543490886688
+        ],
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "full": [
+          2.0367484092712402,
+          3.4157843589782715
+        ],
+        "align": 0.0015104975318536162,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "21-clean-wrong-77-state-head",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "a5df2ba98d64cd53e54161e154deac9cee76ccbadc816a659c135934c309102c",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79053,
+        "norm": 0.003822028636932373,
+        "angle": 0.6930097937583923,
+        "delta": 0.003192781936377287,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.5086445212364197,
+          -0.12465894222259521
+        ],
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "full": [
+          -0.1263645887374878,
+          0.9326012134552002
+        ],
+        "align": 0.16122756898403168,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-clean-wrong-77-state-orth",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "a41e700b9630662e7eae229dbd8158777ef97fc754460d42cadbcbd43160437d",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79053,
+        "norm": 0.0038219355046749115,
+        "angle": 0.6929607391357422,
+        "delta": 0.003193006617948413,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.10141310095787048,
+          0.11401155591011047
+        ],
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "full": [
+          -0.1263645887374878,
+          0.9326012134552002
+        ],
+        "align": 0.04084143042564392,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-wrong-clean-77-state-head",
+        "case": 21,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "d7411ae4ceb2616cc922078fb75210501d08b3b354b55b674d82369671990ec7",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79057,
+        "norm": 0.004261646419763565,
+        "angle": 0.6930097937583923,
+        "delta": 0.003192781936377287,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          -0.6379544734954834,
+          -0.13086700439453125
+        ],
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "full": [
+          -0.3170735538005829,
+          -0.09097787737846375
+        ],
+        "align": 0.16132792830467224,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-wrong-clean-77-state-orth",
+        "case": 21,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "65a76ea62392602e9c1637248991f087e58190de674d23db3149e1d85535153f",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79057,
+        "norm": 0.004262037109583616,
+        "angle": 0.6930264234542847,
+        "delta": 0.0031928943935781717,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.2938392758369446,
+          0.669357419013977
+        ],
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "full": [
+          -0.3170735538005829,
+          -0.09097787737846375
+        ],
+        "align": 0.01352603267878294,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-pending-73-state-head",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "ca43adeb2dec1c7fc1cc2fce5250151a29f48e33da75d2a498ac97b1a312263a",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75062,
+        "norm": 0.028614481911063194,
+        "angle": 0.9377362132072449,
+        "delta": 0.012061197310686111,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.8138079643249512,
+          0.9088149070739746
+        ],
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "full": [
+          1.4224863052368164,
+          1.2828255891799927
+        ],
+        "align": 0.040675800293684006,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-pending-73-state-orth",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "7724a80007225c642278c82cbfa0d41d8af75dff6ba6d42f297fad091f875b30",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75062,
+        "norm": 0.028617702424526215,
+        "angle": 0.937802791595459,
+        "delta": 0.012055088765919209,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          -0.008002243936061859,
+          0.010993324220180511
+        ],
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "full": [
+          1.4224863052368164,
+          1.2828255891799927
+        ],
+        "align": 0.0015462558949366212,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-pending-clean-73-state-head",
+        "case": 22,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "f472f6604eba3b8badd3ca77d6ddae240f58467d000bcfe817edc58a3d81fd5a",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75064,
+        "norm": 0.033665478229522705,
+        "angle": 0.9377362132072449,
+        "delta": 0.012061197310686111,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          1.5625269412994385,
+          1.4080394506454468
+        ],
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "full": [
+          2.276499032974243,
+          2.280363082885742
+        ],
+        "align": 0.04199885576963425,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-pending-clean-73-state-orth",
+        "case": 22,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "39dfece9ac2326974bbaa5d10d1e5e4b7527029887f161099d6dc0af0fb289c1",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75064,
+        "norm": 0.03365660831332207,
+        "angle": 0.9376729726791382,
+        "delta": 0.012061228044331074,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.44575923681259155,
+          0.3307545483112335
+        ],
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "full": [
+          2.276499032974243,
+          2.280363082885742
+        ],
+        "align": 0.005755114369094372,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-wrong-73-state-head",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "01a519c41d4dea7145d6932805db8164eafb660462ad8b0ba57c9351c70b5d3c",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75063,
+        "norm": 0.027769621461629868,
+        "angle": 0.9600214958190918,
+        "delta": 0.010464755818247795,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.8432368040084839,
+          0.7966442108154297
+        ],
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "full": [
+          1.6668727397918701,
+          1.7259808778762817
+        ],
+        "align": 0.021277276799082756,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-wrong-73-state-orth",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "215f1d3e28eb32bb2efe743e9af844b4dcbd463334c269839aef31ebeb3a8bcf",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75063,
+        "norm": 0.02777150087058544,
+        "angle": 0.9600158929824829,
+        "delta": 0.010464440099895,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.09668707102537155,
+          0.042109839618206024
+        ],
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "full": [
+          1.6668727397918701,
+          1.7259808778762817
+        ],
+        "align": 0.002195360604673624,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-wrong-clean-73-state-head",
+        "case": 22,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "844372c49fd9e8ffac265ce9c0a9da63fa3fe3559f71bb433fdf6c0f8cafb221",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75067,
+        "norm": 0.033665478229522705,
+        "angle": 0.9600214958190918,
+        "delta": 0.010464755818247795,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          1.602003574371338,
+          1.4590650796890259
+        ],
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "full": [
+          3.085996150970459,
+          2.853790521621704
+        ],
+        "align": 0.024488072842359543,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-wrong-clean-73-state-orth",
+        "case": 22,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "51efb8bc481d20cc52d729de429b6ddcc805082211d842edeea2404939db7f27",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75067,
+        "norm": 0.0336650013923645,
+        "angle": 0.9599580764770508,
+        "delta": 0.010470101609826088,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.24148280918598175,
+          0.16407448053359985
+        ],
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "full": [
+          3.085996150970459,
+          2.853790521621704
+        ],
+        "align": -0.003686073236167431,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "22-clean-pending-77-state-head",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "4376d12337cd72f20408f22ee22fc13437fa5db22b694426b7276a9152790c60",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79062,
+        "norm": 0.004268839955329895,
+        "angle": 0.8196984529495239,
+        "delta": 0.0025054309517145157,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.8859873414039612,
+          1.1873712539672852
+        ],
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "full": [
+          0.709358274936676,
+          0.9864278435707092
+        ],
+        "align": 0.16486114263534546,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-pending-77-state-orth",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "33ac641ea746263defef867008d377f814cbb27e4c94bad10994090ff75264ff",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79062,
+        "norm": 0.00426896708086133,
+        "angle": 0.8197199702262878,
+        "delta": 0.002505416749045253,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.37246519327163696,
+          0.6190770268440247
+        ],
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "full": [
+          0.709358274936676,
+          0.9864278435707092
+        ],
+        "align": 0.016465671360492706,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-pending-clean-77-state-head",
+        "case": 22,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "1b71a6e167bc6d12c4c970ea05362df23a8abf9d666ed25ad75266d4820cfa70",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79064,
+        "norm": 0.0029529735911637545,
+        "angle": 0.8196984529495239,
+        "delta": 0.0025054309517145157,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.8922322392463684,
+          1.1309726238250732
+        ],
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "full": [
+          -0.03817671537399292,
+          0.578730046749115
+        ],
+        "align": 0.16884323954582214,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-pending-clean-77-state-orth",
+        "case": 22,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "36ad6912e60465135b4e71487bf888bb17468234d2e62be31a9190ae6e06f5a5",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79064,
+        "norm": 0.0029536141082644463,
+        "angle": 0.8197851181030273,
+        "delta": 0.0025048553943634033,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          -0.21246515214443207,
+          -0.06761756539344788
+        ],
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "full": [
+          -0.03817671537399292,
+          0.578730046749115
+        ],
+        "align": 0.10181435942649841,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-wrong-77-state-head",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "03143d72cee97fc624a689945e515924028609d26e257a8b130880e67231dcf6",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79063,
+        "norm": 0.004140609409660101,
+        "angle": 0.7636671662330627,
+        "delta": 0.0026813833974301815,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          1.6982611417770386,
+          2.1216132640838623
+        ],
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "full": [
+          2.4084010124206543,
+          3.0016462802886963
+        ],
+        "align": 0.18974310159683228,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-wrong-77-state-orth",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "3d63d0ce2fa972ce8aeb01614754d3f0d56bcf9051046df5b2f7ed3c3cde62e5",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79063,
+        "norm": 0.004140823148190975,
+        "angle": 0.7636137008666992,
+        "delta": 0.0026817771140486,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.22609840333461761,
+          0.1405332088470459
+        ],
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "full": [
+          2.4084010124206543,
+          3.0016462802886963
+        ],
+        "align": -0.007856588810682297,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-wrong-clean-77-state-head",
+        "case": 22,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "ea56c131744130a191cd8ba6e9f32946a3ca086151dfed888b5192cb92265dc7",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79067,
+        "norm": 0.0029529735911637545,
+        "angle": 0.7636671662330627,
+        "delta": 0.0026813833974301815,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          1.7646915912628174,
+          2.225557327270508
+        ],
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "full": [
+          2.1331090927124023,
+          3.391756534576416
+        ],
+        "align": 0.19042149186134338,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-wrong-clean-77-state-orth",
+        "case": 22,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "a862fe1936b47626f4a8f588cb79c42af33a209228514baffb25fce2b10a497f",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79067,
+        "norm": 0.0029515554197132587,
+        "angle": 0.7635266780853271,
+        "delta": 0.0026821342762559652,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          -0.04749608039855957,
+          0.0791807472705841
+        ],
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "full": [
+          2.1331090927124023,
+          3.391756534576416
+        ],
+        "align": 0.08191634714603424,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-pending-73-state-head",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "2716662373515a3b5d8806fc1cce43084772c7dce7bb74f5d8ed6243c10e870c",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 74962,
+        "norm": 0.029145443812012672,
+        "angle": 0.9789334535598755,
+        "delta": 0.005999635439366102,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.1509145200252533,
+          0.14162811636924744
+        ],
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "full": [
+          1.449242353439331,
+          1.0005146265029907
+        ],
+        "align": 0.029305078089237213,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-pending-73-state-orth",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "e988b57903020eb1a274b88335cd40dd0678b5228d63d2cc3dcbca5eeb84319b",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 74962,
+        "norm": 0.02916109561920166,
+        "angle": 0.978949785232544,
+        "delta": 0.005998547654598951,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          -0.20972546935081482,
+          -0.2625032365322113
+        ],
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "full": [
+          1.449242353439331,
+          1.0005146265029907
+        ],
+        "align": 0.0012821803102269769,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-pending-clean-73-state-head",
+        "case": 12,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "e170a3d9865c1066284ea004513e544511ccd9db61cc7cb50d57edfb1c82f0e7",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 74964,
+        "norm": 0.029294587671756744,
+        "angle": 0.9789334535598755,
+        "delta": 0.005999635439366102,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.170558899641037,
+          0.17402641475200653
+        ],
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "full": [
+          1.2962851524353027,
+          1.2772881984710693
+        ],
+        "align": 0.029280444607138634,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-pending-clean-73-state-orth",
+        "case": 12,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "6f375aee2d3d94cdd580a7f4ae57c5f40e1000ce6b65786436387ffe516a2976",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 74964,
+        "norm": 0.029303807765245438,
+        "angle": 0.978937566280365,
+        "delta": 0.006000231020152569,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.05969632416963577,
+          -0.050058625638484955
+        ],
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "full": [
+          1.2962851524353027,
+          1.2772881984710693
+        ],
+        "align": 0.0012574184220284224,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-wrong-73-state-head",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "83821983178d54a7daa5abb1205ccfa0b6c80402ba5b6e0ddaeb7127ea92bf5a",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 74963,
+        "norm": 0.027858493849635124,
+        "angle": 0.9725385904312134,
+        "delta": 0.00684727868065238,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.43539631366729736,
+          0.4098557233810425
+        ],
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "full": [
+          1.7585244178771973,
+          1.2522010803222656
+        ],
+        "align": 0.03412976115942001,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-wrong-73-state-orth",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "6f5def424494571d656797786cce215adf9137417fd27c6aa7bda2809006bd10",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 74963,
+        "norm": 0.027859307825565338,
+        "angle": 0.9725335240364075,
+        "delta": 0.006847800221294165,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.15788684785366058,
+          -0.6629843711853027
+        ],
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "full": [
+          1.7585244178771973,
+          1.2522010803222656
+        ],
+        "align": 0.0032375487498939037,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-wrong-clean-73-state-head",
+        "case": 12,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "09ebd3a892f22e9c112cd11fe0f01e99f18faa18bd300decfe057b043df81cff",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 74967,
+        "norm": 0.029294587671756744,
+        "angle": 0.9725385904312134,
+        "delta": 0.00684727868065238,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.7970216274261475,
+          0.4930284023284912
+        ],
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "full": [
+          2.5642824172973633,
+          3.0286946296691895
+        ],
+        "align": 0.03185366466641426,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "12-wrong-clean-73-state-orth",
+        "case": 12,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "163886720430421b40a4d60d02f0dc6952f3b013cfbb61e5ad3473303476cabd",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 74967,
+        "norm": 0.02929818071424961,
+        "angle": 0.9725497961044312,
+        "delta": 0.006847091484814882,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.16227197647094727,
+          0.05009845644235611
+        ],
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "full": [
+          2.5642824172973633,
+          3.0286946296691895
+        ],
+        "align": 3.498289515846409e-05,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "12-clean-pending-77-state-head",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "740bffd57f2cf2717e37d12cc227df94e1041d429ab78fde4fa754da721791da",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 78962,
+        "norm": 0.0033191938418895006,
+        "angle": 0.8491620421409607,
+        "delta": 0.001990855671465397,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          -0.22466494143009186,
+          -0.6568511724472046
+        ],
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "full": [
+          -0.12498480081558228,
+          -0.6858068704605103
+        ],
+        "align": 0.1341874897480011,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-pending-77-state-orth",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "8aa91acaa7d614162d5e89e1addb51020748db0f1520f3d79fe86ce616e85a51",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 78962,
+        "norm": 0.003319258103147149,
+        "angle": 0.8490674495697021,
+        "delta": 0.0019914531148970127,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          -0.490613728761673,
+          -1.1379890441894531
+        ],
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "full": [
+          -0.12498480081558228,
+          -0.6858068704605103
+        ],
+        "align": 0.03062955103814602,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-pending-clean-77-state-head",
+        "case": 12,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "22d69bd5e53334d1ad93606debd8f8d0c3b26423e8781f588386ec5bb76b88e4",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 78964,
+        "norm": 0.003762244014069438,
+        "angle": 0.8491620421409607,
+        "delta": 0.001990855671465397,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          -0.031277358531951904,
+          0.10945897549390793
+        ],
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "full": [
+          -0.8145230412483215,
+          -0.9434740543365479
+        ],
+        "align": 0.134315624833107,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-pending-clean-77-state-orth",
+        "case": 12,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "f3a6926163bf95e568b827f862c9ab27a8f594c6295672ed1e2e739999f09cf4",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 78964,
+        "norm": 0.003761590924113989,
+        "angle": 0.8492467403411865,
+        "delta": 0.0019900144543498755,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.12187695503234863,
+          0.21599990129470825
+        ],
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "full": [
+          -0.8145230412483215,
+          -0.9434740543365479
+        ],
+        "align": 0.009632045403122902,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-wrong-77-state-head",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "fc52310d5567f3a3039e76e15ba7dbdbba79008cf8d3c167d8761b73a2995d5d",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 78963,
+        "norm": 0.003228061366826296,
+        "angle": 0.8524074554443359,
+        "delta": 0.0019673083443194628,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.05506616830825806,
+          -0.5050736665725708
+        ],
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "full": [
+          1.3903703689575195,
+          0.7563687562942505
+        ],
+        "align": 0.13953474164009094,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-wrong-77-state-orth",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "0b330e5f9635ae5c535b5d279d65a3d827fc9ee23e29c78662642327eabfa558",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 78963,
+        "norm": 0.0032292986288666725,
+        "angle": 0.8523826003074646,
+        "delta": 0.00196747574955225,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.40147456526756287,
+          -1.007014274597168
+        ],
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "full": [
+          1.3903703689575195,
+          0.7563687562942505
+        ],
+        "align": 0.02696162462234497,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-wrong-clean-77-state-head",
+        "case": 12,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "d45b86b77367f3dbc6750b584a24ada3b81a98160747d05302f226b8b0d55073",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 78967,
+        "norm": 0.003762244014069438,
+        "angle": 0.8524074554443359,
+        "delta": 0.0019673083443194628,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.3852790594100952,
+          0.5717251300811768
+        ],
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "full": [
+          1.270312786102295,
+          2.184042453765869
+        ],
+        "align": 0.14102372527122498,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-wrong-clean-77-state-orth",
+        "case": 12,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "cd18eb91acce004b5941bd5c946921b723068da9e13eacd47adb2bf91e08c487",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 78967,
+        "norm": 0.0037617438938468695,
+        "angle": 0.8524875640869141,
+        "delta": 0.0019665572326630354,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.36281368136405945,
+          -0.05760461091995239
+        ],
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "full": [
+          1.270312786102295,
+          2.184042453765869
+        ],
+        "align": -0.005700369365513325,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-pending-73-state-head",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "04ac0b04ca9c9e754fdd93fa89e7064feb89654b3dbda62a5f4ed240836b5682",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 74972,
+        "norm": 0.02844351716339588,
+        "angle": 0.9735722541809082,
+        "delta": 0.007433147169649601,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.29050180315971375,
+          -0.05253441631793976
+        ],
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "full": [
+          1.3399118185043335,
+          0.5334314107894897
+        ],
+        "align": 0.02848358079791069,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-pending-73-state-orth",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "c1e74a35517445723dff4d5afbf7f32985032742d6c94290a35c80a36216bb6c",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 74972,
+        "norm": 0.028452681377530098,
+        "angle": 0.9736484885215759,
+        "delta": 0.007421489339321852,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          -0.2705950140953064,
+          -0.20583662390708923
+        ],
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "full": [
+          1.3399118185043335,
+          0.5334314107894897
+        ],
+        "align": -0.003226986387744546,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-pending-clean-73-state-head",
+        "case": 13,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "59e151d94c4b5345d26e005ca35fe452b13169c6768e7972c131e794e2bb8967",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 74974,
+        "norm": 0.03130495920777321,
+        "angle": 0.9735722541809082,
+        "delta": 0.007433147169649601,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.6363546252250671,
+          0.567553699016571
+        ],
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "full": [
+          2.0564489364624023,
+          1.4065971374511719
+        ],
+        "align": 0.02838212437927723,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-pending-clean-73-state-orth",
+        "case": 13,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "e409e07a8a2535fb0a958a1136226680bf23b7fc98034ca86326bed63fa79239",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 74974,
+        "norm": 0.03131377696990967,
+        "angle": 0.9735503196716309,
+        "delta": 0.007440062239766121,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.13230694830417633,
+          0.1676062047481537
+        ],
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "full": [
+          2.0564489364624023,
+          1.4065971374511719
+        ],
+        "align": -0.005169381853193045,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-wrong-73-state-head",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "53261f6d9a5bc321093686dcda765d108174eb35bdedfe82c7581b850dd553cc",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 74973,
+        "norm": 0.027201617136597633,
+        "angle": 0.9557728171348572,
+        "delta": 0.009600006975233555,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.6414018273353577,
+          0.2182832807302475
+        ],
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "full": [
+          2.186236619949341,
+          1.2566229104995728
+        ],
+        "align": 0.0277728158980608,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-wrong-73-state-orth",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "639dbaaf4762fa8b25459fbe6ca062f05dadb2bf83cfb5eaf9271efa3d0bcbb4",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 74973,
+        "norm": 0.027206936851143837,
+        "angle": 0.9557963013648987,
+        "delta": 0.009596426039934158,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.11622277647256851,
+          0.3573501706123352
+        ],
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "full": [
+          2.186236619949341,
+          1.2566229104995728
+        ],
+        "align": 0.0033260358031839132,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-wrong-clean-73-state-head",
+        "case": 13,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "f6fdb94abcb860976a6cb6564fc7c39544b242b806c29287084e68266951466d",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 74977,
+        "norm": 0.03130495920777321,
+        "angle": 0.9557728171348572,
+        "delta": 0.009600006975233555,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          1.2545273303985596,
+          1.1692023277282715
+        ],
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "full": [
+          1.861903429031372,
+          2.090855598449707
+        ],
+        "align": 0.030474483966827393,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-wrong-clean-73-state-orth",
+        "case": 13,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "ef537f3ba9c08fb3ac904551f2ed13fd25f61d813c9e90dc4cc1fead6d43e734",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 74977,
+        "norm": 0.031315334141254425,
+        "angle": 0.9557508826255798,
+        "delta": 0.009607698768377304,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          -0.3204856812953949,
+          -0.36511075496673584
+        ],
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "full": [
+          1.861903429031372,
+          2.090855598449707
+        ],
+        "align": 0.0005925431032665074,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-pending-77-state-head",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "45fcc2e3f4eaaaa446d655dc99400fe126c96cab037c98c909f1eadd38137ce6",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 78972,
+        "norm": 0.0036520177964121103,
+        "angle": 0.8355920910835266,
+        "delta": 0.002019003964960575,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.5899009108543396,
+          0.9152719974517822
+        ],
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "full": [
+          0.6616387367248535,
+          1.1352322101593018
+        ],
+        "align": 0.14178529381752014,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-pending-77-state-orth",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "fda6c42b7bf58e29222034d234f7a33d27809d54a55891d16d7d0ae93ef76011",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 78972,
+        "norm": 0.003651890903711319,
+        "angle": 0.8355922698974609,
+        "delta": 0.0020189457572996616,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          1.116147518157959,
+          0.9940435886383057
+        ],
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "full": [
+          0.6616387367248535,
+          1.1352322101593018
+        ],
+        "align": 0.01219672616571188,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-pending-clean-77-state-head",
+        "case": 13,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "833c1a1640c22f1c00d3328398e6097a525d0b0191f50ca428d1d8baabe38165",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 78974,
+        "norm": 0.003278292017057538,
+        "angle": 0.8355920910835266,
+        "delta": 0.002019003964960575,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.5257085561752319,
+          0.8725336194038391
+        ],
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "full": [
+          0.3848299980163574,
+          2.603984832763672
+        ],
+        "align": 0.14306524395942688,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "13-pending-clean-77-state-orth",
+        "case": 13,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "ea136e92f4c6fee0471e0f31a9a0b526a647a44b0e904d04187998598f6cec56",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 78974,
+        "norm": 0.0032783972565084696,
+        "angle": 0.8356196284294128,
+        "delta": 0.0020188530907034874,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.04416930675506592,
+          -0.04026779532432556
+        ],
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "full": [
+          0.3848299980163574,
+          2.603984832763672
+        ],
+        "align": 0.033102214336395264,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-wrong-77-state-head",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "26a2bc71cfb853ebb1ba8c7742cd465b173086cf7c421455f31b1117e199ee17",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 78973,
+        "norm": 0.0049949218519032,
+        "angle": 0.7771406173706055,
+        "delta": 0.00320083973929286,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          1.6091639995574951,
+          1.8296455144882202
+        ],
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "full": [
+          7.006129264831543,
+          4.860395431518555
+        ],
+        "align": 0.1774095594882965,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-wrong-77-state-orth",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "1700350c3708b215ce50fcabfbe4227c0fed74aa6c00543adcc07bb01e3295d0",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 78973,
+        "norm": 0.004994139540940523,
+        "angle": 0.7772339582443237,
+        "delta": 0.0031997645273804665,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.6849281787872314,
+          -0.9088859558105469
+        ],
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "full": [
+          7.006129264831543,
+          4.860395431518555
+        ],
+        "align": 0.005083663854748011,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-wrong-clean-77-state-head",
+        "case": 13,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "8ea889d334c32601fe8cafc01858ba805524ce0197881b8f2ebe5feb0025fe89",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 78977,
+        "norm": 0.003278292017057538,
+        "angle": 0.7771406173706055,
+        "delta": 0.00320083973929286,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          1.189252495765686,
+          1.5682835578918457
+        ],
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "full": [
+          5.473465919494629,
+          5.837182998657227
+        ],
+        "align": 0.18213742971420288,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-wrong-clean-77-state-orth",
+        "case": 13,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "79e7434c356f7bf8730da83afa111fd1a8878098d4b612016fd656bf7bf0e97b",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 78977,
+        "norm": 0.003278696909546852,
+        "angle": 0.7772852182388306,
+        "delta": 0.003200023900717497,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.9492492079734802,
+          1.1140151023864746
+        ],
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "full": [
+          5.473465919494629,
+          5.837182998657227
+        ],
+        "align": 0.10610706359148026,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-clean-pending-73-state-head",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "d8780fd316706acdaa3b6cceb54e5fc11cfc84d94e52613ce843ad046b4dbcbd",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75002,
+        "norm": 0.032230932265520096,
+        "angle": 0.9773710370063782,
+        "delta": 0.006822361145168543,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.3875945508480072,
+          0.42044347524642944
+        ],
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "full": [
+          1.4905595779418945,
+          0.82101970911026
+        ],
+        "align": 0.02553626149892807,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-clean-pending-73-state-orth",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "47e89bbb62471ad275527d592d018f406690ad90ccac66179b60556134f68a20",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75002,
+        "norm": 0.03222385048866272,
+        "angle": 0.9773444533348083,
+        "delta": 0.0068245455622673035,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.18150100111961365,
+          -0.06330467760562897
+        ],
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "full": [
+          1.4905595779418945,
+          0.82101970911026
+        ],
+        "align": 0.004387899301946163,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-pending-clean-73-state-head",
+        "case": 16,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "8cce3cf4e61841c659d848827722bfdf91d900ffae73c19774ff9f450bd1c19a",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75004,
+        "norm": 0.03125416487455368,
+        "angle": 0.9773710370063782,
+        "delta": 0.006822361145168543,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.5661427974700928,
+          0.5585657358169556
+        ],
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "full": [
+          1.9352507591247559,
+          1.5378427505493164
+        ],
+        "align": 0.025619270280003548,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-pending-clean-73-state-orth",
+        "case": 16,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "0ec4d8407eb4c6ee1df1c5dbfb66861559963e4a088a46b383decb4acd468423",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75004,
+        "norm": 0.03124229796230793,
+        "angle": 0.9773417711257935,
+        "delta": 0.006827121134847403,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          -0.12029972672462463,
+          -0.05398792773485184
+        ],
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "full": [
+          1.9352507591247559,
+          1.5378427505493164
+        ],
+        "align": 0.0005500069819390774,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-clean-wrong-73-state-head",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "db7114fd7e9f9c32826cee17cd7174bc486d0f6e608c9e67cca7193ed69a0785",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75003,
+        "norm": 0.0290948785841465,
+        "angle": 0.9383705854415894,
+        "delta": 0.010804920457303524,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          1.2597861289978027,
+          1.1067783832550049
+        ],
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "full": [
+          3.0508346557617188,
+          2.432377815246582
+        ],
+        "align": 0.048878397792577744,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-clean-wrong-73-state-orth",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "f5d6f4fd10d5f4f8f494aaeb1c9c5827b87109b0de4e359ec5c85ad0fbbbb924",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75003,
+        "norm": 0.029093874618411064,
+        "angle": 0.9383412599563599,
+        "delta": 0.010807408951222897,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.2191416621208191,
+          -0.28232458233833313
+        ],
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "full": [
+          3.0508346557617188,
+          2.432377815246582
+        ],
+        "align": 0.0038731496315449476,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-wrong-clean-73-state-head",
+        "case": 16,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "29085b6860867fc37330cd23c584213857939a6c0ce4b7be5984986ff3966451",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75007,
+        "norm": 0.03125416487455368,
+        "angle": 0.9383705854415894,
+        "delta": 0.010804920457303524,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          1.9509340524673462,
+          2.3610341548919678
+        ],
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "full": [
+          4.488354206085205,
+          3.64066743850708
+        ],
+        "align": 0.056083641946315765,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-wrong-clean-73-state-orth",
+        "case": 16,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "097ffc5a6a40c1d4750f8ebfefef85ddba84a2fd28ac387e15f5edc6b3386440",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75007,
+        "norm": 0.03126274049282074,
+        "angle": 0.9384028315544128,
+        "delta": 0.010805347003042698,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          -0.10043530911207199,
+          -0.2588856816291809
+        ],
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "full": [
+          4.488354206085205,
+          3.64066743850708
+        ],
+        "align": 0.005492995493113995,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-clean-pending-77-state-head",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "cedeaee21c191ffd3d5870ef6ac9e7528403f4aa9f1511aa4c7e1eb2ebb7cb89",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79002,
+        "norm": 0.0037712757475674152,
+        "angle": 0.8018718957901001,
+        "delta": 0.002329491777345538,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.6831673383712769,
+          0.5505186915397644
+        ],
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "full": [
+          0.027554333209991455,
+          1.0209585428237915
+        ],
+        "align": 0.15741901099681854,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-clean-pending-77-state-orth",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "61a3b3dc605356a10fcc22db5157fa8840c8e98bbd61349081a964630bcfee41",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79002,
+        "norm": 0.0037716750521212816,
+        "angle": 0.8019644618034363,
+        "delta": 0.0023290994577109814,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.3907443881034851,
+          0.14435014128684998
+        ],
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "full": [
+          0.027554333209991455,
+          1.0209585428237915
+        ],
+        "align": 0.014127776958048344,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-pending-clean-77-state-head",
+        "case": 16,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "d336985bae68590e278faf8ad9a4d2c6ed569762c17733b6863949d90b0664cd",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79004,
+        "norm": 0.003614901565015316,
+        "angle": 0.8018718957901001,
+        "delta": 0.002329491777345538,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.6733651161193848,
+          0.5049808025360107
+        ],
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "full": [
+          0.037746310234069824,
+          1.8877389430999756
+        ],
+        "align": 0.15272757411003113,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-pending-clean-77-state-orth",
+        "case": 16,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "ce72299ad14c5161b0e8370eaf90b2aa1b549df2abc1dcc54b287c9e865a5ac9",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79004,
+        "norm": 0.003616053145378828,
+        "angle": 0.8019188642501831,
+        "delta": 0.0023295090068131685,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.055233001708984375,
+          0.046653956174850464
+        ],
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "full": [
+          0.037746310234069824,
+          1.8877389430999756
+        ],
+        "align": 0.01691998541355133,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-clean-wrong-77-state-head",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "9be598d4eb30d4f3331cbdb3cfa02a7f1fe72399b2cc3a0ef255c774e5b0b474",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79003,
+        "norm": 0.00403136620298028,
+        "angle": 0.8372751474380493,
+        "delta": 0.002217255299910903,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.9810473918914795,
+          1.066603660583496
+        ],
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "full": [
+          2.6176748275756836,
+          2.4750232696533203
+        ],
+        "align": 0.15508544445037842,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-clean-wrong-77-state-orth",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "9dd5afe417f387bc3ba7462988cbb9d1d7794bbec7b7c54be74546bebc20de8e",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79003,
+        "norm": 0.004031236749142408,
+        "angle": 0.8372369408607483,
+        "delta": 0.00221744691953063,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.6578489542007446,
+          -0.30511125922203064
+        ],
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "full": [
+          2.6176748275756836,
+          2.4750232696533203
+        ],
+        "align": 0.00028787992778234184,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-wrong-clean-77-state-head",
+        "case": 16,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "07ed535f2770f965d523a89d9140f6b24780cf96e17e55f96451c3751239d660",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79007,
+        "norm": 0.003614901565015316,
+        "angle": 0.8372751474380493,
+        "delta": 0.002217255299910903,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          1.4138822555541992,
+          1.1189186573028564
+        ],
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "full": [
+          2.512050151824951,
+          3.3797197341918945
+        ],
+        "align": 0.15439948439598083,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-wrong-clean-77-state-orth",
+        "case": 16,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "c7c2f044c45d9959bccd34abd12ef6159f295234e2cd2e16d7541d381ddfcf45",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79007,
+        "norm": 0.003614996327087283,
+        "angle": 0.8372151851654053,
+        "delta": 0.0022176599595695734,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.8203851580619812,
+          0.7109782099723816
+        ],
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "full": [
+          2.512050151824951,
+          3.3797197341918945
+        ],
+        "align": 0.03967852517962456,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-clean-pending-73-state-head",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "fa9aba6bf2f329e0fb83b1ae47ceac286f17488cbd44200bd62f72d0b856aec7",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75072,
+        "norm": 0.03121040016412735,
+        "angle": 0.9782437682151794,
+        "delta": 0.006475401576608419,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.32309257984161377,
+          0.31931570172309875
+        ],
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "full": [
+          0.9486600160598755,
+          0.9634569883346558
+        ],
+        "align": 0.03323448821902275,
+        "switch": true,
+        "same": false
+      },
+      {
+        "tag": "23-clean-pending-73-state-orth",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "d0de12304fdf1af5ac80053e2da4cc0c28039d3597ec6eeedfa30d953f9bd9ac",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75072,
+        "norm": 0.031222017481923103,
+        "angle": 0.9782313108444214,
+        "delta": 0.006479790899902582,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          -0.3050796687602997,
+          -0.2299973964691162
+        ],
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "full": [
+          0.9486600160598755,
+          0.9634569883346558
+        ],
+        "align": 0.0017690195236355066,
+        "switch": true,
+        "same": false
+      },
+      {
+        "tag": "23-pending-clean-73-state-head",
+        "case": 23,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "f170c55c0de782f5460fc2615f12c2eb979e797ab2109e20d37383cf3e0f0601",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75074,
+        "norm": 0.030448067933321,
+        "angle": 0.9782437682151794,
+        "delta": 0.006475401576608419,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.20723101496696472,
+          0.20288273692131042
+        ],
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "full": [
+          1.285703420639038,
+          1.4180514812469482
+        ],
+        "align": 0.0343208834528923,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-pending-clean-73-state-orth",
+        "case": 23,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "84eabd43d2715659e0153afbee921b86c797017322337324b718db52aebd93a0",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75074,
+        "norm": 0.03043973445892334,
+        "angle": 0.9781862497329712,
+        "delta": 0.006483954377472401,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.027148501947522163,
+          0.005529627203941345
+        ],
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "full": [
+          1.285703420639038,
+          1.4180514812469482
+        ],
+        "align": -0.0008757473551668227,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-clean-wrong-73-state-head",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "2f4c8767d91639371802d639c2d5a539170597be1fa1002ce2036648ba199710",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75073,
+        "norm": 0.02800915762782097,
+        "angle": 0.9544641971588135,
+        "delta": 0.009144198149442673,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.6660692691802979,
+          0.7421779632568359
+        ],
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "full": [
+          0.9454783201217651,
+          1.2455769777297974
+        ],
+        "align": 0.03740953654050827,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-clean-wrong-73-state-orth",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "fe86a0fcf0b7a9f29afee89f9fb1c7d7ad782dafaed32624b8ae33e393f17dfe",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75073,
+        "norm": 0.027997933328151703,
+        "angle": 0.9544417262077332,
+        "delta": 0.00914759747684002,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.5669922232627869,
+          -0.471221923828125
+        ],
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "full": [
+          0.9454783201217651,
+          1.2455769777297974
+        ],
+        "align": 0.0006780640105716884,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-wrong-clean-73-state-head",
+        "case": 23,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "6e75587df87f2380b327ae718193ce8887eea6dc62bb8e74cfebe3c82f7fbad3",
+        "kind": "head",
+        "idx": 9,
+        "site": 73,
+        "seed": 75077,
+        "norm": 0.030448067933321,
+        "angle": 0.9544641971588135,
+        "delta": 0.009144198149442673,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          1.5954912900924683,
+          0.9361162185668945
+        ],
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "full": [
+          1.812667965888977,
+          1.5716500282287598
+        ],
+        "align": 0.03932557255029678,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-wrong-clean-73-state-orth",
+        "case": 23,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "dd23bf87199e38a5b9b728949eb1ea79631756f32f1b163117a0068a823ee728",
+        "kind": "orth",
+        "idx": 9,
+        "site": 73,
+        "seed": 75077,
+        "norm": 0.030455097556114197,
+        "angle": 0.9545428156852722,
+        "delta": 0.009139732457697392,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.06687474250793457,
+          0.07811477035284042
+        ],
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "full": [
+          1.812667965888977,
+          1.5716500282287598
+        ],
+        "align": -0.0027223124634474516,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-clean-pending-77-state-head",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "52cdb8a01d5f5aaee78b287a7765316018b2e559b7b38947c301f0c6ca82d9a0",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79072,
+        "norm": 0.0038521364331245422,
+        "angle": 0.8863353133201599,
+        "delta": 0.0018561214674264193,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          0.8185914754867554,
+          0.9979209899902344
+        ],
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "full": [
+          -0.29322350025177,
+          0.5312297940254211
+        ],
+        "align": 0.12925153970718384,
+        "switch": true,
+        "same": false
+      },
+      {
+        "tag": "23-clean-pending-77-state-orth",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "c68241ad5d9bf446cd39f071a7968abc6e5e0cf9cee4f6f7d777b81cc1654bc4",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79072,
+        "norm": 0.0038519040681421757,
+        "angle": 0.8863098621368408,
+        "delta": 0.0018561133183538914,
+        "case_type": "pending",
+        "orientation": -1,
+        "move": [
+          -0.040654003620147705,
+          0.31399989128112793
+        ],
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "full": [
+          -0.29322350025177,
+          0.5312297940254211
+        ],
+        "align": 0.007758080493658781,
+        "switch": true,
+        "same": false
+      },
+      {
+        "tag": "23-pending-clean-77-state-head",
+        "case": 23,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "4d6dd7a5c62336bda586d8711148c7968e7cbd0f121add03aff2cfbd13a561fa",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79074,
+        "norm": 0.0029008942656219006,
+        "angle": 0.8863353133201599,
+        "delta": 0.0018561214674264193,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          1.265127420425415,
+          0.931982159614563
+        ],
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "full": [
+          -0.7615737915039062,
+          0.0491185188293457
+        ],
+        "align": 0.12789036333560944,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-pending-clean-77-state-orth",
+        "case": 23,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b7c531c9111655650da6b29e6193192961ffb6d267ae96d5ab0783fb3fac8734",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79074,
+        "norm": 0.002901103813201189,
+        "angle": 0.8863447308540344,
+        "delta": 0.0018560060998424888,
+        "case_type": "pending",
+        "orientation": 1,
+        "move": [
+          0.43804314732551575,
+          -0.11586927622556686
+        ],
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "full": [
+          -0.7615737915039062,
+          0.0491185188293457
+        ],
+        "align": 0.055633388459682465,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-clean-wrong-77-state-head",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "68b3e42dbf6a8113d60956671cfb491498e202b07d4420e298ab851413b4cf17",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79073,
+        "norm": 0.003405888332054019,
+        "angle": 0.8424099683761597,
+        "delta": 0.0018354931380599737,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          0.8781405091285706,
+          1.204243540763855
+        ],
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "full": [
+          -0.0293123722076416,
+          1.4945887327194214
+        ],
+        "align": 0.11050686985254288,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-clean-wrong-77-state-orth",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "1566095e5edbb7be8c7f1768ebb149c517cbf2664aa04ddcc2a6777a39438f75",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79073,
+        "norm": 0.0034053949639201164,
+        "angle": 0.8423663377761841,
+        "delta": 0.0018354696221649647,
+        "case_type": "wrong",
+        "orientation": -1,
+        "move": [
+          -0.9744361639022827,
+          -0.9828214049339294
+        ],
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "full": [
+          -0.0293123722076416,
+          1.4945887327194214
+        ],
+        "align": -0.005237993318587542,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-wrong-clean-77-state-head",
+        "case": 23,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "6c3be0d9cf859c37e8b8d0075d20ecea6170125af7759463afd7b24b673c1160",
+        "kind": "head",
+        "idx": 12,
+        "site": 77,
+        "seed": 79077,
+        "norm": 0.0029008942656219006,
+        "angle": 0.8424099683761597,
+        "delta": 0.0018354931380599737,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          1.2381212711334229,
+          0.7146345376968384
+        ],
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "full": [
+          -1.5803782939910889,
+          0.8230962753295898
+        ],
+        "align": 0.11271137744188309,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-wrong-clean-77-state-orth",
+        "case": 23,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "0e3a684cefd59c1ea45c62fdbd599cede3e5c831490eee717c09087423b0566c",
+        "kind": "orth",
+        "idx": 12,
+        "site": 77,
+        "seed": 79077,
+        "norm": 0.002901575295254588,
+        "angle": 0.8421846628189087,
+        "delta": 0.0018367175944149494,
+        "case_type": "wrong",
+        "orientation": 1,
+        "move": [
+          0.14121860265731812,
+          -0.3725614845752716
+        ],
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "full": [
+          -1.5803782939910889,
+          0.8230962753295898
+        ],
+        "align": 0.02867448329925537,
+        "switch": false,
+        "same": false
+      }
+    ],
+    "stats": [
+      {
+        "case": "pending",
+        "site": 73,
+        "head": 9,
+        "donor": [
+          0.9407741520553827,
+          0.8943153135478497
+        ],
+        "orth": [
+          0.0009213016601279378,
+          0.008647397626191378
+        ],
+        "gap": [
+          6.3811940513551235,
+          5.345971390604973
+        ],
+        "full": [
+          1.8586742877960205,
+          1.5775992386043072
+        ],
+        "diff": [
+          0.9398528503952548,
+          0.8856679159216583
+        ],
+        "interval": [
+          0.5410383293317864,
+          1.3677753034775366
+        ],
+        "positive": 8,
+        "by_app": [
+          1.4750259639695287,
+          0.4046797368209809
+        ]
+      },
+      {
+        "case": "pending",
+        "site": 77,
+        "head": 12,
+        "donor": [
+          0.5641002077609301,
+          0.7019281866960227
+        ],
+        "orth": [
+          0.10171389486640692,
+          0.036008407827466726
+        ],
+        "gap": [
+          6.3811940513551235,
+          5.345971390604973
+        ],
+        "full": [
+          0.5035432204604149,
+          1.5237864591181278
+        ],
+        "diff": [
+          0.46238631289452314,
+          0.665919778868556
+        ],
+        "interval": [
+          0.2442411775700748,
+          0.6749399760738015
+        ],
+        "positive": 7,
+        "by_app": [
+          0.5916511341929436,
+          0.3331214915961027
+        ]
+      },
+      {
+        "case": "wrong",
+        "site": 73,
+        "head": 9,
+        "donor": [
+          1.2599519602954388,
+          1.1478085359558463
+        ],
+        "orth": [
+          -0.045426576398313046,
+          -0.09282780345529318
+        ],
+        "gap": [
+          7.7077827006578445,
+          6.615858376026154
+        ],
+        "full": [
+          2.2085868790745735,
+          1.9363276660442352
+        ],
+        "diff": [
+          1.3053785366937518,
+          1.2406363394111395
+        ],
+        "interval": [
+          1.0043032998219132,
+          1.5985032427939583
+        ],
+        "positive": 8,
+        "by_app": [
+          1.4082320649176836,
+          1.20252500846982
+        ]
+      },
+      {
+        "case": "wrong",
+        "site": 77,
+        "head": 12,
+        "donor": [
+          0.7794205620884895,
+          0.9328406266868114
+        ],
+        "orth": [
+          0.07926158513873816,
+          0.09359470661729574
+        ],
+        "gap": [
+          7.7077827006578445,
+          6.615858376026154
+        ],
+        "full": [
+          1.6793987918645144,
+          2.4903102163225412
+        ],
+        "diff": [
+          0.7001589769497514,
+          0.8392459200695157
+        ],
+        "interval": [
+          0.16232868926599622,
+          1.2028702544048429
+        ],
+        "positive": 7,
+        "by_app": [
+          0.3897127006202936,
+          1.0106052532792091
+        ]
+      }
+    ]
+  }
+}

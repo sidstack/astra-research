@@ -1,0 +1,4874 @@
+{
+  "sha256": "2cbe6b0f2284ae21097136a434ed7d14ed44da60cc6dd9b21e129542a88fb628",
+  "metrics": {
+    "studies": [
+      [
+        "tracking",
+        "compass",
+        "Sequence"
+      ],
+      [
+        "tracking",
+        "repeat",
+        "Sequence +"
+      ],
+      [
+        "occlusion",
+        "bridge1",
+        "Occluded"
+      ],
+      [
+        "route",
+        "bridge1",
+        "Turns"
+      ],
+      [
+        "simulation",
+        "repeat",
+        "Path"
+      ],
+      [
+        "relation",
+        "bridge1",
+        "Missing letter"
+      ],
+      [
+        "depth3",
+        "bridge1",
+        "Nearest"
+      ],
+      [
+        "depth",
+        "repeat",
+        "Stacks"
+      ]
+    ],
+    "records": [
+      {
+        "ds": "compass",
+        "run": "stock-compass",
+        "task": "tracking",
+        "data": [
+          {
+            "group": "tracking-0",
+            "key": "7f4a55061d1538a31c7237b0da60e1ad97462cba3441cede333827caa0a3ea8e",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "nearest": [
+                3,
+                1
+              ],
+              "reverse": [
+                2
+              ]
+            },
+            "source": 4,
+            "destination": 7,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 7
+          },
+          {
+            "group": "tracking-0",
+            "key": "1714fabc89483bf311cb71ac094f95cb5f207e0fc24384ade27c6a5489739d4c",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "nearest": [
+                3,
+                2
+              ],
+              "reverse": [
+                0
+              ]
+            },
+            "source": 2,
+            "destination": 5,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 5
+          },
+          {
+            "group": "tracking-1",
+            "key": "b58ad06cfbbe37718cd9221a35d2028a41315780201d089386095e339e25be5e",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "nearest": [
+                2,
+                0
+              ],
+              "reverse": [
+                1
+              ]
+            },
+            "source": 4,
+            "destination": 1,
+            "sign": 1,
+            "bearing": 7,
+            "deviation": 3
+          },
+          {
+            "group": "tracking-0",
+            "key": "155f0109462c725b4a7f5ab34227df1d7251c2651c361d66e80d4aaaa0c36a23",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "nearest": [
+                0,
+                2
+              ],
+              "reverse": [
+                1
+              ]
+            },
+            "source": 0,
+            "destination": 3,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 3
+          },
+          {
+            "group": "tracking-1",
+            "key": "cb8c5a33f21865f1cfc8f9efd1812784c742bcda2e0e1a8fff6eafddd126b050",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "nearest": [
+                3,
+                0
+              ],
+              "reverse": [
+                2
+              ]
+            },
+            "source": 2,
+            "destination": 7,
+            "sign": 1,
+            "bearing": 7,
+            "deviation": 5
+          },
+          {
+            "group": "tracking-0",
+            "key": "48920de80c5616e5e787f5d504c169c491381c41177618124492dee81cd268b9",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "nearest": [
+                1,
+                0
+              ],
+              "reverse": [
+                3
+              ]
+            },
+            "source": 6,
+            "destination": 1,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 1
+          },
+          {
+            "group": "tracking-1",
+            "key": "cdce17f21073284bf6ecdd19d6e6abff430e39f8b0a43201e48660a494447e25",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "nearest": [
+                2,
+                1
+              ],
+              "reverse": [
+                3
+              ]
+            },
+            "source": 6,
+            "destination": 3,
+            "sign": 1,
+            "bearing": 7,
+            "deviation": 1
+          },
+          {
+            "group": "tracking-1",
+            "key": "eec0860ce132de1298972edfdb1b2920eab8181cbe6d0503aa86b73b3726e01c",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "nearest": [
+                1,
+                3
+              ],
+              "reverse": [
+                0
+              ]
+            },
+            "source": 0,
+            "destination": 5,
+            "sign": 1,
+            "bearing": 7,
+            "deviation": 7
+          }
+        ],
+        "n": 8,
+        "distinct": [
+          1,
+          1
+        ],
+        "hits": {
+          "correct": {
+            "matches": [
+              2,
+              2,
+              8
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "nearest": {
+            "matches": [
+              4,
+              2,
+              8
+            ],
+            "disagreement": [
+              4,
+              2,
+              8
+            ]
+          },
+          "reverse": {
+            "matches": [
+              2,
+              2,
+              8
+            ],
+            "disagreement": [
+              2,
+              2,
+              8
+            ]
+          }
+        },
+        "success": [
+          1,
+          1
+        ],
+        "tot": 2,
+        "constant": 2,
+        "valid": 8,
+        "choices": [
+          0,
+          8,
+          0,
+          0
+        ],
+        "sign": {
+          "1": {
+            "n": 4,
+            "distinct": [
+              1
+            ],
+            "hits": {
+              "correct": {
+                "matches": [
+                  1,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "nearest": {
+                "matches": [
+                  2,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  2,
+                  1,
+                  4
+                ]
+              },
+              "reverse": {
+                "matches": [
+                  1,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  1,
+                  1,
+                  4
+                ]
+              }
+            },
+            "success": [
+              1
+            ],
+            "tot": 1,
+            "constant": 1,
+            "valid": 4,
+            "choices": [
+              0,
+              4,
+              0,
+              0
+            ]
+          },
+          "-1": {
+            "n": 4,
+            "distinct": [
+              1
+            ],
+            "hits": {
+              "correct": {
+                "matches": [
+                  1,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "nearest": {
+                "matches": [
+                  2,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  2,
+                  1,
+                  4
+                ]
+              },
+              "reverse": {
+                "matches": [
+                  1,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  1,
+                  1,
+                  4
+                ]
+              }
+            },
+            "success": [
+              1
+            ],
+            "tot": 1,
+            "constant": 1,
+            "valid": 4,
+            "choices": [
+              0,
+              4,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "ds": "repeat",
+        "run": "stock-repeat",
+        "task": "tracking",
+        "data": [
+          {
+            "group": "tracking-3",
+            "key": "6935c964ba9ad43ed8a44765033279e4b8d885d8b169812826751b3dd733278c",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "nearest": [
+                3,
+                1
+              ],
+              "reverse": [
+                0
+              ]
+            },
+            "source": 6,
+            "destination": 3,
+            "sign": 1,
+            "bearing": 7,
+            "deviation": 1
+          },
+          {
+            "group": "tracking-1",
+            "key": "d4bc53aeb1ea1aa6a8dbb0fd1709c362692eec2c649000913015d8d6033ac686",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "nearest": [
+                1,
+                0
+              ],
+              "reverse": [
+                2
+              ]
+            },
+            "source": 6,
+            "destination": 1,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 1
+          },
+          {
+            "group": "tracking-0",
+            "key": "653321796e66fb0cd91b3435771dbdcc3a03912ce935486049d3757a56c85062",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "nearest": [
+                0,
+                3
+              ],
+              "reverse": [
+                2
+              ]
+            },
+            "source": 4,
+            "destination": 1,
+            "sign": 1,
+            "bearing": 1,
+            "deviation": 5
+          },
+          {
+            "group": "tracking-3",
+            "key": "ed29d1950230b5e6588b385fae3b9c4b5f24086253dd9a4dd3321e04c4a08bd0",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "nearest": [
+                1,
+                0
+              ],
+              "reverse": [
+                2
+              ]
+            },
+            "source": 0,
+            "destination": 5,
+            "sign": 1,
+            "bearing": 7,
+            "deviation": 7
+          },
+          {
+            "group": "tracking-0",
+            "key": "ddd69673207d9af08b6a4cb5c3eb06eff7a0c710549fd80bfd7a8dc5712214c4",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "nearest": [
+                1,
+                3
+              ],
+              "reverse": [
+                0
+              ]
+            },
+            "source": 2,
+            "destination": 7,
+            "sign": 1,
+            "bearing": 1,
+            "deviation": 7
+          },
+          {
+            "group": "tracking-3",
+            "key": "4ca7692959041d248989fe3b83d0a945e04ab24d076244a5e85be6ace1088ec5",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "nearest": [
+                0,
+                2
+              ],
+              "reverse": [
+                3
+              ]
+            },
+            "source": 2,
+            "destination": 7,
+            "sign": 1,
+            "bearing": 7,
+            "deviation": 5
+          },
+          {
+            "group": "tracking-4",
+            "key": "c9718b787c9bb5f2c7fe6d03460bdbeb6a62e26a0802043a7b057d358a08f8ae",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "nearest": [
+                3,
+                1
+              ],
+              "reverse": [
+                2
+              ]
+            },
+            "source": 1,
+            "destination": 4,
+            "sign": -1,
+            "bearing": 2,
+            "deviation": 7
+          },
+          {
+            "group": "tracking-4",
+            "key": "ec6c99bb0040752036f45eb8550386a2324d9aae09ff90b5c691111aad7ec21a",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "nearest": [
+                2,
+                3
+              ],
+              "reverse": [
+                0
+              ]
+            },
+            "source": 7,
+            "destination": 2,
+            "sign": -1,
+            "bearing": 2,
+            "deviation": 5
+          },
+          {
+            "group": "tracking-1",
+            "key": "655d7fc04ef0c4e5b74f672c90f7aaee257fe02394987984ed2cdf6ea5517fac",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "nearest": [
+                2,
+                1
+              ],
+              "reverse": [
+                3
+              ]
+            },
+            "source": 4,
+            "destination": 7,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 7
+          },
+          {
+            "group": "tracking-2",
+            "key": "a9fd962692e0b1a3e4387300c248e5a850b9a032c35006053767eab2d6ddfd8e",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "nearest": [
+                1,
+                2
+              ],
+              "reverse": [
+                3
+              ]
+            },
+            "source": 6,
+            "destination": 1,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 1
+          },
+          {
+            "group": "tracking-5",
+            "key": "d6dcd5afca24945dc8cc08e1921c50b57e0bdeacf6235303b48a830a08974469",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "nearest": [
+                1,
+                2
+              ],
+              "reverse": [
+                3
+              ]
+            },
+            "source": 5,
+            "destination": 2,
+            "sign": 1,
+            "bearing": 6,
+            "deviation": 1
+          },
+          {
+            "group": "tracking-5",
+            "key": "f0b12046e6d4a634b1304766954412e7d9266d9f203113f4e8c8eb9a2848a362",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "nearest": [
+                3,
+                0
+              ],
+              "reverse": [
+                2
+              ]
+            },
+            "source": 1,
+            "destination": 6,
+            "sign": 1,
+            "bearing": 6,
+            "deviation": 5
+          },
+          {
+            "group": "tracking-1",
+            "key": "a4686325a216a12db827cee4523a1520c40882af78c6c9540964aca1c69d9227",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "nearest": [
+                2,
+                3
+              ],
+              "reverse": [
+                0
+              ]
+            },
+            "source": 2,
+            "destination": 5,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 5
+          },
+          {
+            "group": "tracking-4",
+            "key": "9b2a5860b20163bfa2cf394750f2373996555645aaa313f41122868352b231cf",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "nearest": [
+                0,
+                2
+              ],
+              "reverse": [
+                1
+              ]
+            },
+            "source": 5,
+            "destination": 0,
+            "sign": -1,
+            "bearing": 2,
+            "deviation": 3
+          },
+          {
+            "group": "tracking-4",
+            "key": "13f484405c99fb2325a8de12813a1823181e604db1f48eaa854431f9e4bdffc0",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "nearest": [
+                0,
+                1
+              ],
+              "reverse": [
+                3
+              ]
+            },
+            "source": 3,
+            "destination": 6,
+            "sign": -1,
+            "bearing": 2,
+            "deviation": 1
+          },
+          {
+            "group": "tracking-0",
+            "key": "c825125ed7c9bef6b4d156b1ab6ef28e6a938dfd4b7b3970bfe1f87fce6f040c",
+            "label": 0,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "nearest": [
+                2,
+                1
+              ],
+              "reverse": [
+                3
+              ]
+            },
+            "source": 0,
+            "destination": 5,
+            "sign": 1,
+            "bearing": 5,
+            "deviation": 5
+          },
+          {
+            "group": "tracking-5",
+            "key": "dab56680f11492c6f6b8ea9aa58b2d7b9121d40d58e054bb906e04f929381ace",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "nearest": [
+                1,
+                3
+              ],
+              "reverse": [
+                0
+              ]
+            },
+            "source": 7,
+            "destination": 4,
+            "sign": 1,
+            "bearing": 6,
+            "deviation": 7
+          },
+          {
+            "group": "tracking-5",
+            "key": "66a18b5fb3f166167d5d142a3b6bf2626f7aa1e4af65c6c7d5a1d50a728f4f27",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "nearest": [
+                0,
+                2
+              ],
+              "reverse": [
+                1
+              ]
+            },
+            "source": 3,
+            "destination": 0,
+            "sign": 1,
+            "bearing": 6,
+            "deviation": 3
+          },
+          {
+            "group": "tracking-2",
+            "key": "07e089465864c4a496665779c8c43df71b53682c377231034c7629df51301ea9",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "nearest": [
+                3,
+                1
+              ],
+              "reverse": [
+                0
+              ]
+            },
+            "source": 4,
+            "destination": 7,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 7
+          },
+          {
+            "group": "tracking-2",
+            "key": "46dd298f56108aea87bd773bd40d6098b3ea196927e92199f19751373a13f33d",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "nearest": [
+                3,
+                0
+              ],
+              "reverse": [
+                2
+              ]
+            },
+            "source": 2,
+            "destination": 5,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 5
+          },
+          {
+            "group": "tracking-2",
+            "key": "5c19dca631497b292478612a3b733fd884e6c917704e19b246966e06149882ad",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "nearest": [
+                2,
+                0
+              ],
+              "reverse": [
+                1
+              ]
+            },
+            "source": 0,
+            "destination": 3,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 3
+          },
+          {
+            "group": "tracking-1",
+            "key": "752b4751b28c8f9e094b341750a4fff98d1f9ac2aa1884f8c7b08aa4fec9dff0",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "nearest": [
+                0,
+                3
+              ],
+              "reverse": [
+                1
+              ]
+            },
+            "source": 0,
+            "destination": 3,
+            "sign": -1,
+            "bearing": 5,
+            "deviation": 3
+          },
+          {
+            "group": "tracking-3",
+            "key": "072ae74d41e76ef24a814d4c455990237b5b4c9bd6f9a2f127352d490922227c",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "nearest": [
+                3,
+                2
+              ],
+              "reverse": [
+                1
+              ]
+            },
+            "source": 4,
+            "destination": 1,
+            "sign": 1,
+            "bearing": 7,
+            "deviation": 3
+          },
+          {
+            "group": "tracking-0",
+            "key": "facb89638fd8b2cba89148dd80e5d9c1e8573f73c7f91dbb9af4847a15d3e014",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "nearest": [
+                0,
+                2
+              ],
+              "reverse": [
+                1
+              ]
+            },
+            "source": 6,
+            "destination": 3,
+            "sign": 1,
+            "bearing": 1,
+            "deviation": 3
+          }
+        ],
+        "n": 24,
+        "distinct": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "hits": {
+          "correct": {
+            "matches": [
+              7,
+              7,
+              24
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "nearest": {
+            "matches": [
+              11,
+              7,
+              24
+            ],
+            "disagreement": [
+              11,
+              7,
+              24
+            ]
+          },
+          "reverse": {
+            "matches": [
+              6,
+              7,
+              24
+            ],
+            "disagreement": [
+              6,
+              7,
+              24
+            ]
+          }
+        },
+        "success": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "tot": 7,
+        "constant": 5,
+        "valid": 24,
+        "choices": [
+          1,
+          23,
+          0,
+          0
+        ],
+        "sign": {
+          "1": {
+            "n": 12,
+            "distinct": [
+              2,
+              1,
+              1
+            ],
+            "hits": {
+              "correct": {
+                "matches": [
+                  4,
+                  4,
+                  12
+                ],
+                "disagreement": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "nearest": {
+                "matches": [
+                  5,
+                  4,
+                  12
+                ],
+                "disagreement": [
+                  5,
+                  4,
+                  12
+                ]
+              },
+              "reverse": {
+                "matches": [
+                  3,
+                  4,
+                  12
+                ],
+                "disagreement": [
+                  3,
+                  4,
+                  12
+                ]
+              }
+            },
+            "success": [
+              2,
+              1,
+              1
+            ],
+            "tot": 4,
+            "constant": 2,
+            "valid": 12,
+            "choices": [
+              1,
+              11,
+              0,
+              0
+            ]
+          },
+          "-1": {
+            "n": 12,
+            "distinct": [
+              1,
+              1,
+              1
+            ],
+            "hits": {
+              "correct": {
+                "matches": [
+                  3,
+                  3,
+                  12
+                ],
+                "disagreement": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "nearest": {
+                "matches": [
+                  6,
+                  3,
+                  12
+                ],
+                "disagreement": [
+                  6,
+                  3,
+                  12
+                ]
+              },
+              "reverse": {
+                "matches": [
+                  3,
+                  3,
+                  12
+                ],
+                "disagreement": [
+                  3,
+                  3,
+                  12
+                ]
+              }
+            },
+            "success": [
+              1,
+              1,
+              1
+            ],
+            "tot": 3,
+            "constant": 3,
+            "valid": 12,
+            "choices": [
+              0,
+              12,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "ds": "bridge1",
+        "run": "stock-bridge1",
+        "task": "occlusion",
+        "data": [
+          {
+            "group": "occlusion-1-1",
+            "key": "a444bdc3ff46afa16d5ad9e4ff96bcb9d7d7d59b359233807214adea453e8ec4",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "turned": [
+                3
+              ],
+              "copy": [
+                0
+              ],
+              "inverse": [
+                2
+              ],
+              "half": [
+                1
+              ]
+            },
+            "source": 3,
+            "destination": 2,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-3-1",
+            "key": "76bc961bf3cac2de327c1ee094234983b5461b597a359fb3a3b0c9076ddd0347",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "turned": [
+                3
+              ],
+              "copy": [
+                0
+              ],
+              "inverse": [
+                1
+              ],
+              "half": [
+                2
+              ]
+            },
+            "source": 2,
+            "destination": 3,
+            "sign": 1
+          },
+          {
+            "group": "occlusion-0-1",
+            "key": "052f5de11064ac35d93051c266d6fa3b185a10a6b57a5ede017c370c988a54d4",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "turned": [
+                2
+              ],
+              "copy": [
+                1
+              ],
+              "inverse": [
+                0
+              ],
+              "half": [
+                3
+              ]
+            },
+            "source": 2,
+            "destination": 1,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-3-1",
+            "key": "01c947dd34d7aa6bcdebd54c2da0571e6a9d96abe08e301fd3d6288bf048df1f",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "turned": [
+                0
+              ],
+              "copy": [
+                1
+              ],
+              "inverse": [
+                2
+              ],
+              "half": [
+                3
+              ]
+            },
+            "source": 1,
+            "destination": 2,
+            "sign": 1
+          },
+          {
+            "group": "occlusion-2-1",
+            "key": "142895823a0bb2697f64a64cf62491015cc4f82f3c3bbe8e687baaa11979749b",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "turned": [
+                3
+              ],
+              "copy": [
+                0
+              ],
+              "inverse": [
+                1
+              ],
+              "half": [
+                2
+              ]
+            },
+            "source": 1,
+            "destination": 0,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-1-1",
+            "key": "889fe36bac721c875c61add539102ea765275b0ca616bf67c459e57d4e133b39",
+            "label": 2,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "turned": [
+                2
+              ],
+              "copy": [
+                1
+              ],
+              "inverse": [
+                3
+              ],
+              "half": [
+                0
+              ]
+            },
+            "source": 1,
+            "destination": 0,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-2-1",
+            "key": "7799233f9b97cc77677cd231db002e0db77368a39e0f5349c1f96f406e8ac84d",
+            "label": 2,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "turned": [
+                2
+              ],
+              "copy": [
+                3
+              ],
+              "inverse": [
+                0
+              ],
+              "half": [
+                1
+              ]
+            },
+            "source": 0,
+            "destination": 3,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-2-1",
+            "key": "29b780d0b50f1202a00dc9ce9545b3fd26247ae8028c0621b548bd59c418d961",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "turned": [
+                1
+              ],
+              "copy": [
+                2
+              ],
+              "inverse": [
+                3
+              ],
+              "half": [
+                0
+              ]
+            },
+            "source": 3,
+            "destination": 2,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-1-1",
+            "key": "bcfd3fc7176208bb575f2fb0621f5bf7c378f672cef8c480ff2faf823a7a2fea",
+            "label": 1,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "turned": [
+                1
+              ],
+              "copy": [
+                3
+              ],
+              "inverse": [
+                0
+              ],
+              "half": [
+                2
+              ]
+            },
+            "source": 2,
+            "destination": 1,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-3-1",
+            "key": "eba6e9e296f9738a93fa73fb68560a5c0d89c6528fba987531ccd9e21cc9795d",
+            "label": 1,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "turned": [
+                1
+              ],
+              "copy": [
+                2
+              ],
+              "inverse": [
+                3
+              ],
+              "half": [
+                0
+              ]
+            },
+            "source": 0,
+            "destination": 1,
+            "sign": 1
+          },
+          {
+            "group": "occlusion-1-1",
+            "key": "ea39f16390b2a0362ac06c5dbfba5addd0d1c2cc95aeca7401f805a8e5e22897",
+            "label": 0,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "turned": [
+                0
+              ],
+              "copy": [
+                2
+              ],
+              "inverse": [
+                1
+              ],
+              "half": [
+                3
+              ]
+            },
+            "source": 0,
+            "destination": 3,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-2-1",
+            "key": "a7c8b79b608b02061b47597cf015a36b6245fe5b9a754c89770a647f7bd8c5df",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "turned": [
+                0
+              ],
+              "copy": [
+                1
+              ],
+              "inverse": [
+                2
+              ],
+              "half": [
+                3
+              ]
+            },
+            "source": 2,
+            "destination": 1,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-0-1",
+            "key": "60be372bfec7dc65d086ff32ef905ac6982d8871f9fdc80c906be7a5561df8be",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "turned": [
+                0
+              ],
+              "copy": [
+                3
+              ],
+              "inverse": [
+                2
+              ],
+              "half": [
+                1
+              ]
+            },
+            "source": 0,
+            "destination": 3,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-0-1",
+            "key": "75159dfd673436e5b41a5a8df55203973949e8a9b4a5ee047b37a429e9c76389",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "turned": [
+                1
+              ],
+              "copy": [
+                0
+              ],
+              "inverse": [
+                3
+              ],
+              "half": [
+                2
+              ]
+            },
+            "source": 3,
+            "destination": 2,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-0-1",
+            "key": "754f15adc9b471bf6dc71d685b438e73a1c716fa0bfe71c4060d2030655f9eaf",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "turned": [
+                3
+              ],
+              "copy": [
+                2
+              ],
+              "inverse": [
+                1
+              ],
+              "half": [
+                0
+              ]
+            },
+            "source": 1,
+            "destination": 0,
+            "sign": -1
+          },
+          {
+            "group": "occlusion-3-1",
+            "key": "603d5db3b340acc6dcc2ac2eb6e5c7474d673478359e027d07a6aae328cb9ee0",
+            "label": 2,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "turned": [
+                2
+              ],
+              "copy": [
+                3
+              ],
+              "inverse": [
+                0
+              ],
+              "half": [
+                1
+              ]
+            },
+            "source": 3,
+            "destination": 0,
+            "sign": 1
+          }
+        ],
+        "n": 16,
+        "distinct": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "hits": {
+          "copy": {
+            "matches": [
+              7,
+              4,
+              16
+            ],
+            "disagreement": [
+              7,
+              4,
+              16
+            ]
+          },
+          "correct": {
+            "matches": [
+              4,
+              4,
+              16
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "half": {
+            "matches": [
+              1,
+              4,
+              16
+            ],
+            "disagreement": [
+              1,
+              4,
+              16
+            ]
+          },
+          "inverse": {
+            "matches": [
+              4,
+              4,
+              16
+            ],
+            "disagreement": [
+              4,
+              4,
+              16
+            ]
+          },
+          "turned": {
+            "matches": [
+              4,
+              4,
+              16
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "success": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "tot": 4,
+        "constant": 1,
+        "valid": 16,
+        "choices": [
+          0,
+          8,
+          1,
+          7
+        ],
+        "sign": {
+          "1": {
+            "n": 4,
+            "distinct": [
+              2
+            ],
+            "hits": {
+              "copy": {
+                "matches": [
+                  2,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  2,
+                  1,
+                  4
+                ]
+              },
+              "correct": {
+                "matches": [
+                  1,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "half": {
+                "matches": [
+                  0,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  0,
+                  1,
+                  4
+                ]
+              },
+              "inverse": {
+                "matches": [
+                  1,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  1,
+                  1,
+                  4
+                ]
+              },
+              "turned": {
+                "matches": [
+                  1,
+                  1,
+                  4
+                ],
+                "disagreement": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "success": [
+              1
+            ],
+            "tot": 1,
+            "constant": 0,
+            "valid": 4,
+            "choices": [
+              0,
+              1,
+              0,
+              3
+            ]
+          },
+          "-1": {
+            "n": 12,
+            "distinct": [
+              1,
+              2,
+              2
+            ],
+            "hits": {
+              "copy": {
+                "matches": [
+                  5,
+                  3,
+                  12
+                ],
+                "disagreement": [
+                  5,
+                  3,
+                  12
+                ]
+              },
+              "correct": {
+                "matches": [
+                  3,
+                  3,
+                  12
+                ],
+                "disagreement": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "half": {
+                "matches": [
+                  1,
+                  3,
+                  12
+                ],
+                "disagreement": [
+                  1,
+                  3,
+                  12
+                ]
+              },
+              "inverse": {
+                "matches": [
+                  3,
+                  3,
+                  12
+                ],
+                "disagreement": [
+                  3,
+                  3,
+                  12
+                ]
+              },
+              "turned": {
+                "matches": [
+                  3,
+                  3,
+                  12
+                ],
+                "disagreement": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "success": [
+              1,
+              1,
+              1
+            ],
+            "tot": 3,
+            "constant": 1,
+            "valid": 12,
+            "choices": [
+              0,
+              7,
+              1,
+              4
+            ]
+          }
+        }
+      },
+      {
+        "ds": "bridge1",
+        "run": "stock-bridge1",
+        "task": "route",
+        "data": [
+          {
+            "group": "route-2-1",
+            "key": "56ab8a042c3d70d937178a160ecff259d70f78e8530bcb9faff9b4b0d3521466",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "last_command": [
+                2
+              ],
+              "first": [
+                2
+              ],
+              "penultimate": [
+                3
+              ],
+              "opposite": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "route-1-1",
+            "key": "4062d4598c279c8c6167914a2586bcda538aba916ec2effaa2613129e615ec6d",
+            "label": 3,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "last_command": [
+                3
+              ],
+              "first": [
+                0
+              ],
+              "penultimate": [
+                2
+              ],
+              "opposite": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "route-3-1",
+            "key": "4a09ca73ef1926f1a0cc7033e8648ef4ba7dfcd407327be564fb8443f52616d8",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "last_command": [
+                2
+              ],
+              "first": [
+                2
+              ],
+              "penultimate": [
+                1
+              ],
+              "opposite": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "route-0-1",
+            "key": "a5e62cedc698ba609a5ab995723f114ce2e9e0cf11b832909b456973032faa7e",
+            "label": 1,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "last_command": [
+                1
+              ],
+              "first": [
+                3
+              ],
+              "penultimate": [
+                0
+              ],
+              "opposite": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "route-3-1",
+            "key": "7b15c593ed51ddaf1b73a47b9562b613a51ea54adda46e8f39f3b67121381066",
+            "label": 3,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "last_command": [
+                3
+              ],
+              "first": [
+                2
+              ],
+              "penultimate": [
+                1
+              ],
+              "opposite": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "route-0-1",
+            "key": "90da30902593717b08bd621716befdb7f2a92711f21eb3f75d7fbce0dbc74fe3",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "last_command": [
+                0
+              ],
+              "first": [
+                3
+              ],
+              "penultimate": [
+                0
+              ],
+              "opposite": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "route-0-1",
+            "key": "04f733bd591362cffacdd7606686b7a043b85791650c8b35083a703cd1d16ac3",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "last_command": [
+                3
+              ],
+              "first": [
+                3
+              ],
+              "penultimate": [
+                0
+              ],
+              "opposite": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "route-1-1",
+            "key": "68edb716365ea48af7ff3208710e215aa90fd3fb0794b7b79e91f6564a36f566",
+            "label": 0,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "last_command": [
+                0
+              ],
+              "first": [
+                0
+              ],
+              "penultimate": [
+                2
+              ],
+              "opposite": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "route-1-1",
+            "key": "1f9c2c3388ac81d504d5d33e4b03a9ce3025de628fd6d305d5297470184e80b7",
+            "label": 1,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "last_command": [
+                1
+              ],
+              "first": [
+                0
+              ],
+              "penultimate": [
+                2
+              ],
+              "opposite": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "route-3-1",
+            "key": "e01e37868b107987a77e1acf0dec06fcb9ea5dfd960bdcd8f05f7002bc62f0da",
+            "label": 0,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "last_command": [
+                0
+              ],
+              "first": [
+                2
+              ],
+              "penultimate": [
+                1
+              ],
+              "opposite": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "route-0-1",
+            "key": "99441c5fa1d66f10902debaaf2a6ac42df2da695c01f228e0779ec75e13816b4",
+            "label": 2,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "last_command": [
+                2
+              ],
+              "first": [
+                3
+              ],
+              "penultimate": [
+                0
+              ],
+              "opposite": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "route-3-1",
+            "key": "57a20a472d6605c20c77c8c88221697a01d2037bd5956024b359161ca0a9cc5e",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "last_command": [
+                1
+              ],
+              "first": [
+                2
+              ],
+              "penultimate": [
+                1
+              ],
+              "opposite": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "route-2-1",
+            "key": "179a3aa9e54d76ab82ae24a2ffd458eb70c370c62b3402b134f3d25c67934b8b",
+            "label": 3,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "last_command": [
+                3
+              ],
+              "first": [
+                2
+              ],
+              "penultimate": [
+                3
+              ],
+              "opposite": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "route-2-1",
+            "key": "0fb9fdd6c0d45bd59b36595bc32c843ecadded49e8bb9014007ac1f3fd69fe28",
+            "label": 1,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "last_command": [
+                1
+              ],
+              "first": [
+                2
+              ],
+              "penultimate": [
+                3
+              ],
+              "opposite": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "route-1-1",
+            "key": "47d30c9cba0ea69c511781176252ae24a3ee24d51fed1ef3e1c73d21860195a8",
+            "label": 2,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "last_command": [
+                2
+              ],
+              "first": [
+                0
+              ],
+              "penultimate": [
+                2
+              ],
+              "opposite": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "route-2-1",
+            "key": "4ba850c4a9d5f3152832429505b47f9f14d3def4e8483df84728d62f9029f38d",
+            "label": 0,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "last_command": [
+                0
+              ],
+              "first": [
+                2
+              ],
+              "penultimate": [
+                3
+              ],
+              "opposite": [
+                3
+              ]
+            }
+          }
+        ],
+        "n": 16,
+        "distinct": [
+          2,
+          2,
+          1,
+          3
+        ],
+        "hits": {
+          "correct": {
+            "matches": [
+              5,
+              5,
+              16
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first": {
+            "matches": [
+              9,
+              5,
+              16
+            ],
+            "disagreement": [
+              6,
+              2,
+              12
+            ]
+          },
+          "last_command": {
+            "matches": [
+              5,
+              5,
+              16
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "opposite": {
+            "matches": [
+              4,
+              5,
+              16
+            ],
+            "disagreement": [
+              4,
+              5,
+              16
+            ]
+          },
+          "penultimate": {
+            "matches": [
+              3,
+              5,
+              16
+            ],
+            "disagreement": [
+              2,
+              4,
+              12
+            ]
+          }
+        },
+        "success": [
+          1,
+          0,
+          1,
+          3
+        ],
+        "tot": 5,
+        "constant": 1,
+        "valid": 16,
+        "choices": [
+          1,
+          2,
+          8,
+          5
+        ]
+      },
+      {
+        "ds": "repeat",
+        "run": "stock-repeat",
+        "task": "simulation",
+        "data": [
+          {
+            "group": "simulation-3",
+            "key": "6bcc02f26f60fb49bdd70f86f86e45a989b657b9756c798120003c851523b2d0",
+            "label": 2,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "last_command": [
+                2
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "simulation-5",
+            "key": "cd868ec4b59c3f3a2385356a0e8dc1d34f910d6ee559784db8792955fa7075c0",
+            "label": 2,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "last_command": [
+                2
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "simulation-2",
+            "key": "f23f3188df14744542f483e804c7985e42d2cddf6adca7aa3b6308c2f9364013",
+            "label": 3,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "last_command": [
+                3
+              ],
+              "first": [
+                1
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "simulation-3",
+            "key": "0e4366c6070d06832dcee66f3812dd22c2505ffde01fde162afecae8822d5488",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "last_command": [
+                1
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "simulation-1",
+            "key": "68a0eccb25c734cf6baa6c1f3fd06cc853c07c7a90432f984f5e1dccb361de38",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "last_command": [
+                3
+              ],
+              "first": [
+                0
+              ],
+              "second": [
+                1
+              ],
+              "opposite": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "simulation-2",
+            "key": "c65da598f7f68e6c3fd0214df0c4c9504a532d2e70ea69df884b282b93ba9ebd",
+            "label": 0,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "last_command": [
+                0
+              ],
+              "first": [
+                1
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "simulation-5",
+            "key": "4cb76357c48e12fe80f7edd68af1f9f6161e41848ad3ed2c61a8e110c39975e7",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "last_command": [
+                1
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "simulation-3",
+            "key": "6392d820d79132516cc54243240d4e026fd741abe63f62a12300a4b55a0122a4",
+            "label": 0,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "last_command": [
+                0
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "simulation-4",
+            "key": "97ba723fe80a918634c4c5489f98d6987a0b5b6acf92f0fe3db618a4080bc9da",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "last_command": [
+                0
+              ],
+              "first": [
+                0
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "simulation-4",
+            "key": "bb25ee6aeca2793ba8a2a36db11fda13d679118816d9a60b8cd448251e42d99f",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "last_command": [
+                3
+              ],
+              "first": [
+                0
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "simulation-1",
+            "key": "f435dd7fbfea5ad32ca86c6727858e826761aa96e101d5fce029c08427c65037",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "last_command": [
+                2
+              ],
+              "first": [
+                0
+              ],
+              "second": [
+                1
+              ],
+              "opposite": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "simulation-5",
+            "key": "1b0adbc74f64d46bbc7f05a1225a1ef8d46da84f393dd64194bee0a396dbaad4",
+            "label": 0,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "last_command": [
+                0
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "simulation-5",
+            "key": "a8369f14adc82fb2e41ef3f782effd1b341b328bbbab5b083287808e8d9ebc33",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "last_command": [
+                3
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "simulation-0",
+            "key": "28dbd815c25a995783d1aea32ba7617f74b207e9edb6661bda009507de3fd236",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "last_command": [
+                3
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "simulation-1",
+            "key": "a4cc01302d979e66ffbf2438bf1217b6a9ad88f626fc868bd2393bccd79dae1c",
+            "label": 1,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "last_command": [
+                1
+              ],
+              "first": [
+                0
+              ],
+              "second": [
+                1
+              ],
+              "opposite": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "simulation-0",
+            "key": "c40b3a2d3e183ce1f42d392334292d877aa45f57093de1f416544d4b41ab4e01",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "last_command": [
+                1
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "simulation-4",
+            "key": "496bfb123134710e3a2831d8fffec765a42041669ba35455d26325938bff3d9f",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "last_command": [
+                1
+              ],
+              "first": [
+                0
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "simulation-3",
+            "key": "9c4cec25625582a065ac709479a67cbb7ae81656bba4628a119739c1d39134c9",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "last_command": [
+                3
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "simulation-0",
+            "key": "860c0e0b1dc8e9a7f982cc475cdb31c991768d8a9b794036c81ed3c40eb6914d",
+            "label": 0,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "last_command": [
+                0
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "simulation-2",
+            "key": "45b143bc2c7128b33cc0e60d5f08f441a50191e4d591645254b449fdb61e6f2f",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "last_command": [
+                2
+              ],
+              "first": [
+                1
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "simulation-2",
+            "key": "680c4d2878c2650fa71d777dd6eb2624b7b7cb4fd07de9d67829e17e243a35b1",
+            "label": 1,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "last_command": [
+                1
+              ],
+              "first": [
+                1
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "simulation-4",
+            "key": "1c798b7e73a63cdfe67835a41814445dc8e38a3164127a5b065555da5c0abc8c",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "last_command": [
+                2
+              ],
+              "first": [
+                0
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "simulation-0",
+            "key": "e6947c5c33e999ccd007c7443ea4d3ca9bcaeabf5d60b0994d2f29bc4bfc7c90",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "last_command": [
+                2
+              ],
+              "first": [
+                2
+              ],
+              "second": [
+                3
+              ],
+              "opposite": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "simulation-1",
+            "key": "8232f43b60a676022f23b9a16d2b0fda5e712ff4de27163fe47add20c012b717",
+            "label": 0,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "last_command": [
+                0
+              ],
+              "first": [
+                0
+              ],
+              "second": [
+                1
+              ],
+              "opposite": [
+                3
+              ]
+            }
+          }
+        ],
+        "n": 24,
+        "distinct": [
+          3,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "hits": {
+          "correct": {
+            "matches": [
+              10,
+              10,
+              24
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first": {
+            "matches": [
+              1,
+              10,
+              24
+            ],
+            "disagreement": [
+              0,
+              9,
+              18
+            ]
+          },
+          "last_command": {
+            "matches": [
+              10,
+              10,
+              24
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "opposite": {
+            "matches": [
+              5,
+              10,
+              24
+            ],
+            "disagreement": [
+              5,
+              10,
+              24
+            ]
+          },
+          "second": {
+            "matches": [
+              7,
+              10,
+              24
+            ],
+            "disagreement": [
+              5,
+              8,
+              18
+            ]
+          }
+        },
+        "success": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "tot": 10,
+        "constant": 2,
+        "valid": 24,
+        "choices": [
+          0,
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "ds": "bridge1",
+        "run": "stock-bridge1",
+        "task": "relation",
+        "data": [
+          {
+            "group": "relation-1-1",
+            "key": "2a957533d2e4ee2e37ac5d279b6cf18e2caa09a14024bb764b2ec0a1d6642761",
+            "label": 1,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "missing": [
+                1
+              ],
+              "row0": [
+                0
+              ],
+              "row1": [
+                2
+              ],
+              "row2": [
+                3
+              ],
+              "shown": [
+                0,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "group": "relation-1-1",
+            "key": "9bb0303cdcb2617ce0f5389d1cb7dd5cd11d48a13065e37b1ef5d5251de39dff",
+            "label": 2,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "missing": [
+                2
+              ],
+              "row0": [
+                0
+              ],
+              "row1": [
+                3
+              ],
+              "row2": [
+                1
+              ],
+              "shown": [
+                0,
+                3,
+                1
+              ]
+            }
+          },
+          {
+            "group": "relation-3-1",
+            "key": "5a9d2344fcf05ca011a1dc88735e47c3bc8f2a9d1e2d1f4612b61ea310cd5aec",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "missing": [
+                3
+              ],
+              "row0": [
+                0
+              ],
+              "row1": [
+                1
+              ],
+              "row2": [
+                2
+              ],
+              "shown": [
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "group": "relation-2-1",
+            "key": "1bcdbae3081b679801ff163fa9f0b71701eac4d790974a9d47880dcc03f9fbdf",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "missing": [
+                2
+              ],
+              "row0": [
+                3
+              ],
+              "row1": [
+                1
+              ],
+              "row2": [
+                0
+              ],
+              "shown": [
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "group": "relation-2-1",
+            "key": "68b90226cfcb1d563b6b2579623d41cac290f0e98f92a34e215ad725b9e11619",
+            "label": 0,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "missing": [
+                0
+              ],
+              "row0": [
+                3
+              ],
+              "row1": [
+                1
+              ],
+              "row2": [
+                2
+              ],
+              "shown": [
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "group": "relation-1-1",
+            "key": "e78a6f89448b768f1a6de72375e22cae87eed612fbd8c5ce89c7b026aa24d9a4",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "missing": [
+                3
+              ],
+              "row0": [
+                0
+              ],
+              "row1": [
+                2
+              ],
+              "row2": [
+                1
+              ],
+              "shown": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          {
+            "group": "relation-0-1",
+            "key": "422b28335ab83387200f5d0638bd939c4b1cbb4e82b9a19f7724f7aecd9afb1d",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "missing": [
+                2
+              ],
+              "row0": [
+                0
+              ],
+              "row1": [
+                3
+              ],
+              "row2": [
+                1
+              ],
+              "shown": [
+                0,
+                3,
+                1
+              ]
+            }
+          },
+          {
+            "group": "relation-0-1",
+            "key": "2f5e7ad5f2949b0222582665265638d4ddef8551732df4e2260089105159fb9d",
+            "label": 3,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "missing": [
+                3
+              ],
+              "row0": [
+                0
+              ],
+              "row1": [
+                2
+              ],
+              "row2": [
+                1
+              ],
+              "shown": [
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          {
+            "group": "relation-2-1",
+            "key": "49be1730e0f8b1efcc968a7f7453140e4226dc8f72503b70d26d0595b61d4990",
+            "label": 3,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "missing": [
+                3
+              ],
+              "row0": [
+                2
+              ],
+              "row1": [
+                1
+              ],
+              "row2": [
+                0
+              ],
+              "shown": [
+                2,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "group": "relation-3-1",
+            "key": "de54655fb1abdec50b0333c8fc2187049206c59bb6e1551e640e8a39b130cf51",
+            "label": 0,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "missing": [
+                0
+              ],
+              "row0": [
+                3
+              ],
+              "row1": [
+                1
+              ],
+              "row2": [
+                2
+              ],
+              "shown": [
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "group": "relation-3-1",
+            "key": "ff3c55cba0b780eadb142dd67ff8765b2c4c11f6e6145c2407f90bd7f3966c87",
+            "label": 1,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "missing": [
+                1
+              ],
+              "row0": [
+                0
+              ],
+              "row1": [
+                3
+              ],
+              "row2": [
+                2
+              ],
+              "shown": [
+                0,
+                3,
+                2
+              ]
+            }
+          },
+          {
+            "group": "relation-0-1",
+            "key": "9badf6dc9c401714797efc4adf65c9d0d1bf13a30afd2001161acf668eedcec8",
+            "label": 1,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "missing": [
+                1
+              ],
+              "row0": [
+                0
+              ],
+              "row1": [
+                3
+              ],
+              "row2": [
+                2
+              ],
+              "shown": [
+                0,
+                3,
+                2
+              ]
+            }
+          },
+          {
+            "group": "relation-3-1",
+            "key": "10b3a8ec6d2d28b66b1eac69ebbf47541193ba0dc61027f1654369be5a6e0f2f",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "missing": [
+                2
+              ],
+              "row0": [
+                0
+              ],
+              "row1": [
+                1
+              ],
+              "row2": [
+                3
+              ],
+              "shown": [
+                0,
+                1,
+                3
+              ]
+            }
+          },
+          {
+            "group": "relation-2-1",
+            "key": "d22e17009149f0a196d51e51996d52db8fcc46bd21d5c82b92dd8b88bd176818",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "missing": [
+                1
+              ],
+              "row0": [
+                3
+              ],
+              "row1": [
+                2
+              ],
+              "row2": [
+                0
+              ],
+              "shown": [
+                3,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "group": "relation-0-1",
+            "key": "c7307ebab8675d77f7462d4d5ff4ebe5d6003fbd7e218fc0df1e8b3b47e69949",
+            "label": 0,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "missing": [
+                0
+              ],
+              "row0": [
+                2
+              ],
+              "row1": [
+                3
+              ],
+              "row2": [
+                1
+              ],
+              "shown": [
+                2,
+                3,
+                1
+              ]
+            }
+          },
+          {
+            "group": "relation-1-1",
+            "key": "cac2521533ea47c5214fdd728b3c5b7afff2086b4cf8a99e6f089a3774af30a4",
+            "label": 0,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "missing": [
+                0
+              ],
+              "row0": [
+                3
+              ],
+              "row1": [
+                2
+              ],
+              "row2": [
+                1
+              ],
+              "shown": [
+                3,
+                2,
+                1
+              ]
+            }
+          }
+        ],
+        "n": 16,
+        "distinct": [
+          2,
+          1,
+          1,
+          2
+        ],
+        "hits": {
+          "correct": {
+            "matches": [
+              4,
+              4,
+              16
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "missing": {
+            "matches": [
+              4,
+              4,
+              16
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "row0": {
+            "matches": [
+              5,
+              4,
+              16
+            ],
+            "disagreement": [
+              5,
+              4,
+              16
+            ]
+          },
+          "row1": {
+            "matches": [
+              6,
+              4,
+              16
+            ],
+            "disagreement": [
+              6,
+              4,
+              16
+            ]
+          },
+          "row2": {
+            "matches": [
+              1,
+              4,
+              16
+            ],
+            "disagreement": [
+              1,
+              4,
+              16
+            ]
+          },
+          "shown": {
+            "matches": [
+              12,
+              4,
+              16
+            ],
+            "disagreement": [
+              12,
+              4,
+              16
+            ]
+          }
+        },
+        "success": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "tot": 4,
+        "constant": 2,
+        "valid": 16,
+        "choices": [
+          2,
+          5,
+          2,
+          7
+        ]
+      },
+      {
+        "ds": "bridge1",
+        "run": "stock-bridge1",
+        "task": "depth3",
+        "data": [
+          {
+            "group": "depth3-3-1",
+            "key": "7f5a260aab81c48764f9f8d21b8af6c99063f68e24f706e15cfbe0b9c67f3686",
+            "label": 0,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "near": [
+                0
+              ],
+              "far": [
+                3
+              ],
+              "lowtop": [
+                0
+              ],
+              "hightop": [
+                3
+              ],
+              "tall": [
+                1
+              ],
+              "short": [
+                2
+              ],
+              "left": [
+                2
+              ],
+              "right": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "depth3-3-1",
+            "key": "228f773f1ded0ada545d42fbf598b362dd709ff2e006b145eda729eae292270f",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "near": [
+                3
+              ],
+              "far": [
+                1
+              ],
+              "lowtop": [
+                2
+              ],
+              "hightop": [
+                1
+              ],
+              "tall": [
+                1
+              ],
+              "short": [
+                2
+              ],
+              "left": [
+                2
+              ],
+              "right": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "depth3-0-1",
+            "key": "26f57db29dae3fc844b73d08c1465a5eff3cc04c4baccaf712830f5335ba1ecb",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "near": [
+                3
+              ],
+              "far": [
+                1
+              ],
+              "lowtop": [
+                0
+              ],
+              "hightop": [
+                2
+              ],
+              "tall": [
+                3
+              ],
+              "short": [
+                1
+              ],
+              "left": [
+                2
+              ],
+              "right": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth3-0-1",
+            "key": "605d3ec3b067f4c9bd0cb1dad39150815aac54ae20a13ac3d0e7f8a480d31912",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "near": [
+                2
+              ],
+              "far": [
+                3
+              ],
+              "lowtop": [
+                1
+              ],
+              "hightop": [
+                3
+              ],
+              "tall": [
+                3
+              ],
+              "short": [
+                1
+              ],
+              "left": [
+                2
+              ],
+              "right": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth3-2-1",
+            "key": "ee4eebaa3dd4e22ebb5e7393bf0dbeb403eae819070234bb901003d9df0312af",
+            "label": 2,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "near": [
+                2
+              ],
+              "far": [
+                3
+              ],
+              "lowtop": [
+                1
+              ],
+              "hightop": [
+                0
+              ],
+              "tall": [
+                0
+              ],
+              "short": [
+                1
+              ],
+              "left": [
+                0
+              ],
+              "right": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "depth3-0-1",
+            "key": "5bd589a601ac40dfcd8f5bf08fdd4a41d81d4c097854a3932017b0be22e49668",
+            "label": 0,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "near": [
+                0
+              ],
+              "far": [
+                3
+              ],
+              "lowtop": [
+                0
+              ],
+              "hightop": [
+                3
+              ],
+              "tall": [
+                3
+              ],
+              "short": [
+                1
+              ],
+              "left": [
+                2
+              ],
+              "right": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth3-1-1",
+            "key": "dd29921b3047be8f08fae8a98874a93af7f8151424e495e4dc1da86d7a8769b7",
+            "label": 0,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "near": [
+                0
+              ],
+              "far": [
+                1
+              ],
+              "lowtop": [
+                0
+              ],
+              "hightop": [
+                1
+              ],
+              "tall": [
+                3
+              ],
+              "short": [
+                0
+              ],
+              "left": [
+                0
+              ],
+              "right": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth3-3-1",
+            "key": "662e1312d1983640a475cb4a5f8aa3b21bb9c01499e6e40c97b688207fb25ee7",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "near": [
+                2
+              ],
+              "far": [
+                1
+              ],
+              "lowtop": [
+                2
+              ],
+              "hightop": [
+                1
+              ],
+              "tall": [
+                1
+              ],
+              "short": [
+                2
+              ],
+              "left": [
+                2
+              ],
+              "right": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "depth3-0-1",
+            "key": "e92d1a04356aebdb8a6761428ce063db175608310f57a61eb62bfb58e76e9f92",
+            "label": 1,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "near": [
+                1
+              ],
+              "far": [
+                3
+              ],
+              "lowtop": [
+                1
+              ],
+              "hightop": [
+                3
+              ],
+              "tall": [
+                3
+              ],
+              "short": [
+                1
+              ],
+              "left": [
+                2
+              ],
+              "right": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth3-2-1",
+            "key": "78c3429d61808a95a6c253b2a91d7dfedca12e825b8dc2e5eadf931088788e66",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "near": [
+                3
+              ],
+              "far": [
+                2
+              ],
+              "lowtop": [
+                3
+              ],
+              "hightop": [
+                2
+              ],
+              "tall": [
+                0
+              ],
+              "short": [
+                1
+              ],
+              "left": [
+                0
+              ],
+              "right": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "depth3-2-1",
+            "key": "3bd84400cd84f4f4cb7b4fad48558c81fec6b3ad0ef2294c6bfc39792267d58f",
+            "label": 1,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "near": [
+                1
+              ],
+              "far": [
+                2
+              ],
+              "lowtop": [
+                1
+              ],
+              "hightop": [
+                2
+              ],
+              "tall": [
+                0
+              ],
+              "short": [
+                1
+              ],
+              "left": [
+                0
+              ],
+              "right": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "depth3-1-1",
+            "key": "91e1d68b2092d3cb72f30eb80cab271f10897edc0b476f8f2509f282ca3afc40",
+            "label": 1,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "near": [
+                1
+              ],
+              "far": [
+                3
+              ],
+              "lowtop": [
+                1
+              ],
+              "hightop": [
+                3
+              ],
+              "tall": [
+                3
+              ],
+              "short": [
+                0
+              ],
+              "left": [
+                0
+              ],
+              "right": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth3-1-1",
+            "key": "5caad48cbd91a28eb3345b9672ad90acbb3861286824ff18be19294fe6a9362b",
+            "label": 2,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "near": [
+                2
+              ],
+              "far": [
+                3
+              ],
+              "lowtop": [
+                2
+              ],
+              "hightop": [
+                3
+              ],
+              "tall": [
+                3
+              ],
+              "short": [
+                0
+              ],
+              "left": [
+                0
+              ],
+              "right": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth3-3-1",
+            "key": "4ae6ad283bdbb305f7358f4426a7ae3e48ef0c7cacfbe06f71a02427049e245a",
+            "label": 1,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "near": [
+                1
+              ],
+              "far": [
+                3
+              ],
+              "lowtop": [
+                2
+              ],
+              "hightop": [
+                3
+              ],
+              "tall": [
+                1
+              ],
+              "short": [
+                2
+              ],
+              "left": [
+                2
+              ],
+              "right": [
+                0
+              ]
+            }
+          },
+          {
+            "group": "depth3-2-1",
+            "key": "b3400c5c0222f2056605c3017c69bb24664bca38533758024b6ebdb98bb15650",
+            "label": 0,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "near": [
+                0
+              ],
+              "far": [
+                3
+              ],
+              "lowtop": [
+                1
+              ],
+              "hightop": [
+                3
+              ],
+              "tall": [
+                0
+              ],
+              "short": [
+                1
+              ],
+              "left": [
+                0
+              ],
+              "right": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "depth3-1-1",
+            "key": "f9f42a5030da47673af933da7b08cd2a849b97be469abf13bf9edf744e548aa0",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "near": [
+                3
+              ],
+              "far": [
+                1
+              ],
+              "lowtop": [
+                2
+              ],
+              "hightop": [
+                1
+              ],
+              "tall": [
+                3
+              ],
+              "short": [
+                0
+              ],
+              "left": [
+                0
+              ],
+              "right": [
+                2
+              ]
+            }
+          }
+        ],
+        "n": 16,
+        "distinct": [
+          2,
+          2,
+          3,
+          2
+        ],
+        "hits": {
+          "correct": {
+            "matches": [
+              8,
+              8,
+              16
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "far": {
+            "matches": [
+              5,
+              8,
+              16
+            ],
+            "disagreement": [
+              5,
+              8,
+              16
+            ]
+          },
+          "hightop": {
+            "matches": [
+              5,
+              8,
+              16
+            ],
+            "disagreement": [
+              5,
+              8,
+              16
+            ]
+          },
+          "left": {
+            "matches": [
+              5,
+              8,
+              16
+            ],
+            "disagreement": [
+              1,
+              4,
+              12
+            ]
+          },
+          "lowtop": {
+            "matches": [
+              5,
+              8,
+              16
+            ],
+            "disagreement": [
+              2,
+              5,
+              7
+            ]
+          },
+          "near": {
+            "matches": [
+              8,
+              8,
+              16
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "right": {
+            "matches": [
+              4,
+              8,
+              16
+            ],
+            "disagreement": [
+              3,
+              7,
+              12
+            ]
+          },
+          "short": {
+            "matches": [
+              4,
+              8,
+              16
+            ],
+            "disagreement": [
+              2,
+              6,
+              12
+            ]
+          },
+          "tall": {
+            "matches": [
+              7,
+              8,
+              16
+            ],
+            "disagreement": [
+              4,
+              5,
+              12
+            ]
+          }
+        },
+        "success": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "tot": 8,
+        "constant": 0,
+        "valid": 16,
+        "choices": [
+          2,
+          1,
+          3,
+          10
+        ]
+      },
+      {
+        "ds": "repeat",
+        "run": "stock-repeat",
+        "task": "depth",
+        "data": [
+          {
+            "group": "depth-0",
+            "key": "4e63118ca1e7cc27a25315052358b2f03ffd8d71969e731e4993327fb1546c45",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "highest": [
+                0
+              ],
+              "lowest_base": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth-2",
+            "key": "ec5bcc1b9e8674d2407c2915d55aaecda0f113af91a77cf8485bd625453e007e",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "highest": [
+                3
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-4",
+            "key": "81c91f171b4588c6dd15f35e4c1b826b9cf9a7bc02c3f3c7fd7e2e3875c5bf65",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "highest": [
+                2
+              ],
+              "lowest_base": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth-5",
+            "key": "84887c64942166c4737f1aaa620335940827a5cc7c1ce91e9cff1f86ee0b74f1",
+            "label": 0,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "highest": [
+                1
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-1",
+            "key": "2a4cabbc6f93c5b3ed6c95c4e01a1d4b6a2bcd659755fdba2feb6e94c8cb4737",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "highest": [
+                3
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-3",
+            "key": "6f7bbd2beb274da4b394338cf2d0b01821a98f3d743747c0d46cdc8d9a08d031",
+            "label": 0,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "highest": [
+                0
+              ],
+              "lowest_base": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "depth-2",
+            "key": "a109da8f93b8ee284712713865495a46dbb46b3832e0449e6f118f6e617f6198",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "highest": [
+                3
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-4",
+            "key": "8484eccac8a7abad327922591fdc92120af5307358e78c8c387cea32d6d0ff9e",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "highest": [
+                2
+              ],
+              "lowest_base": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth-5",
+            "key": "616121711fa378ad4de5f5c7da431cb21c87b45698e47056dd70af2877ddfb82",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "highest": [
+                1
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-2",
+            "key": "2d6cab2ab03b8772108150e5c9b552d3b5067b0a8ed5b1128e5cac3d8a14609b",
+            "label": 0,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "highest": [
+                0
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-1",
+            "key": "19c6e19a89afe255c94e0fddece98eb04edf593ae707b2d1911dcc9572630900",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "highest": [
+                1
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-1",
+            "key": "310a7293bfac411afea20b8fbc01b8c07a52ac7d26c0c83051a4ae8f7fef0c67",
+            "label": 0,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "highest": [
+                0
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-4",
+            "key": "6cec61d3545f7ab6671e8c34e4f6ed7b8806a21ce749dfa0b9afd86f97da7f83",
+            "label": 0,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "highest": [
+                0
+              ],
+              "lowest_base": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth-5",
+            "key": "f8a16791d3652529d941639599eff0ca4bd8eadc4467abc1abca0652eddb4110",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "highest": [
+                3
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-0",
+            "key": "5fec9ad3625b60ad899456d27d2184fda28e0d7448b2eedb96a159a9611795c2",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "highest": [
+                0
+              ],
+              "lowest_base": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth-3",
+            "key": "5194907f10ba9cfc2154117d45ecb0d48809fcd5f77e86e419b7f6346ce66789",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "highest": [
+                2
+              ],
+              "lowest_base": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "depth-0",
+            "key": "d4f89594959100478e07495b7b70ec9a11d69c6e21cd73d55f0e0705f7a3ca3b",
+            "label": 0,
+            "pred": 0,
+            "rules": {
+              "correct": [
+                0
+              ],
+              "highest": [
+                0
+              ],
+              "lowest_base": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth-3",
+            "key": "5be4d3179e2fb1bad0299ab48de8b6e265b241b6f8f1a7679ccc5adea4f346eb",
+            "label": 3,
+            "pred": 3,
+            "rules": {
+              "correct": [
+                3
+              ],
+              "highest": [
+                3
+              ],
+              "lowest_base": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "depth-5",
+            "key": "7e6e22d95a4c07122fca6793d872b0140c0576e42d1333f99441182c91c2b347",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "highest": [
+                2
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-3",
+            "key": "da3b90bc91d79813cd41e1bd5f97a8e661b99d081a7aa0cc4b072144f077ffc5",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "highest": [
+                1
+              ],
+              "lowest_base": [
+                1
+              ]
+            }
+          },
+          {
+            "group": "depth-1",
+            "key": "08711bddc6b23f7d789a0d6e78ba095fd4b6ca7062578eb189ee12a5a39c1bc8",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "highest": [
+                3
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-2",
+            "key": "f06b334072c3b6802384350f8fad25d4f7d55635b926e12e9919055732ae04a1",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "highest": [
+                3
+              ],
+              "lowest_base": [
+                2
+              ]
+            }
+          },
+          {
+            "group": "depth-0",
+            "key": "35b36a1f4f1d732e998a1088d7625a80df50e5f88478f62d6bdfa6bfb26ef174",
+            "label": 2,
+            "pred": 2,
+            "rules": {
+              "correct": [
+                2
+              ],
+              "highest": [
+                2
+              ],
+              "lowest_base": [
+                3
+              ]
+            }
+          },
+          {
+            "group": "depth-4",
+            "key": "45b48f89d7be0c668ce784a8bc89d6381850d1cbddc82e94ec999f1a98f5f375",
+            "label": 1,
+            "pred": 1,
+            "rules": {
+              "correct": [
+                1
+              ],
+              "highest": [
+                1
+              ],
+              "lowest_base": [
+                3
+              ]
+            }
+          }
+        ],
+        "n": 24,
+        "distinct": [
+          4,
+          3,
+          4,
+          4,
+          4,
+          4
+        ],
+        "hits": {
+          "correct": {
+            "matches": [
+              23,
+              23,
+              24
+            ],
+            "disagreement": [
+              0,
+              0,
+              0
+            ]
+          },
+          "highest": {
+            "matches": [
+              16,
+              23,
+              24
+            ],
+            "disagreement": [
+              0,
+              7,
+              7
+            ]
+          },
+          "lowest_base": {
+            "matches": [
+              6,
+              23,
+              24
+            ],
+            "disagreement": [
+              0,
+              17,
+              18
+            ]
+          }
+        },
+        "success": [
+          4,
+          3,
+          4,
+          4,
+          4,
+          4
+        ],
+        "tot": 23,
+        "constant": 0,
+        "valid": 24,
+        "choices": [
+          5,
+          6,
+          6,
+          7
+        ]
+      }
+    ],
+    "outcomes": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        1,
+        1,
+        3,
+        1,
+        1,
+        3,
+        3,
+        3,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        2,
+        2,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        3,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        1,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        1,
+        3,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        3,
+        3,
+        2,
+        3,
+        0,
+        3,
+        3,
+        3,
+        0,
+        3,
+        1,
+        3,
+        3,
+        2,
+        2,
+        3,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        3,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "source": "0055b886f0e231c0a57b409930b2935cf7b0eecaf7f742227685e5762fa4576a"
+  }
+}

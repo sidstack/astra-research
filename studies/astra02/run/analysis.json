@@ -1,0 +1,1887 @@
+{
+  "ctrl": {
+    "draw_changed": 0,
+    "points_changed": 0,
+    "median_error": 8.065,
+    "sentinels": [
+      [
+        "coding",
+        true
+      ],
+      [
+        "coding",
+        true
+      ],
+      [
+        "language",
+        true
+      ],
+      [
+        "tool",
+        false
+      ],
+      [
+        "reasoning",
+        false
+      ],
+      [
+        "high",
+        true
+      ]
+    ],
+    "selected": {
+      "i": 19,
+      "h": 18,
+      "answer": " blue",
+      "label": "red",
+      "margin": -0.570108792249562
+    },
+    "motion_errors": [
+      [
+        0,
+        1
+      ],
+      [
+        19,
+        18
+      ]
+    ],
+    "motion": [
+      {
+        "i": 1,
+        "h": 0,
+        "answer": " red",
+        "label": "red",
+        "margin": 0.45201948341335696
+      },
+      {
+        "i": 0,
+        "h": 1,
+        "answer": " blue",
+        "label": "red",
+        "margin": -0.3889096323923415
+      },
+      {
+        "i": 2,
+        "h": 0,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -3.914403031555602
+      },
+      {
+        "i": 0,
+        "h": 2,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.2476921269028023
+      },
+      {
+        "i": 4,
+        "h": 3,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.5550513893785975
+      },
+      {
+        "i": 3,
+        "h": 4,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.4610089375431192
+      },
+      {
+        "i": 5,
+        "h": 3,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.640813799061674
+      },
+      {
+        "i": 3,
+        "h": 5,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.437508385450051
+      },
+      {
+        "i": 7,
+        "h": 6,
+        "answer": "red",
+        "label": "red",
+        "margin": 7.259923857159315
+      },
+      {
+        "i": 6,
+        "h": 7,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.385536753613983
+      },
+      {
+        "i": 8,
+        "h": 6,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -5.654130666040881
+      },
+      {
+        "i": 6,
+        "h": 8,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -4.708842524601345
+      },
+      {
+        "i": 10,
+        "h": 9,
+        "answer": " red",
+        "label": "red",
+        "margin": 1.31996472771976
+      },
+      {
+        "i": 9,
+        "h": 10,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.354008457004464
+      },
+      {
+        "i": 11,
+        "h": 9,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.6120493953749087
+      },
+      {
+        "i": 9,
+        "h": 11,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.757929605040981
+      },
+      {
+        "i": 13,
+        "h": 12,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.4870258590864482
+      },
+      {
+        "i": 12,
+        "h": 13,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.595660007430229
+      },
+      {
+        "i": 14,
+        "h": 12,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -7.269894802085952
+      },
+      {
+        "i": 12,
+        "h": 14,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.7656871292940246
+      },
+      {
+        "i": 16,
+        "h": 15,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.8747597293707345
+      },
+      {
+        "i": 15,
+        "h": 16,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.7926942491155735
+      },
+      {
+        "i": 17,
+        "h": 15,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -3.636241368639277
+      },
+      {
+        "i": 15,
+        "h": 17,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.93604271636657
+      },
+      {
+        "i": 19,
+        "h": 18,
+        "answer": " blue",
+        "label": "red",
+        "margin": -0.570108792249562
+      },
+      {
+        "i": 18,
+        "h": 19,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.1587524495501262
+      },
+      {
+        "i": 20,
+        "h": 18,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.597218066133848
+      },
+      {
+        "i": 18,
+        "h": 20,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -1.8175100070998678
+      },
+      {
+        "i": 22,
+        "h": 21,
+        "answer": "red",
+        "label": "red",
+        "margin": 0.28096603801168823
+      },
+      {
+        "i": 21,
+        "h": 22,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.860525921834972
+      },
+      {
+        "i": 23,
+        "h": 21,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.450093566682544
+      },
+      {
+        "i": 21,
+        "h": 23,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.019152842715204
+      }
+    ]
+  },
+  "delta": {
+    "draw_changed": 7,
+    "points_changed": 4,
+    "median_error": 7.7985,
+    "sentinels": [
+      [
+        "coding",
+        true
+      ],
+      [
+        "coding",
+        true
+      ],
+      [
+        "language",
+        true
+      ],
+      [
+        "tool",
+        false
+      ],
+      [
+        "reasoning",
+        false
+      ],
+      [
+        "high",
+        true
+      ]
+    ],
+    "selected": {
+      "i": 19,
+      "h": 18,
+      "answer": " blue",
+      "label": "red",
+      "margin": -0.5583329283172219
+    },
+    "motion_errors": [
+      [
+        0,
+        1
+      ],
+      [
+        19,
+        18
+      ]
+    ],
+    "motion": [
+      {
+        "i": 1,
+        "h": 0,
+        "answer": " red",
+        "label": "red",
+        "margin": 0.40628324266775306
+      },
+      {
+        "i": 0,
+        "h": 1,
+        "answer": " blue",
+        "label": "red",
+        "margin": -0.40197308223417516
+      },
+      {
+        "i": 2,
+        "h": 0,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -3.8663737115343944
+      },
+      {
+        "i": 0,
+        "h": 2,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.247404389931347
+      },
+      {
+        "i": 4,
+        "h": 3,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.5594662674998667
+      },
+      {
+        "i": 3,
+        "h": 4,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.477243008749255
+      },
+      {
+        "i": 5,
+        "h": 3,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.594225559833965
+      },
+      {
+        "i": 3,
+        "h": 5,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.427932089348936
+      },
+      {
+        "i": 7,
+        "h": 6,
+        "answer": "red",
+        "label": "red",
+        "margin": 7.2848187014799315
+      },
+      {
+        "i": 6,
+        "h": 7,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.403697183078316
+      },
+      {
+        "i": 8,
+        "h": 6,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -5.683823536083195
+      },
+      {
+        "i": 6,
+        "h": 8,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -4.699824109676231
+      },
+      {
+        "i": 10,
+        "h": 9,
+        "answer": " red",
+        "label": "red",
+        "margin": 1.33279893414837
+      },
+      {
+        "i": 9,
+        "h": 10,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.3519852584840772
+      },
+      {
+        "i": 11,
+        "h": 9,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.672688334817435
+      },
+      {
+        "i": 9,
+        "h": 11,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.751479342184681
+      },
+      {
+        "i": 13,
+        "h": 12,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.483072717114577
+      },
+      {
+        "i": 12,
+        "h": 13,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.623802426179406
+      },
+      {
+        "i": 14,
+        "h": 12,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -7.308142628453834
+      },
+      {
+        "i": 12,
+        "h": 14,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.783337809223026
+      },
+      {
+        "i": 16,
+        "h": 15,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.8664204980342065
+      },
+      {
+        "i": 15,
+        "h": 16,
+        "answer": " red",
+        "label": "red",
+        "margin": 1.27438553803367
+      },
+      {
+        "i": 17,
+        "h": 15,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -3.657738124907133
+      },
+      {
+        "i": 15,
+        "h": 17,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.9736187713426965
+      },
+      {
+        "i": 19,
+        "h": 18,
+        "answer": " blue",
+        "label": "red",
+        "margin": -0.5583329283172219
+      },
+      {
+        "i": 18,
+        "h": 19,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.149869097121821
+      },
+      {
+        "i": 20,
+        "h": 18,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.627727173739094
+      },
+      {
+        "i": 18,
+        "h": 20,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -1.779938642653004
+      },
+      {
+        "i": 22,
+        "h": 21,
+        "answer": "red",
+        "label": "red",
+        "margin": 0.27031024809913917
+      },
+      {
+        "i": 21,
+        "h": 22,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.846151037028814
+      },
+      {
+        "i": 23,
+        "h": 21,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.455543189142484
+      },
+      {
+        "i": 21,
+        "h": 23,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -5.944811703069954
+      }
+    ]
+  },
+  "neighbor": {
+    "draw_changed": 5,
+    "points_changed": 7,
+    "median_error": 8.058,
+    "sentinels": [
+      [
+        "coding",
+        true
+      ],
+      [
+        "coding",
+        true
+      ],
+      [
+        "language",
+        true
+      ],
+      [
+        "tool",
+        false
+      ],
+      [
+        "reasoning",
+        false
+      ],
+      [
+        "high",
+        true
+      ]
+    ],
+    "selected": {
+      "i": 19,
+      "h": 18,
+      "answer": " blue",
+      "label": "red",
+      "margin": -0.5554299512477081
+    },
+    "motion_errors": [
+      [
+        0,
+        1
+      ],
+      [
+        19,
+        18
+      ]
+    ],
+    "motion": [
+      {
+        "i": 1,
+        "h": 0,
+        "answer": " red",
+        "label": "red",
+        "margin": 0.4146581265451981
+      },
+      {
+        "i": 0,
+        "h": 1,
+        "answer": " blue",
+        "label": "red",
+        "margin": -0.35821905276611415
+      },
+      {
+        "i": 2,
+        "h": 0,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -3.906975436400678
+      },
+      {
+        "i": 0,
+        "h": 2,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.2445467611542957
+      },
+      {
+        "i": 4,
+        "h": 3,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.5825623329885947
+      },
+      {
+        "i": 3,
+        "h": 4,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.4558475986429023
+      },
+      {
+        "i": 5,
+        "h": 3,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.617914301097401
+      },
+      {
+        "i": 3,
+        "h": 5,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.459551163805679
+      },
+      {
+        "i": 7,
+        "h": 6,
+        "answer": "red",
+        "label": "red",
+        "margin": 7.273366179818527
+      },
+      {
+        "i": 6,
+        "h": 7,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.405313684650834
+      },
+      {
+        "i": 8,
+        "h": 6,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -5.665821130579948
+      },
+      {
+        "i": 6,
+        "h": 8,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -4.7085430516283555
+      },
+      {
+        "i": 10,
+        "h": 9,
+        "answer": " red",
+        "label": "red",
+        "margin": 1.3303879676394024
+      },
+      {
+        "i": 9,
+        "h": 10,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.3118516016050976
+      },
+      {
+        "i": 11,
+        "h": 9,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.6639754380712297
+      },
+      {
+        "i": 9,
+        "h": 11,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.7799808877203973
+      },
+      {
+        "i": 13,
+        "h": 12,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.4797609538162733
+      },
+      {
+        "i": 12,
+        "h": 13,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.6233606484828353
+      },
+      {
+        "i": 14,
+        "h": 12,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -7.298489038146847
+      },
+      {
+        "i": 12,
+        "h": 14,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.7941659490540935
+      },
+      {
+        "i": 16,
+        "h": 15,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.89009805622392
+      },
+      {
+        "i": 15,
+        "h": 16,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.8378924616461867
+      },
+      {
+        "i": 17,
+        "h": 15,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -3.6395070805827436
+      },
+      {
+        "i": 15,
+        "h": 17,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.942948524872858
+      },
+      {
+        "i": 19,
+        "h": 18,
+        "answer": " blue",
+        "label": "red",
+        "margin": -0.5554299512477081
+      },
+      {
+        "i": 18,
+        "h": 19,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.1889602644244808
+      },
+      {
+        "i": 20,
+        "h": 18,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.624953129796991
+      },
+      {
+        "i": 18,
+        "h": 20,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -1.8256244159129076
+      },
+      {
+        "i": 22,
+        "h": 21,
+        "answer": "red",
+        "label": "red",
+        "margin": 0.2834561938941728
+      },
+      {
+        "i": 21,
+        "h": 22,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.8215200598413315
+      },
+      {
+        "i": 23,
+        "h": 21,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.447877693176798
+      },
+      {
+        "i": 21,
+        "h": 23,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.011052624048788
+      }
+    ]
+  },
+  "rank": {
+    "draw_changed": 9,
+    "points_changed": 7,
+    "median_error": 7.59,
+    "sentinels": [
+      [
+        "coding",
+        true
+      ],
+      [
+        "coding",
+        true
+      ],
+      [
+        "language",
+        true
+      ],
+      [
+        "tool",
+        true
+      ],
+      [
+        "reasoning",
+        false
+      ],
+      [
+        "high",
+        true
+      ]
+    ],
+    "leak": 0.8923167302999828,
+    "selected": {
+      "i": 19,
+      "h": 18,
+      "answer": "red",
+      "label": "red",
+      "margin": 1.6428512616533857
+    },
+    "motion_errors": [],
+    "motion": [
+      {
+        "i": 1,
+        "h": 0,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.3340852020658676
+      },
+      {
+        "i": 0,
+        "h": 1,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.0857034649239927
+      },
+      {
+        "i": 2,
+        "h": 0,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -2.151396319112107
+      },
+      {
+        "i": 0,
+        "h": 2,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.1598324787216896
+      },
+      {
+        "i": 4,
+        "h": 3,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.21724609909174
+      },
+      {
+        "i": 3,
+        "h": 4,
+        "answer": "red",
+        "label": "red",
+        "margin": 5.399317474220839
+      },
+      {
+        "i": 5,
+        "h": 3,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.575949423964022
+      },
+      {
+        "i": 3,
+        "h": 5,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.9670495536808534
+      },
+      {
+        "i": 7,
+        "h": 6,
+        "answer": "red",
+        "label": "red",
+        "margin": 9.027189310820953
+      },
+      {
+        "i": 6,
+        "h": 7,
+        "answer": "red",
+        "label": "red",
+        "margin": 5.121568348826723
+      },
+      {
+        "i": 8,
+        "h": 6,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -4.961036096749904
+      },
+      {
+        "i": 6,
+        "h": 8,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.737391472557186
+      },
+      {
+        "i": 10,
+        "h": 9,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.921184557207666
+      },
+      {
+        "i": 9,
+        "h": 10,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.588420644625032
+      },
+      {
+        "i": 11,
+        "h": 9,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.46681483742334
+      },
+      {
+        "i": 9,
+        "h": 11,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.380846555523646
+      },
+      {
+        "i": 13,
+        "h": 12,
+        "answer": "red",
+        "label": "red",
+        "margin": 5.101216646306007
+      },
+      {
+        "i": 12,
+        "h": 13,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.882784308309497
+      },
+      {
+        "i": 14,
+        "h": 12,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -4.8759880658541
+      },
+      {
+        "i": 12,
+        "h": 14,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -1.4943796029175367
+      },
+      {
+        "i": 16,
+        "h": 15,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.294161150507106
+      },
+      {
+        "i": 15,
+        "h": 16,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.53607465499324
+      },
+      {
+        "i": 17,
+        "h": 15,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -2.9318780826194937
+      },
+      {
+        "i": 15,
+        "h": 17,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.675863454044924
+      },
+      {
+        "i": 19,
+        "h": 18,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.6428512616533857
+      },
+      {
+        "i": 18,
+        "h": 19,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.8024535444639445
+      },
+      {
+        "i": 20,
+        "h": 18,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.227830691174189
+      },
+      {
+        "i": 18,
+        "h": 20,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -0.39672017493028777
+      },
+      {
+        "i": 22,
+        "h": 21,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.9431560272206565
+      },
+      {
+        "i": 21,
+        "h": 22,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.431511534201228
+      },
+      {
+        "i": 23,
+        "h": 21,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -4.866876094045835
+      },
+      {
+        "i": 21,
+        "h": 23,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.108166585806743
+      }
+    ]
+  },
+  "protected": {
+    "draw_changed": 7,
+    "points_changed": 5,
+    "median_error": 8.2005,
+    "sentinels": [
+      [
+        "coding",
+        true
+      ],
+      [
+        "coding",
+        true
+      ],
+      [
+        "language",
+        true
+      ],
+      [
+        "tool",
+        true
+      ],
+      [
+        "reasoning",
+        false
+      ],
+      [
+        "high",
+        true
+      ]
+    ],
+    "leak": 0.020153794046866357,
+    "selected": {
+      "i": 19,
+      "h": 18,
+      "answer": "red",
+      "label": "red",
+      "margin": 1.6586342624664827
+    },
+    "motion_errors": [],
+    "motion": [
+      {
+        "i": 1,
+        "h": 0,
+        "answer": " red",
+        "label": "red",
+        "margin": 0.5743098498515833
+      },
+      {
+        "i": 0,
+        "h": 1,
+        "answer": "red",
+        "label": "red",
+        "margin": 0.32726173460375624
+      },
+      {
+        "i": 2,
+        "h": 0,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -3.643583298446928
+      },
+      {
+        "i": 0,
+        "h": 2,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.9972380092588256
+      },
+      {
+        "i": 4,
+        "h": 3,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.5849282362597914
+      },
+      {
+        "i": 3,
+        "h": 4,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.748078611554054
+      },
+      {
+        "i": 5,
+        "h": 3,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.608217276653787
+      },
+      {
+        "i": 3,
+        "h": 5,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.449881976375369
+      },
+      {
+        "i": 7,
+        "h": 6,
+        "answer": "red",
+        "label": "red",
+        "margin": 7.238178905674502
+      },
+      {
+        "i": 6,
+        "h": 7,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.420912954618291
+      },
+      {
+        "i": 8,
+        "h": 6,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -5.6605708622336195
+      },
+      {
+        "i": 6,
+        "h": 8,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -4.7588205100814145
+      },
+      {
+        "i": 10,
+        "h": 9,
+        "answer": " red",
+        "label": "red",
+        "margin": 1.460160832751011
+      },
+      {
+        "i": 9,
+        "h": 10,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.268376552537592
+      },
+      {
+        "i": 11,
+        "h": 9,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.6555123212256952
+      },
+      {
+        "i": 9,
+        "h": 11,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.603993262086011
+      },
+      {
+        "i": 13,
+        "h": 12,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.5030138334477736
+      },
+      {
+        "i": 12,
+        "h": 13,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.8259321636613626
+      },
+      {
+        "i": 14,
+        "h": 12,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -7.090290527246871
+      },
+      {
+        "i": 12,
+        "h": 14,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.6550816422893506
+      },
+      {
+        "i": 16,
+        "h": 15,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.33410260388122
+      },
+      {
+        "i": 15,
+        "h": 16,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.0813300291093277
+      },
+      {
+        "i": 17,
+        "h": 15,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -3.563796014339931
+      },
+      {
+        "i": 15,
+        "h": 17,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.965585722506363
+      },
+      {
+        "i": 19,
+        "h": 18,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.6586342624664827
+      },
+      {
+        "i": 18,
+        "h": 19,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.673312122421172
+      },
+      {
+        "i": 20,
+        "h": 18,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.079196815893239
+      },
+      {
+        "i": 18,
+        "h": 20,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -1.6150134945477517
+      },
+      {
+        "i": 22,
+        "h": 21,
+        "answer": "red",
+        "label": "red",
+        "margin": 0.7366815626580155
+      },
+      {
+        "i": 21,
+        "h": 22,
+        "answer": "red",
+        "label": "red",
+        "margin": 5.234409346406382
+      },
+      {
+        "i": 23,
+        "h": 21,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.334644304928183
+      },
+      {
+        "i": 21,
+        "h": 23,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.693648993582758
+      }
+    ]
+  },
+  "ablate": {
+    "draw_changed": 9,
+    "points_changed": 9,
+    "median_error": 8.058,
+    "sentinels": [
+      [
+        "coding",
+        true
+      ],
+      [
+        "coding",
+        true
+      ],
+      [
+        "language",
+        true
+      ],
+      [
+        "tool",
+        true
+      ],
+      [
+        "reasoning",
+        false
+      ],
+      [
+        "high",
+        true
+      ]
+    ],
+    "leak": 0.8909579067623745,
+    "selected": {
+      "i": 19,
+      "h": 18,
+      "answer": "red",
+      "label": "red",
+      "margin": 0.5937205491281335
+    },
+    "motion_errors": [],
+    "motion": [
+      {
+        "i": 1,
+        "h": 0,
+        "answer": " red",
+        "label": "red",
+        "margin": 0.7806134568721067
+      },
+      {
+        "i": 0,
+        "h": 1,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.2257101352397224
+      },
+      {
+        "i": 2,
+        "h": 0,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -2.7631860156693757
+      },
+      {
+        "i": 0,
+        "h": 2,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.8956768229365664
+      },
+      {
+        "i": 4,
+        "h": 3,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.899304935533524
+      },
+      {
+        "i": 3,
+        "h": 4,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.598741252983109
+      },
+      {
+        "i": 5,
+        "h": 3,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.368880260126954
+      },
+      {
+        "i": 3,
+        "h": 5,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.737629343762383
+      },
+      {
+        "i": 7,
+        "h": 6,
+        "answer": "red",
+        "label": "red",
+        "margin": 8.197455533093168
+      },
+      {
+        "i": 6,
+        "h": 7,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.146015099841165
+      },
+      {
+        "i": 8,
+        "h": 6,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -5.344721916429354
+      },
+      {
+        "i": 6,
+        "h": 8,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.5026708727608455
+      },
+      {
+        "i": 10,
+        "h": 9,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.880999383600038
+      },
+      {
+        "i": 9,
+        "h": 10,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.920977172109167
+      },
+      {
+        "i": 11,
+        "h": 9,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.0408092294007742
+      },
+      {
+        "i": 9,
+        "h": 11,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.9174261109691964
+      },
+      {
+        "i": 13,
+        "h": 12,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.7984128888331656
+      },
+      {
+        "i": 12,
+        "h": 13,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.069385128327822
+      },
+      {
+        "i": 14,
+        "h": 12,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -5.715890389138951
+      },
+      {
+        "i": 12,
+        "h": 14,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.0811471376559596
+      },
+      {
+        "i": 16,
+        "h": 15,
+        "answer": "red",
+        "label": "red",
+        "margin": 5.899063769111581
+      },
+      {
+        "i": 15,
+        "h": 16,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.5060865712866858
+      },
+      {
+        "i": 17,
+        "h": 15,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -2.941263252999466
+      },
+      {
+        "i": 15,
+        "h": 17,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.14863879182264
+      },
+      {
+        "i": 19,
+        "h": 18,
+        "answer": "red",
+        "label": "red",
+        "margin": 0.5937205491281335
+      },
+      {
+        "i": 18,
+        "h": 19,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.1248291312706997
+      },
+      {
+        "i": 20,
+        "h": 18,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.0184205176909815
+      },
+      {
+        "i": 18,
+        "h": 20,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -0.9726684490106272
+      },
+      {
+        "i": 22,
+        "h": 21,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.1279029049819216
+      },
+      {
+        "i": 21,
+        "h": 22,
+        "answer": "red",
+        "label": "red",
+        "margin": 5.674312934775276
+      },
+      {
+        "i": 23,
+        "h": 21,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -5.539392737316546
+      },
+      {
+        "i": 21,
+        "h": 23,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.8577239040845335
+      }
+    ]
+  },
+  "shared": {
+    "draw_changed": 6,
+    "points_changed": 4,
+    "median_error": 8.2005,
+    "sentinels": [
+      [
+        "coding",
+        true
+      ],
+      [
+        "coding",
+        true
+      ],
+      [
+        "language",
+        true
+      ],
+      [
+        "tool",
+        true
+      ],
+      [
+        "reasoning",
+        false
+      ],
+      [
+        "high",
+        true
+      ]
+    ],
+    "selected": {
+      "i": 19,
+      "h": 18,
+      "answer": "red",
+      "label": "red",
+      "margin": 0.712251119016876
+    },
+    "motion_errors": [],
+    "motion": [
+      {
+        "i": 1,
+        "h": 0,
+        "answer": " red",
+        "label": "red",
+        "margin": 0.9970359972112726
+      },
+      {
+        "i": 0,
+        "h": 1,
+        "answer": "red",
+        "label": "red",
+        "margin": 0.15176749007328252
+      },
+      {
+        "i": 2,
+        "h": 0,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -3.294179532989335
+      },
+      {
+        "i": 0,
+        "h": 2,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.2624307570744984
+      },
+      {
+        "i": 4,
+        "h": 3,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.4542408473775996
+      },
+      {
+        "i": 3,
+        "h": 4,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.5090434105401194
+      },
+      {
+        "i": 5,
+        "h": 3,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.420907385366819
+      },
+      {
+        "i": 3,
+        "h": 5,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.546448928118664
+      },
+      {
+        "i": 7,
+        "h": 6,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.87692460070981
+      },
+      {
+        "i": 6,
+        "h": 7,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.615735986845461
+      },
+      {
+        "i": 8,
+        "h": 6,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -5.593874304657479
+      },
+      {
+        "i": 6,
+        "h": 8,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -4.891859942942611
+      },
+      {
+        "i": 10,
+        "h": 9,
+        "answer": " red",
+        "label": "red",
+        "margin": 1.7154717629049487
+      },
+      {
+        "i": 9,
+        "h": 10,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.0876596902229685
+      },
+      {
+        "i": 11,
+        "h": 9,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.7538971446691805
+      },
+      {
+        "i": 9,
+        "h": 11,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -4.026630193441245
+      },
+      {
+        "i": 13,
+        "h": 12,
+        "answer": " red",
+        "label": "red",
+        "margin": 2.6422057925586095
+      },
+      {
+        "i": 12,
+        "h": 13,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.8604136774606324
+      },
+      {
+        "i": 14,
+        "h": 12,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -7.03049431858169
+      },
+      {
+        "i": 12,
+        "h": 14,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.827986120241504
+      },
+      {
+        "i": 16,
+        "h": 15,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.9074669286326698
+      },
+      {
+        "i": 15,
+        "h": 16,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.360244160627849
+      },
+      {
+        "i": 17,
+        "h": 15,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -3.517557006504068
+      },
+      {
+        "i": 15,
+        "h": 17,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.48951481103166
+      },
+      {
+        "i": 19,
+        "h": 18,
+        "answer": "red",
+        "label": "red",
+        "margin": 0.712251119016876
+      },
+      {
+        "i": 18,
+        "h": 19,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.556459933462066
+      },
+      {
+        "i": 20,
+        "h": 18,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.0568122835341445
+      },
+      {
+        "i": 18,
+        "h": 20,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -1.9861186966244397
+      },
+      {
+        "i": 22,
+        "h": 21,
+        "answer": "red",
+        "label": "red",
+        "margin": 0.13003229086412824
+      },
+      {
+        "i": 21,
+        "h": 22,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.89792442560108
+      },
+      {
+        "i": 23,
+        "h": 21,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -6.243846340982658
+      },
+      {
+        "i": 21,
+        "h": 23,
+        "answer": " blue",
+        "label": "blue",
+        "margin": -5.996992236336765
+      }
+    ]
+  }
+}

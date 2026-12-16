@@ -1,0 +1,5 @@
+The screenshot shows a continuous stroke consisting of three vertical rises and three horizontal treads ascending to the right in Google Chrome Sketchbook.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[220,730],[220,587],[300,587],[300,443],[381,443],[381,300],[462,300]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

@@ -1,0 +1,13 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":111,"y":509}
+Executed click
+Step 2 proposed {"action":"scroll","amount":-3}
+Executed scroll
+Step 3 proposed {"action":"click","x":112,"y":692}
+Executed click
+Step 4 proposed {"action":"click","x":112,"y":162}
+Executed click
+Step 5 proposed {"action":"click","x":112,"y":162}
+Step 6 proposed {"action":"click","x":112,"y":162}
+Step 7 proposed {"action":"click","x":112,"y":162}
+Unable to confirm completion. The saved list shows Pine and Olive as checked, while Maple is not visible in the current view.

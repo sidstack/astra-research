@@ -1,0 +1,560 @@
+{
+  "mismatch": [
+    [
+      4,
+      [
+        "[1,0,0]",
+        "[1,1,0]"
+      ]
+    ],
+    [
+      7,
+      [
+        "[0,1,0]",
+        "[0,0,1]"
+      ]
+    ],
+    [
+      8,
+      [
+        "[1,1,0]",
+        "[0,1,0]"
+      ]
+    ],
+    [
+      9,
+      [
+        "[-1, 0, 0]",
+        "[-1, 1, 0]"
+      ]
+    ],
+    [
+      11,
+      [
+        "[0,1,0]",
+        "[0,0,-1]"
+      ]
+    ],
+    [
+      12,
+      [
+        "[-1,0,0]",
+        "[-1,1,0]"
+      ]
+    ],
+    [
+      13,
+      [
+        "[0,1,0]",
+        "[0,0,1]"
+      ]
+    ],
+    [
+      14,
+      [
+        "[-1, -1, 0]",
+        "[-1,1,0]"
+      ]
+    ],
+    [
+      20,
+      [
+        "[-1,0,0]",
+        "[1,0,-1]"
+      ]
+    ],
+    [
+      21,
+      [
+        "[1,-1,0]",
+        "[1, 0, 0]"
+      ]
+    ],
+    [
+      22,
+      [
+        "[0,1,0]",
+        "[1,0,1]"
+      ]
+    ],
+    [
+      23,
+      [
+        "[0,1,0]",
+        "[0,0,-1]"
+      ]
+    ],
+    [
+      26,
+      [
+        "[0, -1, 0]",
+        "[0,1,0]"
+      ]
+    ],
+    [
+      28,
+      [
+        "[1,0,-1]",
+        "[-1,-1,0]"
+      ]
+    ],
+    [
+      29,
+      [
+        "[0,0,-1]",
+        "[-1,-1,0]"
+      ]
+    ]
+  ],
+  "incomplete": [],
+  "clean": {
+    "all": {
+      "n": 17,
+      "valid": 17,
+      "correct": 8,
+      "matched": 33,
+      "changed": [],
+      "n_pred": {
+        "1": 5,
+        "0": 8,
+        "2": 4
+      },
+      "mtp": 11
+    },
+    "multi": {
+      "n": 8,
+      "valid": 8,
+      "correct": 0,
+      "matched": 8,
+      "changed": [],
+      "n_pred": {
+        "1": 4,
+        "2": 4
+      },
+      "mtp": 4
+    },
+    "single": {
+      "n": 1,
+      "valid": 1,
+      "correct": 0,
+      "matched": 1,
+      "changed": [],
+      "n_pred": {
+        "1": 1
+      },
+      "mtp": 0
+    },
+    "zero": {
+      "n": 8,
+      "valid": 8,
+      "correct": 8,
+      "matched": 24,
+      "changed": [],
+      "n_pred": {
+        "0": 8
+      },
+      "mtp": 7
+    }
+  },
+  "identity": {
+    "all": {
+      "n": 17,
+      "valid": 17,
+      "correct": 8,
+      "matched": 33,
+      "changed": [],
+      "n_pred": {
+        "1": 5,
+        "0": 8,
+        "2": 4
+      },
+      "mtp": 11
+    },
+    "multi": {
+      "n": 8,
+      "valid": 8,
+      "correct": 0,
+      "matched": 8,
+      "changed": [],
+      "n_pred": {
+        "1": 4,
+        "2": 4
+      },
+      "mtp": 4
+    },
+    "single": {
+      "n": 1,
+      "valid": 1,
+      "correct": 0,
+      "matched": 1,
+      "changed": [],
+      "n_pred": {
+        "1": 1
+      },
+      "mtp": 0
+    },
+    "zero": {
+      "n": 8,
+      "valid": 8,
+      "correct": 8,
+      "matched": 24,
+      "changed": [],
+      "n_pred": {
+        "0": 8
+      },
+      "mtp": 7
+    }
+  },
+  "chosen0": {
+    "all": {
+      "n": 17,
+      "valid": 17,
+      "correct": 7,
+      "matched": 30,
+      "changed": [
+        17,
+        25
+      ],
+      "n_pred": {
+        "1": 6,
+        "0": 7,
+        "2": 4
+      },
+      "mtp": 11
+    },
+    "multi": {
+      "n": 8,
+      "valid": 8,
+      "correct": 0,
+      "matched": 6,
+      "changed": [
+        17
+      ],
+      "n_pred": {
+        "1": 4,
+        "2": 4
+      },
+      "mtp": 4
+    },
+    "single": {
+      "n": 1,
+      "valid": 1,
+      "correct": 0,
+      "matched": 1,
+      "changed": [],
+      "n_pred": {
+        "1": 1
+      },
+      "mtp": 0
+    },
+    "zero": {
+      "n": 8,
+      "valid": 8,
+      "correct": 7,
+      "matched": 23,
+      "changed": [
+        25
+      ],
+      "n_pred": {
+        "0": 7,
+        "1": 1
+      },
+      "mtp": 7
+    }
+  },
+  "chosen1": {
+    "all": {
+      "n": 17,
+      "valid": 17,
+      "correct": 8,
+      "matched": 33,
+      "changed": [
+        3,
+        17,
+        27
+      ],
+      "n_pred": {
+        "1": 5,
+        "0": 8,
+        "2": 4
+      },
+      "mtp": 10
+    },
+    "multi": {
+      "n": 8,
+      "valid": 8,
+      "correct": 0,
+      "matched": 8,
+      "changed": [
+        3,
+        17,
+        27
+      ],
+      "n_pred": {
+        "1": 4,
+        "2": 4
+      },
+      "mtp": 3
+    },
+    "single": {
+      "n": 1,
+      "valid": 1,
+      "correct": 0,
+      "matched": 1,
+      "changed": [],
+      "n_pred": {
+        "1": 1
+      },
+      "mtp": 0
+    },
+    "zero": {
+      "n": 8,
+      "valid": 8,
+      "correct": 8,
+      "matched": 24,
+      "changed": [],
+      "n_pred": {
+        "0": 8
+      },
+      "mtp": 7
+    }
+  },
+  "chosen4": {
+    "all": {
+      "n": 17,
+      "valid": 17,
+      "correct": 8,
+      "matched": 33,
+      "changed": [
+        0,
+        3,
+        17,
+        27
+      ],
+      "n_pred": {
+        "0": 9,
+        "2": 3,
+        "1": 5
+      },
+      "mtp": 9
+    },
+    "multi": {
+      "n": 8,
+      "valid": 8,
+      "correct": 0,
+      "matched": 8,
+      "changed": [
+        0,
+        3,
+        17,
+        27
+      ],
+      "n_pred": {
+        "0": 1,
+        "2": 3,
+        "1": 4
+      },
+      "mtp": 2
+    },
+    "single": {
+      "n": 1,
+      "valid": 1,
+      "correct": 0,
+      "matched": 1,
+      "changed": [],
+      "n_pred": {
+        "1": 1
+      },
+      "mtp": 0
+    },
+    "zero": {
+      "n": 8,
+      "valid": 8,
+      "correct": 8,
+      "matched": 24,
+      "changed": [],
+      "n_pred": {
+        "0": 8
+      },
+      "mtp": 7
+    }
+  },
+  "control0": {
+    "all": {
+      "n": 17,
+      "valid": 17,
+      "correct": 8,
+      "matched": 33,
+      "changed": [
+        2,
+        24,
+        25,
+        31
+      ],
+      "n_pred": {
+        "1": 6,
+        "0": 7,
+        "2": 4
+      },
+      "mtp": 13
+    },
+    "multi": {
+      "n": 8,
+      "valid": 8,
+      "correct": 0,
+      "matched": 7,
+      "changed": [
+        2,
+        31
+      ],
+      "n_pred": {
+        "1": 4,
+        "2": 4
+      },
+      "mtp": 4
+    },
+    "single": {
+      "n": 1,
+      "valid": 1,
+      "correct": 1,
+      "matched": 3,
+      "changed": [
+        24
+      ],
+      "n_pred": {
+        "1": 1
+      },
+      "mtp": 1
+    },
+    "zero": {
+      "n": 8,
+      "valid": 8,
+      "correct": 7,
+      "matched": 23,
+      "changed": [
+        25
+      ],
+      "n_pred": {
+        "0": 7,
+        "1": 1
+      },
+      "mtp": 8
+    }
+  },
+  "control1": {
+    "all": {
+      "n": 17,
+      "valid": 17,
+      "correct": 7,
+      "matched": 30,
+      "changed": [
+        2,
+        17,
+        25,
+        27
+      ],
+      "n_pred": {
+        "1": 6,
+        "0": 7,
+        "2": 4
+      },
+      "mtp": 11
+    },
+    "multi": {
+      "n": 8,
+      "valid": 8,
+      "correct": 0,
+      "matched": 6,
+      "changed": [
+        2,
+        17,
+        27
+      ],
+      "n_pred": {
+        "1": 4,
+        "2": 4
+      },
+      "mtp": 3
+    },
+    "single": {
+      "n": 1,
+      "valid": 1,
+      "correct": 0,
+      "matched": 1,
+      "changed": [],
+      "n_pred": {
+        "1": 1
+      },
+      "mtp": 0
+    },
+    "zero": {
+      "n": 8,
+      "valid": 8,
+      "correct": 7,
+      "matched": 23,
+      "changed": [
+        25
+      ],
+      "n_pred": {
+        "0": 7,
+        "1": 1
+      },
+      "mtp": 8
+    }
+  },
+  "control4": {
+    "all": {
+      "n": 17,
+      "valid": 17,
+      "correct": 8,
+      "matched": 31,
+      "changed": [
+        17,
+        27
+      ],
+      "n_pred": {
+        "1": 6,
+        "0": 8,
+        "2": 3
+      },
+      "mtp": 10
+    },
+    "multi": {
+      "n": 8,
+      "valid": 8,
+      "correct": 0,
+      "matched": 6,
+      "changed": [
+        17,
+        27
+      ],
+      "n_pred": {
+        "1": 5,
+        "2": 3
+      },
+      "mtp": 3
+    },
+    "single": {
+      "n": 1,
+      "valid": 1,
+      "correct": 0,
+      "matched": 1,
+      "changed": [],
+      "n_pred": {
+        "1": 1
+      },
+      "mtp": 0
+    },
+    "zero": {
+      "n": 8,
+      "valid": 8,
+      "correct": 8,
+      "matched": 24,
+      "changed": [],
+      "n_pred": {
+        "0": 8
+      },
+      "mtp": 7
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[292,501],[500,167],[709,501],[500,834],[292,501]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The screenshot shows a large closed outline composed of four straight line segments forming a square shape. The shape is oriented resting on one corner, with its diagonals aligned horizontally and vertically. The horizontal and vertical spans are approximately equal, confirming correct proportions.

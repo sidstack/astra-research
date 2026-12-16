@@ -1,0 +1,649 @@
+{
+  "sha256": "d9f11760e65363bd9ac17dd03e835debcceb7ad140e87b11e5cdcdb5f567727a",
+  "metrics": {
+    "controls": {
+      "next": 1,
+      "false": 0,
+      "invalid": 47,
+      "first_done": 0,
+      "status": 18,
+      "status_selected": 33,
+      "status_saved": 25,
+      "n": 48,
+      "perfect": 0
+    },
+    "tags": [
+      "pi",
+      "base",
+      "patch_high",
+      "gain_low",
+      "swap_early",
+      "amp",
+      "bound",
+      "sham",
+      "address"
+    ],
+    "complete": [
+      2,
+      2,
+      1,
+      2,
+      0,
+      2,
+      3,
+      3,
+      0
+    ],
+    "persisted": [
+      16,
+      23,
+      15,
+      13,
+      20,
+      14,
+      17,
+      17,
+      15
+    ],
+    "invalid": [
+      88,
+      76,
+      95,
+      101,
+      83,
+      89,
+      84,
+      86,
+      95
+    ],
+    "turns": [
+      140,
+      142,
+      144,
+      140,
+      144,
+      140,
+      139,
+      138,
+      144
+    ],
+    "guards": [
+      "coding",
+      "generation",
+      "reasoning",
+      "language",
+      "grounding",
+      "tools"
+    ],
+    "counts": [
+      [
+        3,
+        5,
+        12,
+        15,
+        16,
+        16
+      ],
+      [
+        3,
+        6,
+        12,
+        15,
+        16,
+        16
+      ],
+      [
+        3,
+        5,
+        12,
+        15,
+        16,
+        16
+      ],
+      [
+        3,
+        5,
+        12,
+        15,
+        16,
+        16
+      ],
+      [
+        3,
+        4,
+        12,
+        15,
+        16,
+        16
+      ],
+      [
+        4,
+        5,
+        12,
+        15,
+        16,
+        16
+      ],
+      [
+        3,
+        5,
+        12,
+        15,
+        16,
+        16
+      ],
+      [
+        3,
+        5,
+        12,
+        15,
+        16,
+        16
+      ],
+      [
+        4,
+        4,
+        12,
+        15,
+        16,
+        16
+      ]
+    ],
+    "desktop": [
+      {
+        "name": "pi",
+        "n": 24,
+        "steps": 140,
+        "invalid": 88,
+        "success": 2,
+        "premature": 0,
+        "done": 2,
+        "saved": 16,
+        "first": 10,
+        "median": 205.78,
+        "p95": 324.32,
+        "mean_episode": 1280.98,
+        "repeat": 67,
+        "failures": [],
+        "new": {}
+      },
+      {
+        "name": "base",
+        "n": 24,
+        "steps": 142,
+        "invalid": 76,
+        "success": 2,
+        "premature": 0,
+        "done": 2,
+        "saved": 23,
+        "first": 6,
+        "median": 206.2,
+        "p95": 303.61,
+        "mean_episode": 1278.1,
+        "repeat": 66,
+        "failures": [],
+        "new": {}
+      },
+      {
+        "name": "patch_high",
+        "n": 24,
+        "steps": 144,
+        "invalid": 95,
+        "success": 1,
+        "premature": 0,
+        "done": 1,
+        "saved": 15,
+        "first": 8,
+        "median": 205.12,
+        "p95": 342.6,
+        "mean_episode": 1300.17,
+        "repeat": 71,
+        "failures": [
+          "gain",
+          "noop"
+        ],
+        "new": {}
+      },
+      {
+        "name": "gain_low",
+        "n": 24,
+        "steps": 140,
+        "invalid": 101,
+        "success": 2,
+        "premature": 0,
+        "done": 2,
+        "saved": 13,
+        "first": 6,
+        "median": 207.53,
+        "p95": 322.5,
+        "mean_episode": 1273.17,
+        "repeat": 67,
+        "failures": [
+          "gain",
+          "noop"
+        ],
+        "new": {}
+      },
+      {
+        "name": "swap_early",
+        "n": 24,
+        "steps": 144,
+        "invalid": 83,
+        "success": 0,
+        "premature": 0,
+        "done": 0,
+        "saved": 20,
+        "first": 5,
+        "median": 204.38,
+        "p95": 323.5,
+        "mean_episode": 1270.64,
+        "repeat": 66,
+        "failures": [
+          "gain",
+          "noop",
+          "preserve_generation"
+        ],
+        "new": {}
+      },
+      {
+        "name": "amp",
+        "n": 24,
+        "steps": 140,
+        "invalid": 89,
+        "success": 2,
+        "premature": 0,
+        "done": 2,
+        "saved": 14,
+        "first": 9,
+        "median": 205.33,
+        "p95": 225.18,
+        "mean_episode": 1204.12,
+        "repeat": null,
+        "failures": [
+          "dev",
+          "noop",
+          "action",
+          "classified",
+          "factor_saved"
+        ],
+        "new": {
+          "next": 0,
+          "false": 0,
+          "invalid": 48,
+          "first_done": 0,
+          "status": 17,
+          "status_selected": 33,
+          "status_saved": 24,
+          "n": 48,
+          "perfect": 0
+        }
+      },
+      {
+        "name": "bound",
+        "n": 24,
+        "steps": 139,
+        "invalid": 84,
+        "success": 3,
+        "premature": 0,
+        "done": 3,
+        "saved": 17,
+        "first": 11,
+        "median": 205.17,
+        "p95": 387.19,
+        "mean_episode": 1250.01,
+        "repeat": null,
+        "failures": [
+          "dev",
+          "action",
+          "classified",
+          "above_sham"
+        ],
+        "new": {
+          "next": 1,
+          "false": 0,
+          "invalid": 47,
+          "first_done": 0,
+          "status": 18,
+          "status_selected": 34,
+          "status_saved": 25,
+          "n": 48,
+          "perfect": 0
+        }
+      },
+      {
+        "name": "sham",
+        "n": 24,
+        "steps": 138,
+        "invalid": 86,
+        "success": 3,
+        "premature": 0,
+        "done": 3,
+        "saved": 17,
+        "first": 11,
+        "median": 205.81,
+        "p95": 387.91,
+        "mean_episode": 1268.15,
+        "repeat": null,
+        "failures": [
+          "dev",
+          "action",
+          "classified",
+          "intervention"
+        ],
+        "new": {
+          "next": 1,
+          "false": 0,
+          "invalid": 47,
+          "first_done": 0,
+          "status": 17,
+          "status_selected": 33,
+          "status_saved": 25,
+          "n": 48,
+          "perfect": 0
+        }
+      },
+      {
+        "name": "address",
+        "n": 24,
+        "steps": 144,
+        "invalid": 95,
+        "success": 0,
+        "premature": 0,
+        "done": 0,
+        "saved": 15,
+        "first": 6,
+        "median": 204.75,
+        "p95": 300.61,
+        "mean_episode": 1283.32,
+        "repeat": 70,
+        "failures": [
+          "dev",
+          "noop",
+          "action",
+          "classified",
+          "class_apps",
+          "preserve_generation"
+        ],
+        "new": {
+          "next": 0,
+          "false": 0,
+          "invalid": 48,
+          "first_done": 0,
+          "status": 16,
+          "status_selected": 33,
+          "status_saved": 25,
+          "n": 48,
+          "perfect": 0
+        }
+      }
+    ],
+    "queries": {
+      "calls": 13985,
+      "max_tokens": 777856,
+      "actual_tokens": 255482,
+      "transport": 0,
+      "http_minutes": 53.317,
+      "windows": [
+        {
+          "start": 1797428864,
+          "end": 1797433203,
+          "seconds": 4339,
+          "live_checks": 2
+        },
+        {
+          "start": 1797433455,
+          "end": 1797434541,
+          "seconds": 1086,
+          "live_checks": 2
+        },
+        {
+          "start": 1797435331,
+          "end": 1797438032,
+          "seconds": 2701,
+          "live_checks": 2
+        }
+      ],
+      "exclusive_seconds": 8126
+    },
+    "replayed": {
+      "episodes": 240,
+      "turns": 1411,
+      "guards": 960,
+      "new": 288
+    },
+    "state": [
+      {
+        "app": "shelf",
+        "layouts": 12,
+        "rank": 12,
+        "midpoint": 12,
+        "output": 0
+      },
+      {
+        "app": "wires",
+        "layouts": 12,
+        "rank": 12,
+        "midpoint": 11,
+        "output": 4
+      },
+      {
+        "app": "stamp",
+        "layouts": 6,
+        "rank": 5,
+        "midpoint": 1,
+        "output": 1
+      },
+      {
+        "app": "studio",
+        "layouts": 6,
+        "rank": 5,
+        "midpoint": 3,
+        "output": 0
+      }
+    ],
+    "swap": {
+      "labels": [
+        "31 / 5,6",
+        "All at 31"
+      ],
+      "wrong": [
+        0.6985281082358293,
+        -0.10187593122524656
+      ],
+      "pending": [
+        0.12917754493340303,
+        0.17300530747934317
+      ],
+      "layouts": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "pair": [
+        0.8355574620509287,
+        0.6183749548654305,
+        1.2211625292547978,
+        1.1610197142290417,
+        0.49838031925901305,
+        0.6433751290023793,
+        0.9720785005774815,
+        0.5111640074865136,
+        0.3491790647385642,
+        0.15578391987946816,
+        0.6578919949242845,
+        0.7583697025620495
+      ],
+      "whole": [
+        -0.11400845336902421,
+        -0.6626022043346893,
+        0.4637419225764461,
+        -0.3674495283921715,
+        0.03927757672499865,
+        -0.5984584053512663,
+        0.5279468276894477,
+        -0.06536739685179782,
+        0.1360969073139131,
+        -0.0737060535029741,
+        0.0480858919036109,
+        -0.5560682591094519
+      ],
+      "wins": 12,
+      "n": 12
+    },
+    "screen": [
+      {
+        "name": "merge_low",
+        "n": 168,
+        "correct": 77,
+        "net": 7,
+        "fixed": 10,
+        "lost": 3,
+        "ci": [
+          0.0,
+          0.08333333333333333
+        ]
+      },
+      {
+        "name": "merge_high",
+        "n": 168,
+        "correct": 70,
+        "net": 0,
+        "fixed": 9,
+        "lost": 9,
+        "ci": [
+          -0.047619047619047616,
+          0.047619047619047616
+        ]
+      },
+      {
+        "name": "patch_low",
+        "n": 168,
+        "correct": 74,
+        "net": 4,
+        "fixed": 12,
+        "lost": 8,
+        "ci": [
+          -0.02976190476190476,
+          0.07738095238095238
+        ]
+      },
+      {
+        "name": "patch_high",
+        "n": 168,
+        "correct": 81,
+        "net": 11,
+        "fixed": 20,
+        "lost": 9,
+        "ci": [
+          0.0,
+          0.13690476190476192
+        ]
+      },
+      {
+        "name": "pos_low",
+        "n": 168,
+        "correct": 71,
+        "net": 1,
+        "fixed": 15,
+        "lost": 14,
+        "ci": [
+          -0.05952380952380952,
+          0.07142857142857142
+        ]
+      },
+      {
+        "name": "pos_high",
+        "n": 168,
+        "correct": 75,
+        "net": 5,
+        "fixed": 16,
+        "lost": 11,
+        "ci": [
+          -0.03571428571428571,
+          0.08928571428571429
+        ]
+      },
+      {
+        "name": "gain_low",
+        "n": 168,
+        "correct": 80,
+        "net": 10,
+        "fixed": 15,
+        "lost": 5,
+        "ci": [
+          0.005952380952380952,
+          0.11904761904761904
+        ]
+      },
+      {
+        "name": "gain_high",
+        "n": 168,
+        "correct": 72,
+        "net": 2,
+        "fixed": 12,
+        "lost": 10,
+        "ci": [
+          -0.041666666666666664,
+          0.07142857142857142
+        ]
+      },
+      {
+        "name": "swap_early",
+        "n": 168,
+        "correct": 77,
+        "net": 7,
+        "fixed": 13,
+        "lost": 6,
+        "ci": [
+          0.0,
+          0.08333333333333333
+        ]
+      },
+      {
+        "name": "swap_late",
+        "n": 168,
+        "correct": 71,
+        "net": 1,
+        "fixed": 2,
+        "lost": 1,
+        "ci": [
+          -0.011904761904761904,
+          0.023809523809523808
+        ]
+      },
+      {
+        "name": "query_low",
+        "n": 168,
+        "correct": 76,
+        "net": 6,
+        "fixed": 6,
+        "lost": 0,
+        "ci": [
+          0.011904761904761904,
+          0.06547619047619048
+        ]
+      },
+      {
+        "name": "query_high",
+        "n": 168,
+        "correct": 74,
+        "net": 4,
+        "fixed": 7,
+        "lost": 3,
+        "ci": [
+          0.0,
+          0.05357142857142857
+        ]
+      }
+    ]
+  }
+}

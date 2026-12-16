@@ -1,0 +1,5 @@
+The screenshot displays a large, symmetric plus sign composed of five equal squares drawn with a single continuous blue stroke in the Sketchbook interface. The Pen is selected and the stroke is complete, satisfying all requirements.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[430,187],[570,187],[570,328],[710,328],[710,469],[570,469],[570,609],[430,609],[430,469],[290,469],[290,328],[430,328],[430,187]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

@@ -1,0 +1,5 @@
+The canvas displays a large, neat right isosceles triangle drawn in blue ink. The triangle has a horizontal base, a vertical side extending upwards from the bottom left, and a hypotenuse connecting the top of the vertical side to the right end of the base. This geometry places the right angle at the bottom left corner. The shape is rendered as a single continuous stroke in Sketchbook with the Pen tool active.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[176,815],[692,815],[176,299],[176,815]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

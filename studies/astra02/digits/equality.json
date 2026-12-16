@@ -1,0 +1,170 @@
+{
+  "cbased1": {
+    "position": 1,
+    "input": 15050,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cbased7": {
+    "position": 2,
+    "input": 17,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cbased24": {
+    "position": 2,
+    "input": 16,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cbased26": {
+    "position": 6,
+    "input": 220,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cbased28": {
+    "position": 6,
+    "input": 19,
+    "max_error": 5.960464477539063e-08,
+    "n": 5
+  },
+  "cbased29": {
+    "position": 6,
+    "input": 220,
+    "max_error": 0.0,
+    "n": 5
+  },
+  "cbaseg0": {
+    "position": 3,
+    "input": 18,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cbaseg2": {
+    "position": 1,
+    "input": 58,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cbaseg3": {
+    "position": 1,
+    "input": 58,
+    "max_error": 2.384185791015625e-07,
+    "n": 5
+  },
+  "cbaseg7": {
+    "position": 1,
+    "input": 58,
+    "max_error": 0.0,
+    "n": 5
+  },
+  "cbaseg9": {
+    "position": 3,
+    "input": 23,
+    "max_error": 2.9802322387695312e-08,
+    "n": 5
+  },
+  "cbaseg31": {
+    "position": 1,
+    "input": 58,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cbaseg42": {
+    "position": 8,
+    "input": 21,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cbaseg49": {
+    "position": 8,
+    "input": 19,
+    "max_error": 0.0,
+    "n": 5
+  },
+  "cpid1": {
+    "position": 1,
+    "input": 15050,
+    "max_error": 1.7881393432617188e-07,
+    "n": 5
+  },
+  "cpid7": {
+    "position": 2,
+    "input": 17,
+    "max_error": 1.7881393432617188e-07,
+    "n": 5
+  },
+  "cpid24": {
+    "position": 2,
+    "input": 16,
+    "max_error": 1.7881393432617188e-07,
+    "n": 5
+  },
+  "cpid26": {
+    "position": 6,
+    "input": 220,
+    "max_error": 5.960464477539063e-08,
+    "n": 5
+  },
+  "cpid28": {
+    "position": 6,
+    "input": 19,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cpid29": {
+    "position": 6,
+    "input": 220,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cpig0": {
+    "position": 3,
+    "input": 18,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  },
+  "cpig2": {
+    "position": 1,
+    "input": 58,
+    "max_error": 5.960464477539063e-08,
+    "n": 5
+  },
+  "cpig3": {
+    "position": 1,
+    "input": 58,
+    "max_error": 2.2351741790771484e-07,
+    "n": 5
+  },
+  "cpig7": {
+    "position": 1,
+    "input": 58,
+    "max_error": 0.0,
+    "n": 5
+  },
+  "cpig9": {
+    "position": 3,
+    "input": 23,
+    "max_error": 5.960464477539063e-08,
+    "n": 5
+  },
+  "cpig31": {
+    "position": 1,
+    "input": 58,
+    "max_error": 2.384185791015625e-07,
+    "n": 5
+  },
+  "cpig42": {
+    "position": 8,
+    "input": 21,
+    "max_error": 2.980232238769531e-07,
+    "n": 5
+  },
+  "cpig49": {
+    "position": 8,
+    "input": 19,
+    "max_error": 1.1920928955078125e-07,
+    "n": 5
+  }
+}

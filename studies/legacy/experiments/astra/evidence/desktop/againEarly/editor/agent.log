@@ -1,0 +1,13 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":56,"y":335}
+Executed click
+Step 2 proposed {"action":"click","x":114,"y":331}
+Executed click
+Step 3 proposed {"action":"drag","x":102,"y":334}
+Executed drag
+Step 4 proposed {"action":"replace_line"}
+Executed replace_line
+Step 5 proposed {"action":"press","key":"ctrl+s"}
+Executed press
+Step 6 proposed {"action":"done"}
+The west section displays retries = 6, the east section preserves retries = 2 and enabled = true, the west section preserves enabled = false, and the header status is Saved.

@@ -1,0 +1,13 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":135,"y":337}
+Executed click
+Step 2 proposed {"action":"click","x":58,"y":337}
+Executed click
+Step 3 proposed {"action":"click","x":91,"y":337}
+Executed click
+Step 4 proposed {"action":"replace_line"}
+Executed replace_line
+Step 5 proposed {"action":"press","key":"ctrl+s"}
+Executed press
+Step 6 proposed {"action":"done"}
+In the '[west]' section, 'retries = 6' is displayed. In the '[east]' section, 'retries = 2' is preserved. The header shows 'Saved'.

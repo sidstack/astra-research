@@ -1,0 +1,111 @@
+{
+  "sha256": "4394510be3f1345d260b7a859cebf2c10cac7cc7a3b39164b50ca8282bcb16be",
+  "metrics": {
+    "summaries": [
+      {
+        "size": 42733756416,
+        "arch": "qwen4exp",
+        "creator": "rad-convert Dec  5 2026 from pi-swarm/bf16",
+        "recipe": "1c97261ec8f52a476a8189447792aefc42a918ec7cd09de4cf5632207fa77392",
+        "vocab": "e06f6069dc9f1e0a221b62615ab06d519e0e85ae4647ee2ce60e7dcbbdff2245",
+        "strings": "50648833e54cf29e1eb0859053bbf74645befa3b83fd5e28329e2e351bdbfaab",
+        "enc": "f196099ced23dd992eee222053a25ed5edb71502a66af563be0b15e26fbc239f"
+      },
+      {
+        "size": 42733756416,
+        "arch": "qwen4exp",
+        "creator": "rad-convert Nov 29 2026 from work/hf",
+        "recipe": "1c97261ec8f52a476a8189447792aefc42a918ec7cd09de4cf5632207fa77392",
+        "vocab": "f97aa8259076484e883f3d61e01d5da4cb728526282b551b4511793f823af1b7",
+        "strings": "079eb598d0013ef60eea65639e247a62996de2ae44cb61ff96c8d2e3f635c38e",
+        "enc": "f196099ced23dd992eee222053a25ed5edb71502a66af563be0b15e26fbc239f"
+      }
+    ],
+    "entries": 22149,
+    "changed": [
+      "blk.3.attn_k.weight",
+      "blk.3.attn_output.weight",
+      "blk.3.attn_qg.weight",
+      "blk.3.attn_v.weight",
+      "blk.7.attn_k.weight",
+      "blk.7.attn_output.weight",
+      "blk.7.attn_qg.weight",
+      "blk.7.attn_v.weight",
+      "blk.11.attn_k.weight",
+      "blk.11.attn_output.weight",
+      "blk.11.attn_qg.weight",
+      "blk.11.attn_v.weight",
+      "blk.15.attn_k.weight",
+      "blk.15.attn_output.weight",
+      "blk.15.attn_qg.weight",
+      "blk.15.attn_v.weight",
+      "blk.19.attn_k.weight",
+      "blk.19.attn_output.weight",
+      "blk.19.attn_qg.weight",
+      "blk.19.attn_v.weight",
+      "blk.23.attn_k.weight",
+      "blk.23.attn_output.weight",
+      "blk.23.attn_qg.weight",
+      "blk.23.attn_v.weight",
+      "blk.27.attn_k.weight",
+      "blk.27.attn_output.weight",
+      "blk.27.attn_qg.weight",
+      "blk.27.attn_v.weight",
+      "blk.31.attn_k.weight",
+      "blk.31.attn_output.weight",
+      "blk.31.attn_qg.weight",
+      "blk.31.attn_v.weight",
+      "blk.35.attn_k.weight",
+      "blk.35.attn_output.weight",
+      "blk.35.attn_qg.weight",
+      "blk.35.attn_v.weight",
+      "blk.39.attn_k.weight",
+      "blk.39.attn_output.weight",
+      "blk.39.attn_qg.weight",
+      "blk.39.attn_v.weight"
+    ],
+    "vision": 333,
+    "correlation": [
+      [
+        0.9999999999999999,
+        0.6832568970927457,
+        0.5987812138908406,
+        0.495706510751097
+      ],
+      [
+        0.6832568970927457,
+        0.9999999999999999,
+        0.5390210761970152,
+        0.6011364301349292
+      ],
+      [
+        0.5987812138908407,
+        0.5390210761970152,
+        1.0,
+        0.6326079318516776
+      ],
+      [
+        0.49570651075109706,
+        0.6011364301349292,
+        0.6326079318516777,
+        0.9999999999999999
+      ]
+    ],
+    "energy": [
+      0.6937399219923175,
+      0.10595007881048756,
+      0.1357581893817011,
+      0.064551809815494
+    ],
+    "medianDC": 0.7406672221558159,
+    "p10p90": [
+      0.4955718920745501,
+      0.8202088130178519
+    ],
+    "pos": [
+      0.01007767766714096,
+      0.06574136018753052
+    ],
+    "samples": "cb8a28cf1a9a761276c02bb27b6016bd43fb618ebf506cb95683ac8485d2d61d"
+  }
+}

@@ -1,0 +1,92 @@
+
+vocab
+  kind          bpe
+  tokens        248077
+  merges        247587
+  specials      bos=-1 eos=248046 eot=248046 pad=248044 unk=-1 sep=-1  add_bos=0 add_eos=0
+  chat template 11895 bytes
+  chain (3 steps, in order)
+       0  pre.Split            flags=0x0  arg0="(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\r\n\p{L}\p{N}]?[\p{L}\p{M}]+..."  i=1
+       1  pre.ByteLevel        flags=0x0
+       2  dec.ByteLevel        flags=0x0
+  token types   normal=248044 unknown=0 control=27 user=6 byte=0
+  control/user  (the tokens a turn can end on; eos/eot marked)
+      248044   control  "<|endoftext|>"
+      248045   control  "<|im_start|>"
+      248046   control  "<|im_end|>" <- eos
+      248047   control  "<|object_ref_start|>"
+      248048   control  "<|object_ref_end|>"
+      248049   control  "<|box_start|>"
+      248050   control  "<|box_end|>"
+      248051   control  "<|quad_start|>"
+      248052   control  "<|quad_end|>"
+      248053   control  "<|vision_start|>"
+      248054   control  "<|vision_end|>"
+      248055   control  "<|vision_pad|>"
+      248056   control  "<|image_pad|>"
+      248057   control  "<|video_pad|>"
+      248058   control  "<tool_call>"
+      248059   control  "</tool_call>"
+      248060   user     "<|fim_prefix|>"
+      248061   user     "<|fim_middle|>"
+      248062   user     "<|fim_suffix|>"
+      248063   user     "<|fim_pad|>"
+      248064   user     "<|repo_name|>"
+      248065   user     "<|file_sep|>"
+      248066   control  "<tool_response>"
+      248067   control  "</tool_response>"
+      248068   control  "<think>"
+      248069   control  "</think>"
+      248070   control  "<|audio_start|>"
+      248071   control  "<|audio_end|>"
+      248072   control  "<tts_pad>"
+      248073   control  "<tts_text_bos>"
+      248074   control  "<tts_text_eod>"
+      248075   control  "<tts_text_bos_single>"
+      248076   control  "<|audio_pad|>"
+  first 8       "!" """ "#" "$" "%" "&" "'" "("
+blk.*.ple_key.weight rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.*.ple_value.weight rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.40.attn_qg.weight gptq codes=u3 tcq=16 tcq_gain=1.08 tcq_code=mad tcq_rows=256 block=1x* scale=f32 transform=fwht128 damp=0.01 tcq_order=1
+blk.40.attn_k.weight gptq codes=u3 tcq=16 tcq_gain=1.08 tcq_code=mad tcq_rows=256 block=1x* scale=f32 transform=fwht128 damp=0.01 tcq_order=1
+blk.40.attn_v.weight gptq codes=u3 tcq=16 tcq_gain=1.08 tcq_code=mad tcq_rows=256 block=1x* scale=f32 transform=fwht128 damp=0.01 tcq_order=1
+blk.40.attn_output.weight gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=256 group=128 scale=bf16 dyn=1 transform=fwht128 damp=0.01 tcq_gain=1.09
+blk.40.ffn_gate_up_shexp.weight gptq codes=u3 tcq=16 tcq_gain=1.08 tcq_code=mad tcq_rows=128 block=1x* scale=f32 transform=fwht128 damp=0.01 tcq_order=1
+blk.40.ffn_gate_up_exps.*.weight gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=128 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 tcq_order=1
+blk.40.ffn_down_exps.*.weight gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=256 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 tcq_order=1
+blk.*.attn_qg.weight gptq codes=u5 tcq=16 tcq_code=mad tcq_rows=256 block=1x* scale=f32 transform=fwht128 tcq_gain=1.16 damp=0.01 calib=/work/iq4r/calib3 tcq_order=1
+blk.*.attn_k.weight rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.*.attn_v.weight rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.*.attn_output.weight rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.*.ssm_inz.weight gptq codes=u5 tcq=16 tcq_code=mad tcq_rows=256 block=1x* scale=f32 transform=fwht128 tcq_gain=1.16 damp=0.01 calib=/work/iq4r/calib3 tcq_order=1
+blk.*.ssm_out.weight rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.*.ffn_gate_up_shexp.weight rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.*.ffn_down_shexp.weight rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.*.ffn_gate_up_exps.*.weight gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=128 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=/work/iq4r/calib3 tcq_order=1
+blk.*.ffn_down_exps.*.weight gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=256 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=/work/iq4r/calib3 tcq_order=1
+*_hc_down.weight rtn codes=fp8_e4m3 group=128 scale=f32
+*_hc_up.weight rtn codes=fp8_e4m3 group=64 scale=f32
+mtp.fc_hidden.weight rtn codes=fp8_e4m3 group=128 scale=f32
+mtp.fc_embedding.weight rtn codes=fp8_e4m3 group=128 scale=f32
+output.weight rtn codes=i8 group=128 scale=bf16 clamp=sym rule=search
+blk.*.ple_ngram.weight rtn codes=fp8_e4m3 block=*x* scale=bf16 rule=fixed scale_value=8.72802734375e-3
+mtp.draft_head.weight rtn codes=u2 zero=u8 group=128 scale=f16
+  vision_config.deepstack_visual_indexes        
+  vision_config.depth                           27
+  vision_config.hidden_act                      gelu_pytorch_tanh
+  vision_config.hidden_size                     1152
+  vision_config.in_channels                     3
+  vision_config.initializer_range               0.02
+  vision_config.intermediate_size               4304
+  vision_config.model_type                      qwen4_moe_vision
+  vision_config.num_heads                       16
+  vision_config.num_position_embeddings         2304
+  vision_config.out_hidden_size                 2048
+  vision_config.patch_size                      16
+  vision_config.spatial_merge_size              2
+  vision_config.temporal_patch_size             2
+  vision_end_token_id                           248054
+  vision_start_token_id                         248053
+  radiance.encoder                              vision
+0a70734e3b4e70f4b244288808761773134d30344770a0661360d282e09f522b  /opt/radiance/bin/radiance
+33269104640

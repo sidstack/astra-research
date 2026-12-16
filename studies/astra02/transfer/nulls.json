@@ -1,0 +1,3586 @@
+[
+  {
+    "i": 0,
+    "k": 0,
+    "axes": 2,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 0,
+    "k": 1,
+    "axes": 2,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 0,
+    "k": 2,
+    "axes": 2,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 0,
+    "k": 3,
+    "axes": 2,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 1,
+    "k": 0,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 1,
+    "k": 1,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 1,
+    "k": 2,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 1,
+    "k": 3,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 2,
+    "k": 0,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      -1
+    ],
+    "identity": [
+      1,
+      0,
+      -1
+    ],
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 2,
+    "k": 1,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      -1
+    ],
+    "identity": [
+      1,
+      0,
+      -1
+    ],
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 2,
+    "k": 2,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      -1
+    ],
+    "identity": [
+      1,
+      0,
+      -1
+    ],
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 2,
+    "k": 3,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      -1
+    ],
+    "identity": [
+      1,
+      0,
+      -1
+    ],
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 3,
+    "k": 0,
+    "axes": 2,
+    "clean": [
+      -1,
+      -1,
+      0
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 3,
+    "k": 1,
+    "axes": 2,
+    "clean": [
+      -1,
+      -1,
+      0
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 3,
+    "k": 2,
+    "axes": 2,
+    "clean": [
+      -1,
+      -1,
+      0
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      -1,
+      1,
+      -1
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": true
+  },
+  {
+    "i": 3,
+    "k": 3,
+    "axes": 2,
+    "clean": [
+      -1,
+      -1,
+      0
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 4,
+    "k": 0,
+    "axes": 1,
+    "clean": [
+      1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 4,
+    "k": 1,
+    "axes": 1,
+    "clean": [
+      1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 4,
+    "k": 2,
+    "axes": 1,
+    "clean": [
+      1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 4,
+    "k": 3,
+    "axes": 1,
+    "clean": [
+      1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 5,
+    "k": 0,
+    "axes": 2,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 5,
+    "k": 1,
+    "axes": 2,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 5,
+    "k": 2,
+    "axes": 2,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 5,
+    "k": 3,
+    "axes": 2,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 6,
+    "k": 0,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 6,
+    "k": 1,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 6,
+    "k": 2,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 6,
+    "k": 3,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 7,
+    "k": 0,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      1
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 7,
+    "k": 1,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      1
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 7,
+    "k": 2,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      1
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 7,
+    "k": 3,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      1
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 8,
+    "k": 0,
+    "axes": 3,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 8,
+    "k": 1,
+    "axes": 3,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 8,
+    "k": 2,
+    "axes": 3,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 8,
+    "k": 3,
+    "axes": 3,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 9,
+    "k": 0,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 9,
+    "k": 1,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 9,
+    "k": 2,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 9,
+    "k": 3,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 10,
+    "k": 0,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 10,
+    "k": 1,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 10,
+    "k": 2,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 10,
+    "k": 3,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 11,
+    "k": 0,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      -1
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 11,
+    "k": 1,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      -1
+    ],
+    "move": [
+      1,
+      -1,
+      0
+    ],
+    "expected": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 11,
+    "k": 2,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      -1
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 11,
+    "k": 3,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      -1
+    ],
+    "move": [
+      0,
+      0,
+      -1
+    ],
+    "expected": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 12,
+    "k": 0,
+    "axes": 1,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 12,
+    "k": 1,
+    "axes": 1,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 12,
+    "k": 2,
+    "axes": 1,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 12,
+    "k": 3,
+    "axes": 1,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 13,
+    "k": 0,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      1
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 13,
+    "k": 1,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      1
+    ],
+    "move": [
+      0,
+      0,
+      1
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": true,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 13,
+    "k": 2,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      1
+    ],
+    "move": [
+      0,
+      0,
+      1
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": true,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 13,
+    "k": 3,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      1
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 14,
+    "k": 0,
+    "axes": 1,
+    "clean": [
+      -1,
+      -1,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 14,
+    "k": 1,
+    "axes": 1,
+    "clean": [
+      -1,
+      -1,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 14,
+    "k": 2,
+    "axes": 1,
+    "clean": [
+      -1,
+      -1,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 14,
+    "k": 3,
+    "axes": 1,
+    "clean": [
+      -1,
+      -1,
+      0
+    ],
+    "identity": [
+      -1,
+      1,
+      0
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 15,
+    "k": 0,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 15,
+    "k": 1,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 15,
+    "k": 2,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 15,
+    "k": 3,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 16,
+    "k": 0,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 16,
+    "k": 1,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 16,
+    "k": 2,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 16,
+    "k": 3,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 17,
+    "k": 0,
+    "axes": 2,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 17,
+    "k": 1,
+    "axes": 2,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 17,
+    "k": 2,
+    "axes": 2,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": true
+  },
+  {
+    "i": 17,
+    "k": 3,
+    "axes": 2,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 18,
+    "k": 0,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 18,
+    "k": 1,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 18,
+    "k": 2,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 18,
+    "k": 3,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 19,
+    "k": 0,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 19,
+    "k": 1,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 19,
+    "k": 2,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 19,
+    "k": 3,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 20,
+    "k": 0,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      -1
+    ],
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 20,
+    "k": 1,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      -1
+    ],
+    "move": [
+      1,
+      -1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 20,
+    "k": 2,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      -1
+    ],
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 20,
+    "k": 3,
+    "axes": 3,
+    "clean": [
+      -1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      -1
+    ],
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 21,
+    "k": 0,
+    "axes": 3,
+    "clean": [
+      1,
+      -1,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 21,
+    "k": 1,
+    "axes": 3,
+    "clean": [
+      1,
+      -1,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 21,
+    "k": 2,
+    "axes": 3,
+    "clean": [
+      1,
+      -1,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      0
+    ],
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 21,
+    "k": 3,
+    "axes": 3,
+    "clean": [
+      1,
+      -1,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 22,
+    "k": 0,
+    "axes": 3,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      1
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 22,
+    "k": 1,
+    "axes": 3,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      1
+    ],
+    "move": [
+      1,
+      -1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 22,
+    "k": 2,
+    "axes": 3,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      1
+    ],
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 22,
+    "k": 3,
+    "axes": 3,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      1
+    ],
+    "move": [
+      1,
+      -1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 23,
+    "k": 0,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      -1
+    ],
+    "move": [
+      0,
+      0,
+      -1
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "correct": true,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 23,
+    "k": 1,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      -1
+    ],
+    "move": [
+      0,
+      0,
+      -1
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "correct": true,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 23,
+    "k": 2,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      -1
+    ],
+    "move": [
+      0,
+      -1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 23,
+    "k": 3,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      -1
+    ],
+    "move": [
+      0,
+      -1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 24,
+    "k": 0,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 24,
+    "k": 1,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 24,
+    "k": 2,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 24,
+    "k": 3,
+    "axes": 1,
+    "clean": [
+      0,
+      1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 25,
+    "k": 0,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 25,
+    "k": 1,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 25,
+    "k": 2,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": true
+  },
+  {
+    "i": 25,
+    "k": 3,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 26,
+    "k": 0,
+    "axes": 2,
+    "clean": [
+      0,
+      -1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      -1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": false
+  },
+  {
+    "i": 26,
+    "k": 1,
+    "axes": 2,
+    "clean": [
+      0,
+      -1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 26,
+    "k": 2,
+    "axes": 2,
+    "clean": [
+      0,
+      -1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 26,
+    "k": 3,
+    "axes": 2,
+    "clean": [
+      0,
+      -1,
+      0
+    ],
+    "identity": [
+      0,
+      1,
+      0
+    ],
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 27,
+    "k": 0,
+    "axes": 3,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 27,
+    "k": 1,
+    "axes": 3,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 27,
+    "k": 2,
+    "axes": 3,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": true
+  },
+  {
+    "i": 27,
+    "k": 3,
+    "axes": 3,
+    "clean": [
+      1,
+      1,
+      0
+    ],
+    "identity": [
+      1,
+      1,
+      0
+    ],
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 28,
+    "k": 0,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      -1
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 28,
+    "k": 1,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      -1
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 28,
+    "k": 2,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      -1
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 28,
+    "k": 3,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      -1
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 29,
+    "k": 0,
+    "axes": 3,
+    "clean": [
+      0,
+      0,
+      -1
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      0,
+      -1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 29,
+    "k": 1,
+    "axes": 3,
+    "clean": [
+      0,
+      0,
+      -1
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      0,
+      -1,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 29,
+    "k": 2,
+    "axes": 3,
+    "clean": [
+      0,
+      0,
+      -1
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 29,
+    "k": 3,
+    "axes": 3,
+    "clean": [
+      0,
+      0,
+      -1
+    ],
+    "identity": [
+      -1,
+      -1,
+      0
+    ],
+    "move": [
+      -1,
+      -1,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "correct": false,
+    "changed": true,
+    "keep": false
+  },
+  {
+    "i": 30,
+    "k": 0,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 30,
+    "k": 1,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 30,
+    "k": 2,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 30,
+    "k": 3,
+    "axes": 0,
+    "clean": [
+      0,
+      0,
+      0
+    ],
+    "identity": [
+      0,
+      0,
+      0
+    ],
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "correct": true,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 31,
+    "k": 0,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 31,
+    "k": 1,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 31,
+    "k": 2,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  },
+  {
+    "i": 31,
+    "k": 3,
+    "axes": 2,
+    "clean": [
+      1,
+      0,
+      0
+    ],
+    "identity": [
+      1,
+      0,
+      0
+    ],
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "correct": false,
+    "changed": false,
+    "keep": true
+  }
+]

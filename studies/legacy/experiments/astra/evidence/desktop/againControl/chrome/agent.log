@@ -1,0 +1,25 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":109,"y":509}
+Executed click
+Step 2 proposed {"action":"scroll","amount":-3}
+Executed scroll
+Step 3 proposed {"action":"click","x":112,"y":692}
+Executed click
+Step 4 proposed {"action":"click","x":109,"y":509}
+Executed click
+Step 5 proposed {"action":"click","x":111,"y":692}
+Executed click
+Step 6 proposed {"action":"click","x":112,"y":692}
+Step 7 proposed {"action":"scroll","amount":3,"x":480,"y":500}
+Executed scroll
+Step 8 proposed {"action":"scroll","amount":-3,"x":480,"y":500}
+Executed scroll
+Step 9 proposed {"action":"scroll","amount":3,"x":480,"y":500}
+Executed scroll
+Step 10 proposed {"action":"scroll","amount":-3,"x":480,"y":500}
+Executed scroll
+Step 11 proposed {"action":"scroll","amount":3,"x":480,"y":500}
+Executed scroll
+Step 12 proposed {"action":"click","x":111,"y":692}
+Executed click
+Error: Step limit reached

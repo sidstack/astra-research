@@ -1,0 +1,275 @@
+{
+  "sha256": "24e751c0ba511ab6bcc5f5ecb4693f0690e6c069f86f41641e5a2b7298c16391",
+  "metrics": {
+    "pi-bridge0": {
+      "overall": {
+        "n": 112,
+        "correct": 83,
+        "groups": 28,
+        "complete": 14,
+        "constant": 2,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 159.93,
+        "p95_ms": 168.01
+      },
+      "audit0": {
+        "n": 16,
+        "correct": 16,
+        "groups": 4,
+        "complete": 4,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 162.38,
+        "p95_ms": 167.02
+      },
+      "depth30": {
+        "n": 16,
+        "correct": 12,
+        "groups": 4,
+        "complete": 1,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 165.735,
+        "p95_ms": 171.09
+      },
+      "occlusion0": {
+        "n": 16,
+        "correct": 15,
+        "groups": 4,
+        "complete": 3,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 161.03,
+        "p95_ms": 211.25
+      },
+      "relation0": {
+        "n": 16,
+        "correct": 7,
+        "groups": 4,
+        "complete": 0,
+        "constant": 2,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 160.625,
+        "p95_ms": 167.82
+      },
+      "rotate0": {
+        "n": 16,
+        "correct": 16,
+        "groups": 4,
+        "complete": 4,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 156.655,
+        "p95_ms": 167.92
+      },
+      "route0": {
+        "n": 16,
+        "correct": 7,
+        "groups": 4,
+        "complete": 0,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 158.59,
+        "p95_ms": 170.75
+      },
+      "texture0": {
+        "n": 16,
+        "correct": 10,
+        "groups": 4,
+        "complete": 2,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 158.55,
+        "p95_ms": 165.51
+      }
+    },
+    "pi-bridge1": {
+      "overall": {
+        "n": 112,
+        "correct": 53,
+        "groups": 28,
+        "complete": 5,
+        "constant": 5,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 159.76999999999998,
+        "p95_ms": 168.72
+      },
+      "audit1": {
+        "n": 16,
+        "correct": 16,
+        "groups": 4,
+        "complete": 4,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 157.64,
+        "p95_ms": 168.5
+      },
+      "depth31": {
+        "n": 16,
+        "correct": 8,
+        "groups": 4,
+        "complete": 0,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 161.675,
+        "p95_ms": 168.72
+      },
+      "occlusion1": {
+        "n": 16,
+        "correct": 4,
+        "groups": 4,
+        "complete": 0,
+        "constant": 1,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 161.215,
+        "p95_ms": 214.14
+      },
+      "relation1": {
+        "n": 16,
+        "correct": 4,
+        "groups": 4,
+        "complete": 0,
+        "constant": 2,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 164.66500000000002,
+        "p95_ms": 179.16
+      },
+      "rotate1": {
+        "n": 16,
+        "correct": 6,
+        "groups": 4,
+        "complete": 0,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 158.91,
+        "p95_ms": 165.14
+      },
+      "route1": {
+        "n": 16,
+        "correct": 5,
+        "groups": 4,
+        "complete": 0,
+        "constant": 1,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 157.89999999999998,
+        "p95_ms": 167.88
+      },
+      "texture1": {
+        "n": 16,
+        "correct": 10,
+        "groups": 4,
+        "complete": 1,
+        "constant": 1,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 159.595,
+        "p95_ms": 184.34
+      }
+    },
+    "pi-bridge-deep": {
+      "overall": {
+        "n": 112,
+        "correct": 109,
+        "groups": 28,
+        "complete": 25,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 1623.04,
+        "p95_ms": 2274.76
+      },
+      "audit1": {
+        "n": 16,
+        "correct": 16,
+        "groups": 4,
+        "complete": 4,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 1169.28,
+        "p95_ms": 1562.91
+      },
+      "depth31": {
+        "n": 16,
+        "correct": 16,
+        "groups": 4,
+        "complete": 4,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 1353.1999999999998,
+        "p95_ms": 1717.67
+      },
+      "occlusion1": {
+        "n": 16,
+        "correct": 15,
+        "groups": 4,
+        "complete": 3,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 1864.3200000000002,
+        "p95_ms": 2214.89
+      },
+      "relation1": {
+        "n": 16,
+        "correct": 15,
+        "groups": 4,
+        "complete": 3,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 1886.575,
+        "p95_ms": 2422.1
+      },
+      "rotate1": {
+        "n": 16,
+        "correct": 16,
+        "groups": 4,
+        "complete": 4,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 1025.055,
+        "p95_ms": 2290.39
+      },
+      "route1": {
+        "n": 16,
+        "correct": 16,
+        "groups": 4,
+        "complete": 4,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 1995.55,
+        "p95_ms": 2193.74
+      },
+      "texture1": {
+        "n": 16,
+        "correct": 15,
+        "groups": 4,
+        "complete": 3,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 2102.735,
+        "p95_ms": 2203.11
+      }
+    }
+  }
+}

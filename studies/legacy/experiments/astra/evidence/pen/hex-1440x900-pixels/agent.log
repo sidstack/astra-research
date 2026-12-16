@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[361,125],[639,125],[778,501],[639,877],[361,877],[222,501],[361,125]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The canvas displays a large closed outline drawn in one continuous stroke. The shape is a hexagon with a flat top segment and a flat bottom segment. The proportions match a regular hexagon, with equal-length straight segments per side and consistent angles.

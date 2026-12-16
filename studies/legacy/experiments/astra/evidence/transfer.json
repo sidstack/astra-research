@@ -1,0 +1,148 @@
+{
+  "bench": [
+    {
+      "name": "normalized",
+      "metrics": {
+        "passed / 20": 1,
+        "actions": 20,
+        "actions per pass": 1.0,
+        "elapsed s": 82.33,
+        "inference round trips s": 36.68,
+        "request p95 ms": 818,
+        "requests": 59,
+        "truncated": 0,
+        "nonzero exits": 5,
+        "timeouts": 0
+      }
+    },
+    {
+      "name": "pixels",
+      "metrics": {
+        "passed / 20": 6,
+        "actions": 21,
+        "actions per pass": 1.0,
+        "elapsed s": 75.76,
+        "inference round trips s": 35.2,
+        "request p95 ms": 883,
+        "requests": 58,
+        "truncated": 0,
+        "nonzero exits": 5,
+        "timeouts": 0
+      }
+    }
+  ],
+  "overall": {
+    "pairs": 20,
+    "normalized": 1,
+    "pixels": 6,
+    "wins": 6,
+    "losses": 1,
+    "ties": 13
+  },
+  "layouts": {
+    "1366x768": {
+      "pairs": 10,
+      "normalized": 1,
+      "pixels": 3,
+      "wins": 3,
+      "losses": 1,
+      "ties": 6
+    },
+    "840x1260": {
+      "pairs": 10,
+      "normalized": 0,
+      "pixels": 3,
+      "wins": 3,
+      "losses": 0,
+      "ties": 7
+    }
+  },
+  "motifs": {
+    "angle": {
+      "pairs": 2,
+      "normalized": 0,
+      "pixels": 1,
+      "wins": 1,
+      "losses": 0,
+      "ties": 1
+    },
+    "peak": {
+      "pairs": 2,
+      "normalized": 0,
+      "pixels": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 2
+    },
+    "arrow": {
+      "pairs": 2,
+      "normalized": 0,
+      "pixels": 2,
+      "wins": 2,
+      "losses": 0,
+      "ties": 0
+    },
+    "stairs": {
+      "pairs": 2,
+      "normalized": 0,
+      "pixels": 1,
+      "wins": 1,
+      "losses": 0,
+      "ties": 1
+    },
+    "wave": {
+      "pairs": 2,
+      "normalized": 1,
+      "pixels": 0,
+      "wins": 0,
+      "losses": 1,
+      "ties": 1
+    },
+    "triangle": {
+      "pairs": 2,
+      "normalized": 0,
+      "pixels": 1,
+      "wins": 1,
+      "losses": 0,
+      "ties": 1
+    },
+    "trapezoid": {
+      "pairs": 2,
+      "normalized": 0,
+      "pixels": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 2
+    },
+    "cross": {
+      "pairs": 2,
+      "normalized": 0,
+      "pixels": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 2
+    },
+    "house": {
+      "pairs": 2,
+      "normalized": 0,
+      "pixels": 1,
+      "wins": 1,
+      "losses": 0,
+      "ties": 1
+    },
+    "notch": {
+      "pairs": 2,
+      "normalized": 0,
+      "pixels": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 2
+    }
+  },
+  "winning_motifs": 5,
+  "losing_motifs": 1,
+  "motif_p": 0.21875,
+  "replicated": false,
+  "all_calls": 1106,
+  "all_decode_bound": 40157
+}

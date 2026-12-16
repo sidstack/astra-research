@@ -1,0 +1,53 @@
+{
+  "bench": [
+    {
+      "name": "off",
+      "metrics": {
+        "hits / 52": 35,
+        "text / 26": 22,
+        "icons / 26": 13,
+        "median ms": 1079.2,
+        "p95 ms": 1313.94,
+        "elapsed s": 54.65,
+        "invalid": 0,
+        "truncated": 0,
+        "decoded tokens": 544,
+        "reasoning tokens": 0
+      }
+    },
+    {
+      "name": "high",
+      "metrics": {
+        "hits / 52": 39,
+        "text / 26": 24,
+        "icons / 26": 15,
+        "median ms": 2266.5,
+        "p95 ms": 3459.25,
+        "elapsed s": 125.73,
+        "invalid": 0,
+        "truncated": 0,
+        "decoded tokens": 16565,
+        "reasoning tokens": 16057
+      }
+    }
+  ],
+  "paired": {
+    "n": 52,
+    "hits": 39,
+    "gained": 6,
+    "lost": 2,
+    "sign_p": 0.2891,
+    "changed_points": 47,
+    "invalid": 0,
+    "median_error_px": 5.7,
+    "p95_ms": 3459.25,
+    "median_ms": 2266.5,
+    "total_s": 125.73,
+    "prep_ms_total": 412.1,
+    "icons": 15,
+    "text": 24
+  },
+  "selected_hits": 3,
+  "all_calls_before_intents": 1158,
+  "all_decode_before_intents": 56722
+}

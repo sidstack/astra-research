@@ -1,0 +1,22 @@
+server: {host: 0.0.0.0, port: 18105}
+memory: {gpu-headroom-mib: 768}
+models:
+  qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k:
+    model: /models/Qwen4-35B-A3B-iq4r-v4-pi-fc5d7b65.rad
+    tp: 1
+    kv-cache-dtype: i8
+    max-num-seqs: 4
+    max-model-len: 524288
+    num-speculative-tokens: 2
+    prefix-cache-mib: 11008
+    checkpoint-slots: 96
+    ngram-placement: auto
+34208743424
+33123516416
+0a70734e3b4e70f4b244288808761773134d30344770a0661360d282e09f522b  /opt/radiance/bin/radiance
+I device: AQL backend, 1 device(s) [0:gfx1201]
+I checkpoint slots: 96 linear-state snapshot(s) of 62.53 MiB in pinned host memory (5.86 GiB), none of it on the card
+I kv tiers: a finished conversation's KV is copied to host memory at once (10.75 GiB, 239356 entries, 957424 tokens of context) and its VRAM is given up when the expert loan or a request wants it; a full host tier drops its least recently used entries, the end of a conversation before its start. One entry is 47.09 KiB
+I prefix cache: 2 paged group(s) in 4-token entries; checkpoints every 2048 tokens (96 slots of 62.53 MiB a rank, pinned host memory), retention 'geometric-backoff'
+I media: images and video through 'vision'; an image resizes to at most 4194304 pixels (16384 patches a pass), a video to 25165824 pixels over all its frames
+I model qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k: loaded on card(s) 0 in 16.1 s, holding 30.47 GiB a card (paging owner 1)

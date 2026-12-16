@@ -1,0 +1,62 @@
+{
+  "task": "draw",
+  "success": false,
+  "exit": 0,
+  "seconds": 3.419,
+  "actions": 1,
+  "proposals": 2,
+  "repeats": 0,
+  "inference_ms": 1445,
+  "claims_success": true,
+  "save_attempts": 0,
+  "requests": [
+    {
+      "start": 0.019964506005635485,
+      "ms": 501.6,
+      "usage": {
+        "prompt_tokens": 2134,
+        "completion_tokens": 56,
+        "total_tokens": 2190,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"stroke\", \"points\": [[500, 140], [260, 560], [740, 560], [500, 140]]}"
+    },
+    {
+      "start": 2.4367709130165167,
+      "ms": 457.7,
+      "usage": {
+        "prompt_tokens": 2174,
+        "completion_tokens": 45,
+        "total_tokens": 2219,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\n  \"action\": \"done\",\n  \"text\": \"I've drawn a large upright equilateral triangle with one horizontal bottom edge on the whiteboard using three straight sides joined at the corners.\"\n}"
+    },
+    {
+      "start": 2.926712818996748,
+      "ms": 485.9,
+      "usage": {
+        "prompt_tokens": 1317,
+        "completion_tokens": 57,
+        "total_tokens": 1374,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\n    \"evidence\": \"The screenshot shows a large upright triangle with a horizontal bottom edge on the whiteboard, composed of three straight sides joined at the corners.\",\n    \"missing\": [],\n    \"state\": \"complete\"\n}"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+The screenshot displays a blue line drawing in Google Chrome Sketchbook consisting of three equal vertical rises and three horizontal treads ascending to the right, forming a staircase pattern that begins with a vertical segment and concludes with a long horizontal tread at the top right. The stroke is continuous and uses the active pen as indicated by the toolbar.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[100,830],[100,690],[240,690],[240,550],[380,550],[380,410],[520,410],[520,270],[850,270]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

@@ -1,0 +1,62 @@
+{
+  "task": "draw",
+  "success": false,
+  "exit": 0,
+  "seconds": 3.61,
+  "actions": 1,
+  "proposals": 2,
+  "repeats": 0,
+  "inference_ms": 1575,
+  "claims_success": true,
+  "save_attempts": 0,
+  "requests": [
+    {
+      "start": 0.02025724301347509,
+      "ms": 611.8,
+      "usage": {
+        "prompt_tokens": 2134,
+        "completion_tokens": 56,
+        "total_tokens": 2190,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"stroke\", \"points\": [[500, 150], [747, 580], [253, 580], [500, 150]]}"
+    },
+    {
+      "start": 2.607538473996101,
+      "ms": 426.2,
+      "usage": {
+        "prompt_tokens": 2174,
+        "completion_tokens": 38,
+        "total_tokens": 2212,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"done\", \"text\": \"Drawn a large upright equilateral triangle with one horizontal bottom edge using three straight sides joined at the corners on the whiteboard.\"}"
+    },
+    {
+      "start": 3.067638526990777,
+      "ms": 536.9,
+      "usage": {
+        "prompt_tokens": 1317,
+        "completion_tokens": 63,
+        "total_tokens": 1380,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\n    \"evidence\": \"The whiteboard displays a large triangle with one horizontal bottom edge and three straight sides joined at the corners, consistent with the requested upright equilateral triangle shape.\",\n    \"missing\": []\n    ,\"state\": \"complete\"\n}"
+    }
+  ]
+}

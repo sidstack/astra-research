@@ -1,0 +1,5 @@
+The screenshot displays a blue right isosceles triangle with a horizontal base drawn in the Sketchbook application. The bottom-left vertex forms a 90-degree right angle, with one leg horizontal and one leg vertical, matching the required orientation. The drawing appears as a single continuous stroke.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[293,834],[703,834],[293,156],[293,834]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

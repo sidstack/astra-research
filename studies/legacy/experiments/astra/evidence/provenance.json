@@ -1,0 +1,32 @@
+{
+  "model": "harness-hub/Qwen4-35B-A3B-pi-adapted",
+  "reported_revision": "fc5d7b652f820183ebbefd03e344e5bfc17a3d53",
+  "config_sha256": "358862b933b65eff968501beeb2a38cc9f471dff0e85ec67c8c86229d3420789",
+  "config": {
+    "base_model_name_or_path": "Qwen/Qwen4-35B-A3B",
+    "peft_type": "LORA",
+    "r": 32,
+    "target_modules": [
+      "v_proj",
+      "q_proj",
+      "k_proj",
+      "o_proj"
+    ],
+    "revision": null,
+    "lora_alpha": 64,
+    "lora_dropout": 0.0,
+    "use_rslora": false
+  },
+  "published_metadata": [
+    {
+      "rfilename": "adapter_model.safetensors",
+      "blobId": "cf6fae392f57399c98e9b5e700b2097f2dbfb57f",
+      "size": 27537024,
+      "lfs": {
+        "sha256": "5b38266dc1b4b96a1b7cfc1207590eb0d5e97d54499dedd7b63a7b0e264bdb38",
+        "size": 27537024,
+        "pointerSize": 133
+      }
+    }
+  ]
+}

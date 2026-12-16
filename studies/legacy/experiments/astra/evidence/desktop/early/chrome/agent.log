@@ -1,0 +1,13 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":111,"y":509}
+Executed click
+Step 2 proposed {"action":"scroll","amount":-3}
+Executed scroll
+Step 3 proposed {"action":"click","x":112,"y":693}
+Executed click
+Step 4 proposed {"action":"click","x":111,"y":268}
+Executed click
+Step 5 proposed {"action":"click","x":112,"y":267}
+Step 6 proposed {"action":"click","x":111,"y":268}
+Step 7 proposed {"action":"click","x":112,"y":266}
+Unable to verify visually. Visible list shows 'Olive' checked and 'Apple' checked, but 'Maple' is not visible or checked. The 'Apply selection' button is visible but the final saved list state is not visible to verify the changes.

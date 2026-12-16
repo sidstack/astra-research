@@ -1,0 +1,263 @@
+{
+  "chosen0": [
+    {
+      "n": 52,
+      "before": 36,
+      "after": 35,
+      "won": [],
+      "lost": [
+        32
+      ],
+      "moved": 24,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 1
+    },
+    {
+      "n": 26,
+      "before": 19,
+      "after": 19,
+      "won": [],
+      "lost": [],
+      "moved": 11,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 17,
+      "after": 16,
+      "won": [],
+      "lost": [
+        32
+      ],
+      "moved": 13,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 1
+    }
+  ],
+  "chosen1": [
+    {
+      "n": 52,
+      "before": 36,
+      "after": 35,
+      "won": [],
+      "lost": [
+        32
+      ],
+      "moved": 17,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 1
+    },
+    {
+      "n": 26,
+      "before": 19,
+      "after": 19,
+      "won": [],
+      "lost": [],
+      "moved": 8,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 17,
+      "after": 16,
+      "won": [],
+      "lost": [
+        32
+      ],
+      "moved": 9,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 1
+    }
+  ],
+  "chosen4": [
+    {
+      "n": 52,
+      "before": 36,
+      "after": 35,
+      "won": [],
+      "lost": [
+        7
+      ],
+      "moved": 23,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 19,
+      "after": 18,
+      "won": [],
+      "lost": [
+        7
+      ],
+      "moved": 11,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 17,
+      "after": 17,
+      "won": [],
+      "lost": [],
+      "moved": 12,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    }
+  ],
+  "control0": [
+    {
+      "n": 52,
+      "before": 36,
+      "after": 35,
+      "won": [],
+      "lost": [
+        7
+      ],
+      "moved": 17,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 19,
+      "after": 18,
+      "won": [],
+      "lost": [
+        7
+      ],
+      "moved": 6,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 17,
+      "after": 17,
+      "won": [],
+      "lost": [],
+      "moved": 11,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    }
+  ],
+  "control1": [
+    {
+      "n": 52,
+      "before": 36,
+      "after": 36,
+      "won": [],
+      "lost": [],
+      "moved": 14,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 19,
+      "after": 19,
+      "won": [],
+      "lost": [],
+      "moved": 4,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 17,
+      "after": 17,
+      "won": [],
+      "lost": [],
+      "moved": 10,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    }
+  ],
+  "control4": [
+    {
+      "n": 52,
+      "before": 36,
+      "after": 36,
+      "won": [],
+      "lost": [],
+      "moved": 17,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 19,
+      "after": 19,
+      "won": [],
+      "lost": [],
+      "moved": 5,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 17,
+      "after": 17,
+      "won": [],
+      "lost": [],
+      "moved": 12,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    }
+  ],
+  "identity": [
+    {
+      "n": 52,
+      "before": 36,
+      "after": 36,
+      "won": [],
+      "lost": [],
+      "moved": 0,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 19,
+      "after": 19,
+      "won": [],
+      "lost": [],
+      "moved": 0,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    },
+    {
+      "n": 26,
+      "before": 17,
+      "after": 17,
+      "won": [],
+      "lost": [],
+      "moved": 0,
+      "median": 0.0,
+      "far_delta": 0,
+      "text_losses": 0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "calls": 1163,
+  "decode_bound": 59282,
+  "tool_choices": 5,
+  "state": "ready",
+  "model": "qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k",
+  "drawing": [
+    {
+      "name": "Native pen / 12",
+      "before": 1,
+      "after": 6,
+      "better": "higher"
+    },
+    {
+      "name": "Chrome / 20",
+      "before": 1,
+      "after": 6,
+      "better": "higher"
+    }
+  ]
+}

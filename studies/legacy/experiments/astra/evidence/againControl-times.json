@@ -1,0 +1,272 @@
+[
+  {
+    "decoded": 15,
+    "first_s": 0.3,
+    "complete_s": 0.36
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.3,
+    "complete_s": 0.41
+  },
+  {
+    "decoded": 15,
+    "first_s": 0.31,
+    "complete_s": 0.36
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.31,
+    "complete_s": 0.4
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.31,
+    "complete_s": 0.41
+  },
+  {
+    "decoded": 18,
+    "first_s": 0.31,
+    "complete_s": 0.41
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.31,
+    "complete_s": 0.4
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.31,
+    "complete_s": 0.41
+  },
+  {
+    "decoded": 90,
+    "first_s": 0.22,
+    "complete_s": 0.59
+  },
+  {
+    "decoded": 17,
+    "first_s": 0.33,
+    "complete_s": 0.41
+  },
+  {
+    "decoded": 28,
+    "first_s": 0.32,
+    "complete_s": 0.44
+  },
+  {
+    "decoded": 53,
+    "first_s": 0.37,
+    "complete_s": 0.58
+  },
+  {
+    "decoded": 65,
+    "first_s": 0.21,
+    "complete_s": 0.5
+  },
+  {
+    "decoded": 22,
+    "first_s": 0.25,
+    "complete_s": 0.36
+  },
+  {
+    "decoded": 22,
+    "first_s": 0.25,
+    "complete_s": 0.34
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.25,
+    "complete_s": 0.36
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.25,
+    "complete_s": 0.35
+  },
+  {
+    "decoded": 34,
+    "first_s": 0.25,
+    "complete_s": 0.41
+  },
+  {
+    "decoded": 22,
+    "first_s": 0.26,
+    "complete_s": 0.35
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.26,
+    "complete_s": 0.36
+  },
+  {
+    "decoded": 33,
+    "first_s": 0.26,
+    "complete_s": 0.4
+  },
+  {
+    "decoded": 22,
+    "first_s": 0.26,
+    "complete_s": 0.36
+  },
+  {
+    "decoded": 22,
+    "first_s": 0.26,
+    "complete_s": 0.38
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.26,
+    "complete_s": 0.38
+  },
+  {
+    "decoded": 22,
+    "first_s": 0.26,
+    "complete_s": 0.38
+  },
+  {
+    "decoded": 56,
+    "first_s": 0.24,
+    "complete_s": 0.49
+  },
+  {
+    "decoded": 56,
+    "first_s": 0.24,
+    "complete_s": 0.52
+  },
+  {
+    "decoded": 43,
+    "first_s": 0.25,
+    "complete_s": 0.41
+  },
+  {
+    "decoded": 67,
+    "first_s": 0.2,
+    "complete_s": 0.5
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.25,
+    "complete_s": 0.34
+  },
+  {
+    "decoded": 13,
+    "first_s": 0.25,
+    "complete_s": 0.31
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.25,
+    "complete_s": 0.34
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.25,
+    "complete_s": 0.34
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.25,
+    "complete_s": 0.35
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.26,
+    "complete_s": 0.35
+  },
+  {
+    "decoded": 102,
+    "first_s": 0.21,
+    "complete_s": 0.67
+  },
+  {
+    "decoded": 29,
+    "first_s": 0.26,
+    "complete_s": 0.39
+  },
+  {
+    "decoded": 29,
+    "first_s": 0.27,
+    "complete_s": 0.39
+  },
+  {
+    "decoded": 29,
+    "first_s": 0.27,
+    "complete_s": 0.38
+  },
+  {
+    "decoded": 29,
+    "first_s": 0.27,
+    "complete_s": 0.39
+  },
+  {
+    "decoded": 39,
+    "first_s": 0.27,
+    "complete_s": 0.43
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.27,
+    "complete_s": 0.36
+  },
+  {
+    "decoded": 28,
+    "first_s": 0.25,
+    "complete_s": 0.37
+  },
+  {
+    "decoded": 28,
+    "first_s": 0.25,
+    "complete_s": 0.38
+  },
+  {
+    "decoded": 28,
+    "first_s": 0.25,
+    "complete_s": 0.37
+  },
+  {
+    "decoded": 29,
+    "first_s": 0.25,
+    "complete_s": 0.38
+  },
+  {
+    "decoded": 17,
+    "first_s": 0.25,
+    "complete_s": 0.32
+  },
+  {
+    "decoded": 20,
+    "first_s": 0.26,
+    "complete_s": 0.35
+  },
+  {
+    "decoded": 17,
+    "first_s": 0.26,
+    "complete_s": 0.32
+  },
+  {
+    "decoded": 22,
+    "first_s": 0.26,
+    "complete_s": 0.34
+  },
+  {
+    "decoded": 22,
+    "first_s": 0.26,
+    "complete_s": 0.34
+  },
+  {
+    "decoded": 23,
+    "first_s": 0.26,
+    "complete_s": 0.36
+  },
+  {
+    "decoded": 16,
+    "first_s": 0.26,
+    "complete_s": 0.32
+  },
+  {
+    "decoded": 17,
+    "first_s": 0.26,
+    "complete_s": 0.33
+  }
+]

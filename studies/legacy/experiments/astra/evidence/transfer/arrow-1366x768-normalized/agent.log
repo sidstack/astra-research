@@ -1,0 +1,5 @@
+The canvas displays a blue chevron pointing to the right, created with a single continuous stroke in the active pen tool. The shape consists of two diagonal segments of equal length meeting at a right angle (approximately 45 degrees relative to horizontal), satisfying the size and neatness requirements.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[350,200],[600,500],[350,800]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

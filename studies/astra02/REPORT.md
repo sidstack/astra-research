@@ -1,0 +1,66 @@
+# Astra 02 • a causal rescue with limited evidence of transfer
+
+Keep the original Pi router. The best development result came from projecting one direction out of the shared expert down matrix in block 39. In stock Radiance it corrected two movement decisions, one drawing and one tool-choice question without losing a scored item in this run. No edit improved a single grounding hit. None met the predeclared two-hit improvement required to open validation. No sealed results or production changes.
+
+## What the interventions established
+
+The private deployment used the original Radiance executable and read-only RADs. A full rescan matched the historical Pi and base hashes, the 40 changed projection tensors in blocks 3, 7, …, 39, and the full tokenizer comparison. The isolated architecture plugin was compiled against the local v2.6.0 source archive. Its identity is recorded separately from the deployed binary. The source version alone does not certify build identity. The image inputs were identical PNGs. The local 16-pixel encoder patch with 2 by 2 merge gives the observed 300 image tokens per 640 by 480 view. The sequence had 647 tokens. The stock and instrumented Pi emitted the same choices and log probabilities, with exact generic dump parity. See [measurement limitations](run/PRELIMINARY.md) for the scheduler and why the end-of-step dump is not the pre-answer vector.
+
+On the selected red-cube motion failure, the base red-versus-blue log margin was +6.43 and Pi's was −0.57. These pool variants with and without a leading space. A base transplant into Pi at the last prompt token gave the following results.
+
+* Block 39 projected attention changed the margin to +0.76 and the free answer to red. In reverse, base fell to +5.06 and stayed red. Swapping all ten full-attention deltas at this token also rescued Pi.
+* Head 8 alone reached +0.58. Heads 8 and 11 together reached +1.66. Neighbor heads 7 and 9 gave −0.53. The interaction depended on the partner. The reverse head 8 transplant left base at +4.73. These observations support local sufficiency in Pi, with incomplete evidence of necessity.
+* The shared expert output gave +1.34 and reverse +4.25. The full feed-forward output and shared direction removals also rescued Pi. Shuffling the same difference vector failed. Replacing router scores before selection at blocks 3, 19, 35 or 39 did not rescue Pi despite verified donor IDs and weights. Replacing all seven common expert outputs at block 39 while retaining Pi weights gave −0.58. Zeroing expert 13 reduced Pi to −1.80. Changing the selected eight experts alone is an insufficient explanation for this case.
+* Among 12 other already-correct camera and mover pairs, the full attention transplant lost one. Head 8 alone and the shared expert preserved all 12. They could not improve an already perfect set. The opposite direction also preserved 12. These examples are development diagnostics.
+
+The [regional study](run/regions.json) located sensitivity before the decision token too. In eight opposite-mover comparisons, replacing the first frame's full post-embedding residual reproduced the opposite clean logits exactly. Replacing the identical second frame gave exact identity. In the 90 degree error, swapping even peripheral rows rescued Pi, including with a shuffled spatial order. Treat the periphery as contextualized image tokens. The study did not establish a local pixel cause. At block 3 a base transplant at either frame independently rescued that same case, whereas block 35 over both frames introduced an error on another case. No reciprocal frame transfer forced base to change its answer. The actual first discrepancy is only localized to the sampled sites.
+
+## Persistent edits and preservation
+
+Seven stock runs made 143 calls each. All arms grounded 35/52 and answered 3/5 original camera probes correctly. The control and both matching base-plane substitutions scored 30/32 movements, 7/48 drawings and 4/6 text checks. Copying the head weights failed to reproduce transplanting its activation.
+
+The ordinary rank-one update, preservation-constrained update and attention directional ablation each produced 32/32 movements, 6/48 drawings and 5/6 text checks. The constrained update reduced mean calibration displacement from about 89% to about 2% of the target displacement after quantization, but did not remove the rectangle regression. One layer's preservation constraint does not guarantee identical autoregressive trajectories.
+
+The shared expert projection produced 32/32 movements, 8/48 drawings and 5/6 text checks. Its one drawing gain was a 720 by 1200 pixel board. The generated rectangle changed from 600 by 400 to the requested 600 by 300. Four grounding coordinates changed without changing a hit. Both Python and SQL multiple-choice checks and Spanish remained correct. The rotation reasoning question remained wrong. The improvement in text was choosing inspection before overwriting. A six-item sentinel set does not establish preserved coding or general reasoning. No new desktop action policy was evaluated.
+
+The two movement gains include the discovery case. The nominal two-sided exact test on two discordances gives p = 0.5, even before accounting for selection and dependent viewpoints. Single-item gains give p = 1. No equivalence or broad advantage is established. No repeat of all edited arms was performed. The matched draws and renders are controlled tasks with fixed actors and small effect counts. Pixel grades are not saved GUI sessions. The earlier paired translation test scored world deltas against the Blender state and both systems missed all 16 multi-axis changes.
+
+The sampled device maximum was 33,271,341,056 bytes (30.99 GiB). This is below 32 GiB, but above decimal 32 GB. These one-second samples started during the control and can miss spikes. The device peak was not measured for every initial activation experiment. The timing records in run/grades.json are request medians, not interactive desktop latency. The same six recipes cannot qualify on the declared gate.
+
+## Evidence and rollback
+
+See [frozen rules](experiments/astra02/run/protocol.md), [protocol details](run/PRELIMINARY.md), [reproduction](run/REPRODUCE.md), [causal measurements](run/causal.json), [paired grading](run/grades.json), [coordinate changes](run/analysis.json), [model hashes](run/audit.json), [tokenizer](run/vocab.json), [export receipts](traces/results) and [router handback](run/handback1.json). Run paths are relative to /home/siddu/astra02 on Atlas. This is a local research record. No external sharing or model upload. Stock edits are reproducible via edit.py and shared.py with the exact original files and captures. The scratch file was written back to Pi’s full hash, the experiment pod was deleted, and the original resident Pi service and successful router health check were verified.
+
+## Bias diagnostic
+
+Both corrected motion answers were red. All four token spellings appeared in the returned top twenty for the scored movement arms checked. A post hoc comparison by camera showed an important bias in the ordinary rank-one update. It raised the pooled red log margin by 2.15 on red-mover trials and 1.53 even on blue-mover trials. The shared edit raised those margins by only 0.23 and 0.03. Its change in separation between movers averaged +0.19 across the eight poses and varied in sign. See bias.py and run/bias.json. This falls short of identifying a general movement representation.
+
+## Additional checks
+
+The movement result has an ambiguity. The shared projection shifted the red versus blue margin by +0.129 on average across cameras after balancing movers. Red versus blue class separation increased by +0.192. Two-sided sign-flip p values across the eight grouped poses were 0.172 and 0.109 respectively. Both an answer preference and a real discrimination change are plausible. Development-only, post-selection. See bias.py and run/bias.json.
+
+An [independent causal check during coordinate generation](digits/REPORT.md) did not reproduce the motion mechanism on two layouts. Moving merged vision features [at the input to the language model](axis/REPORT.md) had a small median directional effect, even though random permutation disrupted the selected location. Follow-up studies use a serial decoding baseline and do not extend the six-arm search or touch any sealed data.
+
+The [vision encoder study](tower/REPORT.md) places the largest change in response to a translation right at learned positional addition. On initially correct development items the number of horizontal movements followed dropped from 34/36 to 5/36, vertical from 34/36 to 3/36. These are movement responses in conflicting evidence, not new grounding hits. The encoder and post-merge studies passed 844 request checks combined.
+
+The [head comparison](focus/REPORT.md) replicated approximate attention to target regions with block 27 head 5 in a second group of development apps. Six interventions across two heads yielded no grounding rescues. The [3D check](transfer/REPORT.md) was unstable even with no intervention. None of four untreated passes solved a multi-axis displacement. All 32 inputs were verified against the earlier baseline. Original Pi returned resident with successful health checks after both additional reservations, see run/handback2.json and run/handback3.json.
+
+## Replication update
+
+[Stock replication and secondary motion tests](repeat/REPORT.md) supersede the provisional single-pass evidence above for the affected examples. The four changed arms were rebuilt to their original hashes. Every changed grade repeated in three additional trials and reverted on scratch restoration. The shared edit still gave 35/52 grounding and 8/48 drawings. On another development panel both control and shared scored 47/48 movements. On Blender image-only displacements each scored 7/96 required moves including 0/64 multi-axis attempts, four trials per scene. This separates local repeatability from evidence of transfer. Neither validation nor final data were examined.
+
+## Residual-stream tests
+
+The [four-stream study](streams/REPORT.md) localized changes to all four final residual streams with complete factorial transplants. Two post hoc combinations of base and Pi states solved all 32 movement cases. The [coordinate follow-up](coalition/REPORT.md) rejected both. One lost a drawing and the other lost all four correct responses on the 11 selected examples. Both require donor-model access. These results are mechanistic, not candidate exports.
+
+The [write-gain check](gains/REPORT.md) on Pi alone repaired at most one of the two movement failures. No single neutralized final-layer write met the two-rescue criterion. [Direct activation projection](direct/REPORT.md) in the original model did reproduce both motion gains and the drawing gain without weight re-encoding. All 52 grounding grades again matched stock.
+
+## Specificity, stopping rule and audit
+
+[Thirty-two additional shuffled controls](nulls/REPORT.md) produced zero joint movement rescues, three successes on the gained drawing and 11 correct tool choices. These do not support crediting the tool decision specifically to the chosen direction. They strengthen the local movement evidence. The 90-degree discovery example was used to construct the direction.
+
+Stop on exhaustion of the evidence-backed routes in the frozen search. All six allowed persistent recipes failed the grounding criterion. The replicated shared-expert gains did not improve the second motion panel or required 3D moves. Decode interventions lacked two-layout support. The new position tests localized a signal but revealed no consistent correction to apply. The best target-aligned head failed its causal test, two-model hybrids harmed coordinates, and no neutral stream write fixed both motion errors. There is no eligible transfer candidate. Spending the remaining allowance repeatedly selecting on the same 52 screens would require a new search budget and still would not supply independent evidence. The validation and final splits stayed sealed. Neither held-out coding and reasoning preservation nor transferable spatial gains are established. Keep original Pi.
+
+[Final audits](run/final/verify.py) rechecked the historical freeze against current read-only copies on Atlas, stock score arrays, receipts for each rebuilt model and both scratch restorations, handbacks and intervention counts. The eight checked freeze entries include the actor and development list. The validation and final hashes remain in the original reference list without opening those data. All four handback health records report resident Pi, most recently [handback4.json](run/handback4.json) and [the router confirmation](run/handback4-router.log). The experimental pods were released. Credentials were held only in memory during use. All work following the storage directive used verified Atlas storage under /home/siddu/astra02 and the Atlas pods' ext4 scratch. The earlier NAB6 data remain where they were.
+
+For reuse, start with [the evidence manifest](run/final/MANIFEST.md). The original experiment notes are historical. The replication updates and the linked sub-study reports above are the final interpretation. The results remain on Atlas.

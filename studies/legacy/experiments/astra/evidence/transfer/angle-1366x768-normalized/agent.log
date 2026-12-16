@@ -1,0 +1,5 @@
+A blue capital L shape is visible on the canvas, drawn as a continuous stroke with a right angle. The vertical and horizontal arms appear equal in length (approx. 300 pixels each based on execution points), meeting the requirement for equally long arms. The shape is large relative to the canvas and neat. The application header indicates 'Sketchbook | Pen selected', confirming the active tool. All visible elements support the requested end state.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[250,200],[250,500],[550,500]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

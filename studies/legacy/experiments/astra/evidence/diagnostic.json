@@ -1,0 +1,729 @@
+{
+  "screen": [
+    {
+      "name": "Pi control",
+      "metrics": {
+        "text / 26": 22,
+        "icon / 26": 13,
+        "wrong in all arms": 16,
+        "moved closer": 0,
+        "moved farther": 0
+      }
+    },
+    {
+      "name": "Position +8%",
+      "metrics": {
+        "text / 26": 21,
+        "icon / 26": 12,
+        "wrong in all arms": 16,
+        "moved closer": 19,
+        "moved farther": 24
+      }
+    },
+    {
+      "name": "Position \u22128%",
+      "metrics": {
+        "text / 26": 21,
+        "icon / 26": 13,
+        "wrong in all arms": 16,
+        "moved closer": 19,
+        "moved farther": 18
+      }
+    },
+    {
+      "name": "Base blocks 3 + 7",
+      "metrics": {
+        "text / 26": 22,
+        "icon / 26": 13,
+        "wrong in all arms": 16,
+        "moved closer": 12,
+        "moved farther": 19
+      }
+    }
+  ],
+  "base_only": 7,
+  "recovered": {
+    "ctrl": 5,
+    "plus": 4,
+    "minus": 5,
+    "early": 5
+  },
+  "cases": [
+    {
+      "id": "android_studio_macos_29",
+      "kind": "text",
+      "application": "android_studio",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "android_studio_macos_63",
+      "kind": "icon",
+      "application": "android_studio",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "autocad_windows_23",
+      "kind": "text",
+      "application": "autocad",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "autocad_windows_17",
+      "kind": "icon",
+      "application": "autocad",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "blender_windows_51",
+      "kind": "text",
+      "application": "blender",
+      "historical_pi": true,
+      "historical_base": false,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "blender_windows_38",
+      "kind": "icon",
+      "application": "blender",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "davinci_macos_5",
+      "kind": "text",
+      "application": "davinci",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "davinci_macos_39",
+      "kind": "icon",
+      "application": "davinci",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": true,
+        "plus": false,
+        "minus": false,
+        "early": true
+      }
+    },
+    {
+      "id": "eviews_windows_48",
+      "kind": "text",
+      "application": "eviews",
+      "historical_pi": false,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "eviews_windows_5",
+      "kind": "icon",
+      "application": "eviews",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "excel_macos_49",
+      "kind": "text",
+      "application": "excel",
+      "historical_pi": false,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "excel_macos_56",
+      "kind": "icon",
+      "application": "excel",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "fruitloops_windows_5",
+      "kind": "text",
+      "application": "fruitloops",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "fruitloops_windows_29",
+      "kind": "icon",
+      "application": "fruitloops",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "illustrator_windows_11",
+      "kind": "text",
+      "application": "illustrator",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "illustrator_windows_8",
+      "kind": "icon",
+      "application": "illustrator",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "inventor_windows_36",
+      "kind": "text",
+      "application": "inventor",
+      "historical_pi": true,
+      "historical_base": false,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "inventor_windows_50",
+      "kind": "icon",
+      "application": "inventor",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "linux_common_linux_34",
+      "kind": "text",
+      "application": "linux_common",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "linux_common_linux_42",
+      "kind": "icon",
+      "application": "linux_common",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "macos_common_macos_63",
+      "kind": "text",
+      "application": "macos_common",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "macos_common_macos_46",
+      "kind": "icon",
+      "application": "macos_common",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "matlab_macos_2",
+      "kind": "text",
+      "application": "matlab",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "matlab_macos_72",
+      "kind": "icon",
+      "application": "matlab",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "origin_windows_24",
+      "kind": "text",
+      "application": "origin",
+      "historical_pi": true,
+      "historical_base": false,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "origin_windows_9",
+      "kind": "icon",
+      "application": "origin",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "photoshop_windows_6",
+      "kind": "text",
+      "application": "photoshop",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "photoshop_windows_8",
+      "kind": "icon",
+      "application": "photoshop",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "powerpoint_windows_19",
+      "kind": "text",
+      "application": "powerpoint",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "powerpoint_windows_43",
+      "kind": "icon",
+      "application": "powerpoint",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "premiere_windows_24",
+      "kind": "text",
+      "application": "premiere",
+      "historical_pi": false,
+      "historical_base": true,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "premiere_windows_23",
+      "kind": "icon",
+      "application": "premiere",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "pycharm_macos_64",
+      "kind": "text",
+      "application": "pycharm",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "pycharm_macos_76",
+      "kind": "icon",
+      "application": "pycharm",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "quartus_windows_3",
+      "kind": "text",
+      "application": "quartus",
+      "historical_pi": false,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "quartus_windows_28",
+      "kind": "icon",
+      "application": "quartus",
+      "historical_pi": false,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": false,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "solidworks_windows_20",
+      "kind": "text",
+      "application": "solidworks",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "solidworks_windows_73",
+      "kind": "icon",
+      "application": "solidworks",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "stata_windows_35",
+      "kind": "text",
+      "application": "stata",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "stata_windows_18",
+      "kind": "icon",
+      "application": "stata",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "unreal_engine_windows_9",
+      "kind": "text",
+      "application": "unreal_engine",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "unreal_engine_windows_10",
+      "kind": "icon",
+      "application": "unreal_engine",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "vivado_windows_49",
+      "kind": "text",
+      "application": "vivado",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "vivado_windows_16",
+      "kind": "icon",
+      "application": "vivado",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "vmware_macos_10",
+      "kind": "text",
+      "application": "vmware",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "vmware_macos_15",
+      "kind": "icon",
+      "application": "vmware",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "vscode_macos_35",
+      "kind": "text",
+      "application": "vscode",
+      "historical_pi": false,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": false,
+        "minus": false,
+        "early": true
+      }
+    },
+    {
+      "id": "vscode_macos_28",
+      "kind": "icon",
+      "application": "vscode",
+      "historical_pi": false,
+      "historical_base": false,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "windows_common_windows_34",
+      "kind": "text",
+      "application": "windows_common",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    },
+    {
+      "id": "windows_common_windows_72",
+      "kind": "icon",
+      "application": "windows_common",
+      "historical_pi": false,
+      "historical_base": true,
+      "matched": {
+        "ctrl": false,
+        "plus": true,
+        "minus": true,
+        "early": false
+      }
+    },
+    {
+      "id": "word_macos_56",
+      "kind": "text",
+      "application": "word",
+      "historical_pi": true,
+      "historical_base": false,
+      "matched": {
+        "ctrl": false,
+        "plus": false,
+        "minus": false,
+        "early": false
+      }
+    },
+    {
+      "id": "word_macos_81",
+      "kind": "icon",
+      "application": "word",
+      "historical_pi": true,
+      "historical_base": true,
+      "matched": {
+        "ctrl": true,
+        "plus": true,
+        "minus": true,
+        "early": true
+      }
+    }
+  ]
+}

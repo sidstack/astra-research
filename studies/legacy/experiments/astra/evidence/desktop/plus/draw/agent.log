@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[500,200],[700,550],[300,550],[500,200]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The screenshot shows a large, blue, upright triangle with a horizontal bottom edge on the whiteboard. The shape is composed of three straight lines joined at the corners, matching the requirement for an upright triangle with one horizontal bottom edge.

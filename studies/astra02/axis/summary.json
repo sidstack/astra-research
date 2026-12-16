@@ -1,0 +1,178 @@
+{
+  "horizontal": {
+    "all": {
+      "n": 52,
+      "apps": 26,
+      "ratio": 0.0,
+      "cluster_interval": [
+        0.0,
+        0.008
+      ],
+      "stationary": 3.5811,
+      "moved": 125.016,
+      "cross": 2.0,
+      "aligned": 20,
+      "closer": 4
+    },
+    "hits": {
+      "n": 36,
+      "apps": 24,
+      "ratio": 0.0,
+      "cluster_interval": [
+        0.0,
+        0.0
+      ],
+      "stationary": 2.118,
+      "moved": 125.2077,
+      "cross": 1.5,
+      "aligned": 11,
+      "closer": 1
+    },
+    "misses": {
+      "n": 16,
+      "apps": 14,
+      "ratio": 0.0163,
+      "cluster_interval": [
+        0.0,
+        0.054
+      ],
+      "stationary": 14.3671,
+      "moved": 124.9713,
+      "cross": 9.5,
+      "aligned": 9,
+      "closer": 3
+    }
+  },
+  "vertical": {
+    "all": {
+      "n": 52,
+      "apps": 26,
+      "ratio": 0.0,
+      "cluster_interval": [
+        0.0,
+        0.008
+      ],
+      "stationary": 18.7313,
+      "moved": 131.8352,
+      "cross": 9.5,
+      "aligned": 24,
+      "closer": 4
+    },
+    "hits": {
+      "n": 36,
+      "apps": 24,
+      "ratio": 0.0,
+      "cluster_interval": [
+        -0.0,
+        0.008
+      ],
+      "stationary": 4.0616,
+      "moved": 128.3959,
+      "cross": 3.0,
+      "aligned": 16,
+      "closer": 1
+    },
+    "misses": {
+      "n": 16,
+      "apps": 14,
+      "ratio": 0.0037,
+      "cluster_interval": [
+        -0.098,
+        0.037
+      ],
+      "stationary": 77.5736,
+      "moved": 165.0467,
+      "cross": 68.5,
+      "aligned": 8,
+      "closer": 3
+    }
+  },
+  "permute": {
+    "all": {
+      "n": 52,
+      "apps": 26,
+      "ratio": 0.0,
+      "cluster_interval": [
+        0.0,
+        0.0
+      ],
+      "stationary": 188.5842,
+      "moved": 188.5842,
+      "cross": 144.0,
+      "aligned": 0,
+      "closer": 0
+    },
+    "hits": {
+      "n": 36,
+      "apps": 24,
+      "ratio": 0.0,
+      "cluster_interval": [
+        0,
+        0.0
+      ],
+      "stationary": 175.0668,
+      "moved": 175.0668,
+      "cross": 144.0,
+      "aligned": 0,
+      "closer": 0
+    },
+    "misses": {
+      "n": 16,
+      "apps": 14,
+      "ratio": 0.0,
+      "cluster_interval": [
+        0.0,
+        0.0
+      ],
+      "stationary": 308.1524,
+      "moved": 308.1524,
+      "cross": 155.0,
+      "aligned": 0,
+      "closer": 0
+    }
+  },
+  "small": {
+    "all": {
+      "n": 12,
+      "apps": 6,
+      "ratio": 0.0,
+      "cluster_interval": [
+        -0.051,
+        0.009
+      ],
+      "stationary": 7.4562,
+      "moved": 62.5795,
+      "cross": 2.0,
+      "aligned": 5,
+      "closer": 2
+    },
+    "hits": {
+      "n": 8,
+      "apps": 6,
+      "ratio": 0.0,
+      "cluster_interval": [
+        0.0,
+        0.063
+      ],
+      "stationary": 2.0,
+      "moved": 62.9116,
+      "cross": 1.5,
+      "aligned": 3,
+      "closer": 1
+    },
+    "misses": {
+      "n": 4,
+      "apps": 4,
+      "ratio": -0.017,
+      "cluster_interval": [
+        -0.187,
+        0.525
+      ],
+      "stationary": 11.0227,
+      "moved": 60.7438,
+      "cross": 10.5,
+      "aligned": 2,
+      "closer": 1
+    }
+  }
+}

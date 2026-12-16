@@ -1,0 +1,5 @@
+The image displays a blue house silhouette drawn with the active pen in Sketchbook. The shape consists of a square base topped with a peaked roof where the slopes appear to be 45 degrees. The drawing is large, neat, and executed as one continuous stroke with no interior lines.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[286,500],[286,826],[715,826],[715,500],[501,357],[286,500]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

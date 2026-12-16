@@ -1,0 +1,5826 @@
+[
+  {
+    "i": 0,
+    "app": "android_studio",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      537,
+      743
+    ],
+    "moved": false,
+    "distance_change": -8.881784197001252e-16
+  },
+  {
+    "i": 0,
+    "app": "android_studio",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      537,
+      743
+    ],
+    "moved": false,
+    "distance_change": -8.881784197001252e-16
+  },
+  {
+    "i": 0,
+    "app": "android_studio",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      537,
+      743
+    ],
+    "moved": false,
+    "distance_change": -8.881784197001252e-16
+  },
+  {
+    "i": 0,
+    "app": "android_studio",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      537,
+      744
+    ],
+    "moved": true,
+    "distance_change": -0.12537785500957632
+  },
+  {
+    "i": 0,
+    "app": "android_studio",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      537,
+      743
+    ],
+    "moved": false,
+    "distance_change": -8.881784197001252e-16
+  },
+  {
+    "i": 0,
+    "app": "android_studio",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      537,
+      743
+    ],
+    "moved": false,
+    "distance_change": -8.881784197001252e-16
+  },
+  {
+    "i": 0,
+    "app": "android_studio",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      537,
+      744
+    ],
+    "moved": true,
+    "distance_change": -0.12537785500957632
+  },
+  {
+    "i": 1,
+    "app": "android_studio",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      121,
+      124
+    ],
+    "moved": false,
+    "distance_change": 8.881784197001252e-16
+  },
+  {
+    "i": 1,
+    "app": "android_studio",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      116,
+      124
+    ],
+    "moved": true,
+    "distance_change": 4.999831584673714
+  },
+  {
+    "i": 1,
+    "app": "android_studio",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      118,
+      124
+    ],
+    "moved": true,
+    "distance_change": 2.999878464477158
+  },
+  {
+    "i": 1,
+    "app": "android_studio",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      121,
+      124
+    ],
+    "moved": false,
+    "distance_change": 8.881784197001252e-16
+  },
+  {
+    "i": 1,
+    "app": "android_studio",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      121,
+      124
+    ],
+    "moved": false,
+    "distance_change": 8.881784197001252e-16
+  },
+  {
+    "i": 1,
+    "app": "android_studio",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      121,
+      124
+    ],
+    "moved": false,
+    "distance_change": 8.881784197001252e-16
+  },
+  {
+    "i": 1,
+    "app": "android_studio",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      118,
+      124
+    ],
+    "moved": true,
+    "distance_change": 2.999878464477158
+  },
+  {
+    "i": 2,
+    "app": "autocad",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      76,
+      179
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 2,
+    "app": "autocad",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      76,
+      179
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 2,
+    "app": "autocad",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      76,
+      179
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 2,
+    "app": "autocad",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      75,
+      179
+    ],
+    "moved": true,
+    "distance_change": 0.4161919596285282
+  },
+  {
+    "i": 2,
+    "app": "autocad",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      76,
+      179
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 2,
+    "app": "autocad",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      76,
+      179
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 2,
+    "app": "autocad",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      76,
+      179
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 3,
+    "app": "autocad",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      545,
+      65
+    ],
+    "moved": false,
+    "distance_change": -5.684341886080802e-14
+  },
+  {
+    "i": 3,
+    "app": "autocad",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      545,
+      65
+    ],
+    "moved": false,
+    "distance_change": -5.684341886080802e-14
+  },
+  {
+    "i": 3,
+    "app": "autocad",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      545,
+      65
+    ],
+    "moved": false,
+    "distance_change": -5.684341886080802e-14
+  },
+  {
+    "i": 3,
+    "app": "autocad",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      544,
+      65
+    ],
+    "moved": true,
+    "distance_change": -0.9932358450033121
+  },
+  {
+    "i": 3,
+    "app": "autocad",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      545,
+      65
+    ],
+    "moved": false,
+    "distance_change": -5.684341886080802e-14
+  },
+  {
+    "i": 3,
+    "app": "autocad",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      545,
+      65
+    ],
+    "moved": false,
+    "distance_change": -5.684341886080802e-14
+  },
+  {
+    "i": 3,
+    "app": "autocad",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      545,
+      65
+    ],
+    "moved": false,
+    "distance_change": -5.684341886080802e-14
+  },
+  {
+    "i": 4,
+    "app": "blender",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      848,
+      116
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 4,
+    "app": "blender",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      848,
+      116
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 4,
+    "app": "blender",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      848,
+      116
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 4,
+    "app": "blender",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      848,
+      116
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 4,
+    "app": "blender",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      848,
+      116
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 4,
+    "app": "blender",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      848,
+      116
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 4,
+    "app": "blender",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      848,
+      116
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 5,
+    "app": "blender",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      11,
+      137
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 5,
+    "app": "blender",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      11,
+      138
+    ],
+    "moved": true,
+    "distance_change": -0.9823602583057378
+  },
+  {
+    "i": 5,
+    "app": "blender",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      11,
+      138
+    ],
+    "moved": true,
+    "distance_change": -0.9823602583057378
+  },
+  {
+    "i": 5,
+    "app": "blender",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      11,
+      137
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 5,
+    "app": "blender",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      11,
+      137
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 5,
+    "app": "blender",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      11,
+      138
+    ],
+    "moved": true,
+    "distance_change": -0.9823602583057378
+  },
+  {
+    "i": 5,
+    "app": "blender",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      11,
+      137
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 6,
+    "app": "davinci",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      169,
+      575
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 6,
+    "app": "davinci",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      169,
+      575
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 6,
+    "app": "davinci",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      169,
+      575
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 6,
+    "app": "davinci",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      169,
+      575
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 6,
+    "app": "davinci",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      169,
+      575
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 6,
+    "app": "davinci",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      169,
+      575
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 6,
+    "app": "davinci",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      169,
+      575
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 7,
+    "app": "davinci",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      957,
+      779
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 7,
+    "app": "davinci",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      957,
+      778
+    ],
+    "moved": true,
+    "distance_change": 0.2956972598318955
+  },
+  {
+    "i": 7,
+    "app": "davinci",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      957,
+      778
+    ],
+    "moved": true,
+    "distance_change": 0.2956972598318955
+  },
+  {
+    "i": 7,
+    "app": "davinci",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 1,
+    "change": -1,
+    "label": "icon",
+    "far": false,
+    "point": [
+      763,
+      796
+    ],
+    "moved": true,
+    "distance_change": 194.45235493079315
+  },
+  {
+    "i": 7,
+    "app": "davinci",
+    "arm": "control0",
+    "hit": 0,
+    "base": 1,
+    "change": -1,
+    "label": "icon",
+    "far": false,
+    "point": [
+      763,
+      796
+    ],
+    "moved": true,
+    "distance_change": 194.45235493079315
+  },
+  {
+    "i": 7,
+    "app": "davinci",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      957,
+      779
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 7,
+    "app": "davinci",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      957,
+      779
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 8,
+    "app": "eviews",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      630,
+      397
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 8,
+    "app": "eviews",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      630,
+      397
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 8,
+    "app": "eviews",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      630,
+      397
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 8,
+    "app": "eviews",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      630,
+      397
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 8,
+    "app": "eviews",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      630,
+      397
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 8,
+    "app": "eviews",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      630,
+      397
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 8,
+    "app": "eviews",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      630,
+      397
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 9,
+    "app": "eviews",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      485,
+      637
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 9,
+    "app": "eviews",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      484,
+      637
+    ],
+    "moved": true,
+    "distance_change": 0.9999995629798377
+  },
+  {
+    "i": 9,
+    "app": "eviews",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      485,
+      637
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 9,
+    "app": "eviews",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      484,
+      637
+    ],
+    "moved": true,
+    "distance_change": 0.9999995629798377
+  },
+  {
+    "i": 9,
+    "app": "eviews",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      485,
+      637
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 9,
+    "app": "eviews",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      485,
+      637
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 9,
+    "app": "eviews",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      485,
+      637
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 10,
+    "app": "excel",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      107,
+      81
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 10,
+    "app": "excel",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      107,
+      82
+    ],
+    "moved": true,
+    "distance_change": -0.21679571331324254
+  },
+  {
+    "i": 10,
+    "app": "excel",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      107,
+      81
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 10,
+    "app": "excel",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      107,
+      81
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 10,
+    "app": "excel",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      122,
+      81
+    ],
+    "moved": true,
+    "distance_change": -12.314890266718963
+  },
+  {
+    "i": 10,
+    "app": "excel",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      107,
+      81
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 10,
+    "app": "excel",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      107,
+      81
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 11,
+    "app": "excel",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      276,
+      107
+    ],
+    "moved": false,
+    "distance_change": 1.7763568394002505e-15
+  },
+  {
+    "i": 11,
+    "app": "excel",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      203,
+      984
+    ],
+    "moved": true,
+    "distance_change": 880.0189751746708
+  },
+  {
+    "i": 11,
+    "app": "excel",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      203,
+      984
+    ],
+    "moved": true,
+    "distance_change": 880.0189751746708
+  },
+  {
+    "i": 11,
+    "app": "excel",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      277,
+      107
+    ],
+    "moved": true,
+    "distance_change": -0.08586257181948298
+  },
+  {
+    "i": 11,
+    "app": "excel",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      275,
+      107
+    ],
+    "moved": true,
+    "distance_change": 0.18507424590384325
+  },
+  {
+    "i": 11,
+    "app": "excel",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      275,
+      107
+    ],
+    "moved": true,
+    "distance_change": 0.18507424590384325
+  },
+  {
+    "i": 11,
+    "app": "excel",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      275,
+      107
+    ],
+    "moved": true,
+    "distance_change": 0.18507424590384325
+  },
+  {
+    "i": 12,
+    "app": "fruitloops",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      589,
+      616
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 12,
+    "app": "fruitloops",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      589,
+      616
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 12,
+    "app": "fruitloops",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      589,
+      616
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 12,
+    "app": "fruitloops",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      589,
+      616
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 12,
+    "app": "fruitloops",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      589,
+      616
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 12,
+    "app": "fruitloops",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      589,
+      616
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 12,
+    "app": "fruitloops",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      589,
+      616
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 13,
+    "app": "fruitloops",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      421
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 13,
+    "app": "fruitloops",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      26,
+      421
+    ],
+    "moved": true,
+    "distance_change": 0.38122189736560586
+  },
+  {
+    "i": 13,
+    "app": "fruitloops",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      421
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 13,
+    "app": "fruitloops",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      421
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 13,
+    "app": "fruitloops",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      421
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 13,
+    "app": "fruitloops",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      421
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 13,
+    "app": "fruitloops",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      421
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 14,
+    "app": "illustrator",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      512,
+      104
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 14,
+    "app": "illustrator",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      512,
+      104
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 14,
+    "app": "illustrator",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      512,
+      101
+    ],
+    "moved": true,
+    "distance_change": -0.7915033817945738
+  },
+  {
+    "i": 14,
+    "app": "illustrator",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      512,
+      101
+    ],
+    "moved": true,
+    "distance_change": -0.7915033817945738
+  },
+  {
+    "i": 14,
+    "app": "illustrator",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      512,
+      101
+    ],
+    "moved": true,
+    "distance_change": -0.7915033817945738
+  },
+  {
+    "i": 14,
+    "app": "illustrator",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      512,
+      104
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 14,
+    "app": "illustrator",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      512,
+      101
+    ],
+    "moved": true,
+    "distance_change": -0.7915033817945738
+  },
+  {
+    "i": 15,
+    "app": "illustrator",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      826,
+      394
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 15,
+    "app": "illustrator",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      826,
+      394
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 15,
+    "app": "illustrator",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      826,
+      394
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 15,
+    "app": "illustrator",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      826,
+      394
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 15,
+    "app": "illustrator",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      826,
+      394
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 15,
+    "app": "illustrator",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      826,
+      394
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 15,
+    "app": "illustrator",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      826,
+      394
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 16,
+    "app": "inventor",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      8,
+      74
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 16,
+    "app": "inventor",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      10,
+      74
+    ],
+    "moved": true,
+    "distance_change": 0.8502803316924465
+  },
+  {
+    "i": 16,
+    "app": "inventor",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      10,
+      74
+    ],
+    "moved": true,
+    "distance_change": 0.8502803316924465
+  },
+  {
+    "i": 16,
+    "app": "inventor",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      8,
+      74
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 16,
+    "app": "inventor",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      8,
+      74
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 16,
+    "app": "inventor",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      8,
+      74
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 16,
+    "app": "inventor",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      8,
+      74
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 17,
+    "app": "inventor",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      203,
+      79
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 17,
+    "app": "inventor",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      203,
+      78
+    ],
+    "moved": true,
+    "distance_change": -0.4398816370610774
+  },
+  {
+    "i": 17,
+    "app": "inventor",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      203,
+      78
+    ],
+    "moved": true,
+    "distance_change": -0.4398816370610774
+  },
+  {
+    "i": 17,
+    "app": "inventor",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      203,
+      79
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 17,
+    "app": "inventor",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      203,
+      78
+    ],
+    "moved": true,
+    "distance_change": -0.4398816370610774
+  },
+  {
+    "i": 17,
+    "app": "inventor",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      203,
+      78
+    ],
+    "moved": true,
+    "distance_change": -0.4398816370610774
+  },
+  {
+    "i": 17,
+    "app": "inventor",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      203,
+      79
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 18,
+    "app": "linux_common",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      581,
+      414
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 18,
+    "app": "linux_common",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      581,
+      414
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 18,
+    "app": "linux_common",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      581,
+      414
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 18,
+    "app": "linux_common",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      582,
+      414
+    ],
+    "moved": true,
+    "distance_change": 0.7990900076853316
+  },
+  {
+    "i": 18,
+    "app": "linux_common",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      581,
+      414
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 18,
+    "app": "linux_common",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      581,
+      414
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 18,
+    "app": "linux_common",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      581,
+      414
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 19,
+    "app": "linux_common",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      588,
+      364
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 19,
+    "app": "linux_common",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      588,
+      363
+    ],
+    "moved": true,
+    "distance_change": 0.9640511261002775
+  },
+  {
+    "i": 19,
+    "app": "linux_common",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      588,
+      364
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 19,
+    "app": "linux_common",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      589,
+      364
+    ],
+    "moved": true,
+    "distance_change": 0.7389648420955506
+  },
+  {
+    "i": 19,
+    "app": "linux_common",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      588,
+      364
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 19,
+    "app": "linux_common",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      588,
+      364
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 19,
+    "app": "linux_common",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      588,
+      364
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 20,
+    "app": "macos_common",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      944,
+      55
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 20,
+    "app": "macos_common",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      944,
+      55
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 20,
+    "app": "macos_common",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      944,
+      55
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 20,
+    "app": "macos_common",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      944,
+      55
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 20,
+    "app": "macos_common",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      944,
+      55
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 20,
+    "app": "macos_common",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      944,
+      55
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 20,
+    "app": "macos_common",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      944,
+      55
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 21,
+    "app": "macos_common",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      595,
+      561
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 21,
+    "app": "macos_common",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      595,
+      561
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 21,
+    "app": "macos_common",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      595,
+      561
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 21,
+    "app": "macos_common",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      595,
+      561
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 21,
+    "app": "macos_common",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      595,
+      561
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 21,
+    "app": "macos_common",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      595,
+      561
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 21,
+    "app": "macos_common",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      595,
+      561
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 22,
+    "app": "matlab",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      719,
+      456
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 22,
+    "app": "matlab",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      719,
+      457
+    ],
+    "moved": true,
+    "distance_change": 0.619730215693048
+  },
+  {
+    "i": 22,
+    "app": "matlab",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      719,
+      456
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 22,
+    "app": "matlab",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      719,
+      456
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 22,
+    "app": "matlab",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      719,
+      456
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 22,
+    "app": "matlab",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      719,
+      456
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 22,
+    "app": "matlab",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      719,
+      456
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 23,
+    "app": "matlab",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      511,
+      251
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 23,
+    "app": "matlab",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      511,
+      251
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 23,
+    "app": "matlab",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      511,
+      251
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 23,
+    "app": "matlab",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      511,
+      251
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 23,
+    "app": "matlab",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      511,
+      251
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 23,
+    "app": "matlab",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      511,
+      251
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 23,
+    "app": "matlab",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      511,
+      251
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 24,
+    "app": "origin",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      330,
+      645
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 24,
+    "app": "origin",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      330,
+      645
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 24,
+    "app": "origin",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      330,
+      645
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 24,
+    "app": "origin",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      330,
+      648
+    ],
+    "moved": true,
+    "distance_change": -2.859478813759263
+  },
+  {
+    "i": 24,
+    "app": "origin",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      330,
+      645
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 24,
+    "app": "origin",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      330,
+      645
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 24,
+    "app": "origin",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      330,
+      645
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 25,
+    "app": "origin",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      312,
+      377
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 25,
+    "app": "origin",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      312,
+      377
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 25,
+    "app": "origin",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      312,
+      378
+    ],
+    "moved": true,
+    "distance_change": -0.9218743563407088
+  },
+  {
+    "i": 25,
+    "app": "origin",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      306,
+      377
+    ],
+    "moved": true,
+    "distance_change": -2.2991950495595574
+  },
+  {
+    "i": 25,
+    "app": "origin",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      306,
+      376
+    ],
+    "moved": true,
+    "distance_change": -1.373757147035576
+  },
+  {
+    "i": 25,
+    "app": "origin",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      306,
+      376
+    ],
+    "moved": true,
+    "distance_change": -1.373757147035576
+  },
+  {
+    "i": 25,
+    "app": "origin",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      312,
+      378
+    ],
+    "moved": true,
+    "distance_change": -0.9218743563407088
+  },
+  {
+    "i": 26,
+    "app": "photoshop",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      137,
+      27
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 26,
+    "app": "photoshop",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      135,
+      27
+    ],
+    "moved": true,
+    "distance_change": -0.24689411625929547
+  },
+  {
+    "i": 26,
+    "app": "photoshop",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      137,
+      27
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 26,
+    "app": "photoshop",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      134,
+      27
+    ],
+    "moved": true,
+    "distance_change": 0.3071535817849673
+  },
+  {
+    "i": 26,
+    "app": "photoshop",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      134,
+      27
+    ],
+    "moved": true,
+    "distance_change": 0.3071535817849673
+  },
+  {
+    "i": 26,
+    "app": "photoshop",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      134,
+      27
+    ],
+    "moved": true,
+    "distance_change": 0.3071535817849673
+  },
+  {
+    "i": 26,
+    "app": "photoshop",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      134,
+      27
+    ],
+    "moved": true,
+    "distance_change": 0.3071535817849673
+  },
+  {
+    "i": 27,
+    "app": "photoshop",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      925,
+      105
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 27,
+    "app": "photoshop",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      924,
+      105
+    ],
+    "moved": true,
+    "distance_change": -0.9967746346635522
+  },
+  {
+    "i": 27,
+    "app": "photoshop",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      925,
+      105
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 27,
+    "app": "photoshop",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      927,
+      107
+    ],
+    "moved": true,
+    "distance_change": 1.8356554552718762
+  },
+  {
+    "i": 27,
+    "app": "photoshop",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      927,
+      107
+    ],
+    "moved": true,
+    "distance_change": 1.8356554552718762
+  },
+  {
+    "i": 27,
+    "app": "photoshop",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      927,
+      107
+    ],
+    "moved": true,
+    "distance_change": 1.8356554552718762
+  },
+  {
+    "i": 27,
+    "app": "photoshop",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      925,
+      105
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 28,
+    "app": "powerpoint",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      24,
+      60
+    ],
+    "moved": false,
+    "distance_change": -4.440892098500626e-16
+  },
+  {
+    "i": 28,
+    "app": "powerpoint",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      24,
+      60
+    ],
+    "moved": false,
+    "distance_change": -4.440892098500626e-16
+  },
+  {
+    "i": 28,
+    "app": "powerpoint",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      24,
+      60
+    ],
+    "moved": false,
+    "distance_change": -4.440892098500626e-16
+  },
+  {
+    "i": 28,
+    "app": "powerpoint",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      24,
+      62
+    ],
+    "moved": true,
+    "distance_change": 1.9422070600535162
+  },
+  {
+    "i": 28,
+    "app": "powerpoint",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      24,
+      60
+    ],
+    "moved": false,
+    "distance_change": -4.440892098500626e-16
+  },
+  {
+    "i": 28,
+    "app": "powerpoint",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      24,
+      60
+    ],
+    "moved": false,
+    "distance_change": -4.440892098500626e-16
+  },
+  {
+    "i": 28,
+    "app": "powerpoint",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      24,
+      62
+    ],
+    "moved": true,
+    "distance_change": 1.9422070600535162
+  },
+  {
+    "i": 29,
+    "app": "powerpoint",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      231,
+      483
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 29,
+    "app": "powerpoint",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      231,
+      483
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 29,
+    "app": "powerpoint",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      231,
+      483
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 29,
+    "app": "powerpoint",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      226,
+      483
+    ],
+    "moved": true,
+    "distance_change": 4.926535726752693
+  },
+  {
+    "i": 29,
+    "app": "powerpoint",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      231,
+      483
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 29,
+    "app": "powerpoint",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      231,
+      483
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 29,
+    "app": "powerpoint",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      227,
+      483
+    ],
+    "moved": true,
+    "distance_change": 3.938427879077487
+  },
+  {
+    "i": 30,
+    "app": "premiere",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      935,
+      239
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 30,
+    "app": "premiere",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      936,
+      239
+    ],
+    "moved": true,
+    "distance_change": -0.5385777394987095
+  },
+  {
+    "i": 30,
+    "app": "premiere",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      936,
+      239
+    ],
+    "moved": true,
+    "distance_change": -0.5385777394987095
+  },
+  {
+    "i": 30,
+    "app": "premiere",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      935,
+      239
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 30,
+    "app": "premiere",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      936,
+      239
+    ],
+    "moved": true,
+    "distance_change": -0.5385777394987095
+  },
+  {
+    "i": 30,
+    "app": "premiere",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      935,
+      239
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 30,
+    "app": "premiere",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      935,
+      239
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 31,
+    "app": "premiere",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      436,
+      564
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 31,
+    "app": "premiere",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      423,
+      565
+    ],
+    "moved": true,
+    "distance_change": -6.5415695003399605
+  },
+  {
+    "i": 31,
+    "app": "premiere",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      423,
+      565
+    ],
+    "moved": true,
+    "distance_change": -6.5415695003399605
+  },
+  {
+    "i": 31,
+    "app": "premiere",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      436,
+      564
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 31,
+    "app": "premiere",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      436,
+      564
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 31,
+    "app": "premiere",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      436,
+      564
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 31,
+    "app": "premiere",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      436,
+      564
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 32,
+    "app": "pycharm",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      344,
+      304
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 32,
+    "app": "pycharm",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 1,
+    "change": -1,
+    "label": "text",
+    "far": false,
+    "point": [
+      455,
+      304
+    ],
+    "moved": true,
+    "distance_change": 75.81773171696742
+  },
+  {
+    "i": 32,
+    "app": "pycharm",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 1,
+    "change": -1,
+    "label": "text",
+    "far": false,
+    "point": [
+      455,
+      304
+    ],
+    "moved": true,
+    "distance_change": 75.81773171696742
+  },
+  {
+    "i": 32,
+    "app": "pycharm",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      344,
+      304
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 32,
+    "app": "pycharm",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      344,
+      303
+    ],
+    "moved": true,
+    "distance_change": 0.16450200259349046
+  },
+  {
+    "i": 32,
+    "app": "pycharm",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      344,
+      304
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 32,
+    "app": "pycharm",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      344,
+      304
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 33,
+    "app": "pycharm",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      964
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 33,
+    "app": "pycharm",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      964
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 33,
+    "app": "pycharm",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      964
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 33,
+    "app": "pycharm",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      964
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 33,
+    "app": "pycharm",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      964
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 33,
+    "app": "pycharm",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      970
+    ],
+    "moved": true,
+    "distance_change": 5.997100347716696
+  },
+  {
+    "i": 33,
+    "app": "pycharm",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      27,
+      970
+    ],
+    "moved": true,
+    "distance_change": 5.997100347716696
+  },
+  {
+    "i": 34,
+    "app": "quartus",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      142,
+      367
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 34,
+    "app": "quartus",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      142,
+      367
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 34,
+    "app": "quartus",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      146,
+      367
+    ],
+    "moved": true,
+    "distance_change": -3.9977143059669125
+  },
+  {
+    "i": 34,
+    "app": "quartus",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      140,
+      367
+    ],
+    "moved": true,
+    "distance_change": 1.999130822136859
+  },
+  {
+    "i": 34,
+    "app": "quartus",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      146,
+      367
+    ],
+    "moved": true,
+    "distance_change": -3.9977143059669125
+  },
+  {
+    "i": 34,
+    "app": "quartus",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      146,
+      367
+    ],
+    "moved": true,
+    "distance_change": -3.9977143059669125
+  },
+  {
+    "i": 34,
+    "app": "quartus",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      143,
+      367
+    ],
+    "moved": true,
+    "distance_change": -0.99950629727768
+  },
+  {
+    "i": 35,
+    "app": "quartus",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      55,
+      44
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 35,
+    "app": "quartus",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      54,
+      44
+    ],
+    "moved": true,
+    "distance_change": 0.927248324942042
+  },
+  {
+    "i": 35,
+    "app": "quartus",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      55,
+      44
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 35,
+    "app": "quartus",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      55,
+      44
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 35,
+    "app": "quartus",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      55,
+      44
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 35,
+    "app": "quartus",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      55,
+      44
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 35,
+    "app": "quartus",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      55,
+      44
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 36,
+    "app": "solidworks",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      59,
+      336
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 36,
+    "app": "solidworks",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      59,
+      338
+    ],
+    "moved": true,
+    "distance_change": -0.0038678632336583973
+  },
+  {
+    "i": 36,
+    "app": "solidworks",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      59,
+      338
+    ],
+    "moved": true,
+    "distance_change": -0.0038678632336583973
+  },
+  {
+    "i": 36,
+    "app": "solidworks",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      59,
+      336
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 36,
+    "app": "solidworks",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      59,
+      336
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 36,
+    "app": "solidworks",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      59,
+      336
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 36,
+    "app": "solidworks",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      59,
+      338
+    ],
+    "moved": true,
+    "distance_change": -0.0038678632336583973
+  },
+  {
+    "i": 37,
+    "app": "solidworks",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      31,
+      44
+    ],
+    "moved": false,
+    "distance_change": -4.440892098500626e-16
+  },
+  {
+    "i": 37,
+    "app": "solidworks",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      31,
+      44
+    ],
+    "moved": false,
+    "distance_change": -4.440892098500626e-16
+  },
+  {
+    "i": 37,
+    "app": "solidworks",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      31,
+      44
+    ],
+    "moved": false,
+    "distance_change": -4.440892098500626e-16
+  },
+  {
+    "i": 37,
+    "app": "solidworks",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      32,
+      43
+    ],
+    "moved": true,
+    "distance_change": 1.0564107967799172
+  },
+  {
+    "i": 37,
+    "app": "solidworks",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      32,
+      44
+    ],
+    "moved": true,
+    "distance_change": 0.07644954331154974
+  },
+  {
+    "i": 37,
+    "app": "solidworks",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      32,
+      44
+    ],
+    "moved": true,
+    "distance_change": 0.07644954331154974
+  },
+  {
+    "i": 37,
+    "app": "solidworks",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      31,
+      44
+    ],
+    "moved": false,
+    "distance_change": -4.440892098500626e-16
+  },
+  {
+    "i": 38,
+    "app": "stata",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      896,
+      168
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 38,
+    "app": "stata",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      896,
+      168
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 38,
+    "app": "stata",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      896,
+      168
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 38,
+    "app": "stata",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      895,
+      168
+    ],
+    "moved": true,
+    "distance_change": 0.9994114634941802
+  },
+  {
+    "i": 38,
+    "app": "stata",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      897,
+      168
+    ],
+    "moved": true,
+    "distance_change": -0.9993427786192619
+  },
+  {
+    "i": 38,
+    "app": "stata",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      896,
+      168
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 38,
+    "app": "stata",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      895,
+      168
+    ],
+    "moved": true,
+    "distance_change": 0.9994114634941802
+  },
+  {
+    "i": 39,
+    "app": "stata",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      8,
+      45
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 39,
+    "app": "stata",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      8,
+      45
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 39,
+    "app": "stata",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      8,
+      45
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 39,
+    "app": "stata",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      8,
+      45
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 39,
+    "app": "stata",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      8,
+      45
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 39,
+    "app": "stata",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      8,
+      45
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 39,
+    "app": "stata",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": true,
+    "point": [
+      8,
+      45
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 40,
+    "app": "unreal_engine",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      297,
+      364
+    ],
+    "moved": false,
+    "distance_change": -2.220446049250313e-16
+  },
+  {
+    "i": 40,
+    "app": "unreal_engine",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      298,
+      364
+    ],
+    "moved": true,
+    "distance_change": 0.8411121418366985
+  },
+  {
+    "i": 40,
+    "app": "unreal_engine",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      298,
+      364
+    ],
+    "moved": true,
+    "distance_change": 0.8411121418366985
+  },
+  {
+    "i": 40,
+    "app": "unreal_engine",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      297,
+      364
+    ],
+    "moved": false,
+    "distance_change": -2.220446049250313e-16
+  },
+  {
+    "i": 40,
+    "app": "unreal_engine",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      297,
+      364
+    ],
+    "moved": false,
+    "distance_change": -2.220446049250313e-16
+  },
+  {
+    "i": 40,
+    "app": "unreal_engine",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      297,
+      364
+    ],
+    "moved": false,
+    "distance_change": -2.220446049250313e-16
+  },
+  {
+    "i": 40,
+    "app": "unreal_engine",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      298,
+      364
+    ],
+    "moved": true,
+    "distance_change": 0.8411121418366985
+  },
+  {
+    "i": 41,
+    "app": "unreal_engine",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      7,
+      33
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 41,
+    "app": "unreal_engine",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      7,
+      33
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 41,
+    "app": "unreal_engine",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      7,
+      33
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 41,
+    "app": "unreal_engine",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      8,
+      32
+    ],
+    "moved": true,
+    "distance_change": 1.232154204442608
+  },
+  {
+    "i": 41,
+    "app": "unreal_engine",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      7,
+      33
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 41,
+    "app": "unreal_engine",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      7,
+      33
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 41,
+    "app": "unreal_engine",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      7,
+      33
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 42,
+    "app": "vivado",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      513,
+      368
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 42,
+    "app": "vivado",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      513,
+      368
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 42,
+    "app": "vivado",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      513,
+      368
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 42,
+    "app": "vivado",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      513,
+      368
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 42,
+    "app": "vivado",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      513,
+      368
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 42,
+    "app": "vivado",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      513,
+      368
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 42,
+    "app": "vivado",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      513,
+      368
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 43,
+    "app": "vivado",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      472,
+      369
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 43,
+    "app": "vivado",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      513,
+      368
+    ],
+    "moved": true,
+    "distance_change": 13.927818790395522
+  },
+  {
+    "i": 43,
+    "app": "vivado",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      472,
+      369
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 43,
+    "app": "vivado",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      472,
+      369
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 43,
+    "app": "vivado",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      472,
+      369
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 43,
+    "app": "vivado",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      472,
+      369
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 43,
+    "app": "vivado",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      472,
+      369
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 44,
+    "app": "vmware",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      160,
+      245
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 44,
+    "app": "vmware",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      164,
+      245
+    ],
+    "moved": true,
+    "distance_change": -3.9644637954617044
+  },
+  {
+    "i": 44,
+    "app": "vmware",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      164,
+      245
+    ],
+    "moved": true,
+    "distance_change": -3.9644637954617044
+  },
+  {
+    "i": 44,
+    "app": "vmware",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      160,
+      246
+    ],
+    "moved": true,
+    "distance_change": -0.0037086953035698755
+  },
+  {
+    "i": 44,
+    "app": "vmware",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      164,
+      245
+    ],
+    "moved": true,
+    "distance_change": -3.9644637954617044
+  },
+  {
+    "i": 44,
+    "app": "vmware",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      160,
+      246
+    ],
+    "moved": true,
+    "distance_change": -0.0037086953035698755
+  },
+  {
+    "i": 44,
+    "app": "vmware",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      164,
+      245
+    ],
+    "moved": true,
+    "distance_change": -3.9644637954617044
+  },
+  {
+    "i": 45,
+    "app": "vmware",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      482,
+      707
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 45,
+    "app": "vmware",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      482,
+      707
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 45,
+    "app": "vmware",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      482,
+      707
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 45,
+    "app": "vmware",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      482,
+      707
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 45,
+    "app": "vmware",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      482,
+      707
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 45,
+    "app": "vmware",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      482,
+      707
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 45,
+    "app": "vmware",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      482,
+      707
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 46,
+    "app": "vscode",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      769,
+      302
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 46,
+    "app": "vscode",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      769,
+      302
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 46,
+    "app": "vscode",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      769,
+      302
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 46,
+    "app": "vscode",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      769,
+      302
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 46,
+    "app": "vscode",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      769,
+      302
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 46,
+    "app": "vscode",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      769,
+      302
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 46,
+    "app": "vscode",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      769,
+      302
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 47,
+    "app": "vscode",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      197,
+      539
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 47,
+    "app": "vscode",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      197,
+      539
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 47,
+    "app": "vscode",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      197,
+      539
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 47,
+    "app": "vscode",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      197,
+      539
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 47,
+    "app": "vscode",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      197,
+      539
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 47,
+    "app": "vscode",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      197,
+      539
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 47,
+    "app": "vscode",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      197,
+      539
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 48,
+    "app": "windows_common",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      680,
+      708
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 48,
+    "app": "windows_common",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      680,
+      708
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 48,
+    "app": "windows_common",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      681,
+      707
+    ],
+    "moved": true,
+    "distance_change": -0.5881288448272737
+  },
+  {
+    "i": 48,
+    "app": "windows_common",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      680,
+      708
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 48,
+    "app": "windows_common",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      682,
+      707
+    ],
+    "moved": true,
+    "distance_change": 0.1162561843790888
+  },
+  {
+    "i": 48,
+    "app": "windows_common",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      681,
+      707
+    ],
+    "moved": true,
+    "distance_change": -0.5881288448272737
+  },
+  {
+    "i": 48,
+    "app": "windows_common",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      680,
+      708
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 49,
+    "app": "windows_common",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      944,
+      845
+    ],
+    "moved": false,
+    "distance_change": 1.7763568394002505e-15
+  },
+  {
+    "i": 49,
+    "app": "windows_common",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      921,
+      841
+    ],
+    "moved": true,
+    "distance_change": 22.453618172810334
+  },
+  {
+    "i": 49,
+    "app": "windows_common",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      944,
+      845
+    ],
+    "moved": false,
+    "distance_change": 1.7763568394002505e-15
+  },
+  {
+    "i": 49,
+    "app": "windows_common",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      949,
+      844
+    ],
+    "moved": true,
+    "distance_change": -5.066728680709673
+  },
+  {
+    "i": 49,
+    "app": "windows_common",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      944,
+      844
+    ],
+    "moved": true,
+    "distance_change": -0.24738970728635046
+  },
+  {
+    "i": 49,
+    "app": "windows_common",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      944,
+      844
+    ],
+    "moved": true,
+    "distance_change": -0.24738970728635046
+  },
+  {
+    "i": 49,
+    "app": "windows_common",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      945,
+      844
+    ],
+    "moved": true,
+    "distance_change": -1.2228606757191276
+  },
+  {
+    "i": 50,
+    "app": "word",
+    "arm": "identity",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      541,
+      150
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 50,
+    "app": "word",
+    "arm": "chosen0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      539,
+      150
+    ],
+    "moved": true,
+    "distance_change": -0.38801936177192964
+  },
+  {
+    "i": 50,
+    "app": "word",
+    "arm": "chosen1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      541,
+      150
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 50,
+    "app": "word",
+    "arm": "chosen4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      540,
+      150
+    ],
+    "moved": true,
+    "distance_change": -0.22634005806025037
+  },
+  {
+    "i": 50,
+    "app": "word",
+    "arm": "control0",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      541,
+      150
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 50,
+    "app": "word",
+    "arm": "control1",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      540,
+      151
+    ],
+    "moved": true,
+    "distance_change": -1.205895006506875
+  },
+  {
+    "i": 50,
+    "app": "word",
+    "arm": "control4",
+    "hit": 0,
+    "base": 0,
+    "change": 0,
+    "label": "text",
+    "far": false,
+    "point": [
+      539,
+      150
+    ],
+    "moved": true,
+    "distance_change": -0.38801936177192964
+  },
+  {
+    "i": 51,
+    "app": "word",
+    "arm": "identity",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      301,
+      143
+    ],
+    "moved": false,
+    "distance_change": 0.0
+  },
+  {
+    "i": 51,
+    "app": "word",
+    "arm": "chosen0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      300,
+      143
+    ],
+    "moved": true,
+    "distance_change": 0.5276660724434259
+  },
+  {
+    "i": 51,
+    "app": "word",
+    "arm": "chosen1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      300,
+      143
+    ],
+    "moved": true,
+    "distance_change": 0.5276660724434259
+  },
+  {
+    "i": 51,
+    "app": "word",
+    "arm": "chosen4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      300,
+      143
+    ],
+    "moved": true,
+    "distance_change": 0.5276660724434259
+  },
+  {
+    "i": 51,
+    "app": "word",
+    "arm": "control0",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      300,
+      143
+    ],
+    "moved": true,
+    "distance_change": 0.5276660724434259
+  },
+  {
+    "i": 51,
+    "app": "word",
+    "arm": "control1",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      300,
+      143
+    ],
+    "moved": true,
+    "distance_change": 0.5276660724434259
+  },
+  {
+    "i": 51,
+    "app": "word",
+    "arm": "control4",
+    "hit": 1,
+    "base": 1,
+    "change": 0,
+    "label": "icon",
+    "far": false,
+    "point": [
+      300,
+      143
+    ],
+    "moved": true,
+    "distance_change": 0.5276660724434259
+  }
+]

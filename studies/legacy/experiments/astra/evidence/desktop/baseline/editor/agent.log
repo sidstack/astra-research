@@ -1,0 +1,17 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","points":[[16,331],[31,331]]}
+Step 2 proposed {"action":"double_click","x":74,"y":331}
+Executed double_click
+Step 3 proposed {"action":"double_click","x":146,"y":331}
+Executed double_click
+Step 4 proposed {"action":"double_click","points":[[156,331],[156,331]]}
+Step 5 proposed {"action":"double_click","x":146,"y":331}
+Executed double_click
+Step 6 proposed {"action":"double_click","x":154,"y":331}
+Executed double_click
+Step 7 proposed {"action":"type"}
+Executed type
+Step 8 proposed {"action":"press","key":"ctrl+s"}
+Executed press
+Step 9 proposed {"action":"done"}
+The west section retries is set to 6, while all other text fields and sections remain unchanged, and the status indicates Saved.

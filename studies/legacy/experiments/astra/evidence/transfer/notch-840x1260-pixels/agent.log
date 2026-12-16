@@ -1,0 +1,5 @@
+The screenshot shows a continuous, large outline of an L-shaped polygon drawn with the active pen in Google Chrome Sketchbook. The shape corresponds to a square with its upper-right quarter cut out, drawn in a single stroke as specified.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[167,278],[167,755],[667,755],[667,516],[501,516],[501,278],[167,278]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

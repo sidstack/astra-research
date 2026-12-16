@@ -1,0 +1,6 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[500,150],[773,633],[227,633],[500,150]]}
+Step 2 proposed {"action":"stroke","points":[[350,694],[640,194],[930,694],[350,694]]}
+Executed stroke
+Step 3 proposed {"action":"done"}
+The whiteboard displays a large upright triangle with a horizontal bottom edge. The shape consists of exactly three straight sides joined at three corners, satisfying all specified geometric constraints.

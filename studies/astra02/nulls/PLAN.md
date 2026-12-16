@@ -1,0 +1,3 @@
+# Randomization check for the fixed direction
+
+The first shuffled displacement gave the same tool improvement. Use 32 additional seeded, untuned permutations on the two movement gains and their blue controls, the drawing gain and loss cases, and all existing text items. No best control selected or exported. Use the coefficient of the original unshuffled projection, applying the change along the randomized direction. Compare per-item counts, joint motion rescues and preservation. This is a sensitivity assessment on the same discovery cases. Training and preservation claims are out of scope. Do not infer that no other direction works even if none of the shuffles succeed. Keep the original direction file unmodified.

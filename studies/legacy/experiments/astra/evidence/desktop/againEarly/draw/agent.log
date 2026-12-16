@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[500,150],[747,580],[253,580],[500,150]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The whiteboard displays a large triangle with one horizontal bottom edge and three straight sides joined at the corners, consistent with the requested upright equilateral triangle shape.

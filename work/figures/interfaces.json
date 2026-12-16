@@ -1,0 +1,298 @@
+{
+  "sha256": "05a355edbc6136d27a56ed38462edb134ead8c27d3e27e804109cd1133316de7",
+  "metrics": {
+    "stats": {
+      "dev": {
+        "n": 24,
+        "steps": 140,
+        "invalid": 88,
+        "success": 2,
+        "premature": 0,
+        "done": 2,
+        "saved": 16,
+        "first": 10,
+        "median": 199.46,
+        "p95": 318.34,
+        "mean_episode": 1246.08
+      },
+      "syntax": {
+        "n": 24,
+        "steps": 126,
+        "invalid": 47,
+        "success": 12,
+        "premature": 0,
+        "done": 12,
+        "saved": 24,
+        "first": 15,
+        "median": 201.63,
+        "p95": 392.7,
+        "mean_episode": 1150.5
+      },
+      "example": {
+        "n": 24,
+        "steps": 126,
+        "invalid": 9,
+        "success": 12,
+        "premature": 0,
+        "done": 12,
+        "saved": 24,
+        "first": 24,
+        "median": 198.78,
+        "p95": 291.26,
+        "mean_episode": 1069.16
+      },
+      "schema": {
+        "n": 24,
+        "steps": 92,
+        "invalid": 1,
+        "success": 23,
+        "premature": 0,
+        "done": 23,
+        "saved": 24,
+        "first": 23,
+        "median": 253.25,
+        "p95": 284.19,
+        "mean_episode": 959.04
+      },
+      "compact": {
+        "n": 24,
+        "steps": 59,
+        "invalid": 0,
+        "success": 1,
+        "premature": 23,
+        "done": 24,
+        "saved": 1,
+        "first": 21,
+        "median": 194.08,
+        "p95": 254.64,
+        "mean_episode": 476.04
+      },
+      "format": {
+        "n": 24,
+        "steps": 107,
+        "invalid": 4,
+        "success": 18,
+        "premature": 0,
+        "done": 18,
+        "saved": 24,
+        "first": 24,
+        "median": 200.51,
+        "p95": 211.07,
+        "mean_episode": 880.91
+      },
+      "review": {
+        "n": 24,
+        "steps": 89,
+        "invalid": 0,
+        "success": 24,
+        "premature": 0,
+        "done": 24,
+        "saved": 24,
+        "first": 24,
+        "median": 200.82,
+        "p95": 212.45,
+        "mean_episode": 720.82
+      }
+    },
+    "repair": {
+      "strict": {
+        "clean": {
+          "success": 4,
+          "correct": 24,
+          "accept": 1,
+          "premature": 0,
+          "invalid": 129,
+          "steps": 133
+        },
+        "pending": {
+          "success": 0,
+          "correct": 4,
+          "accept": 0,
+          "premature": 0,
+          "invalid": 140,
+          "steps": 144
+        },
+        "wrong": {
+          "success": 0,
+          "correct": 0,
+          "accept": 0,
+          "premature": 0,
+          "invalid": 144,
+          "steps": 144
+        }
+      },
+      "format": {
+        "clean": {
+          "success": 18,
+          "correct": 23,
+          "accept": 4,
+          "premature": 0,
+          "invalid": 15,
+          "steps": 80
+        },
+        "pending": {
+          "success": 18,
+          "correct": 23,
+          "accept": 0,
+          "premature": 0,
+          "invalid": 8,
+          "steps": 78
+        },
+        "wrong": {
+          "success": 16,
+          "correct": 22,
+          "accept": 0,
+          "premature": 0,
+          "invalid": 13,
+          "steps": 108
+        }
+      },
+      "review": {
+        "clean": {
+          "success": 24,
+          "correct": 24,
+          "accept": 13,
+          "premature": 0,
+          "invalid": 0,
+          "steps": 35
+        },
+        "pending": {
+          "success": 24,
+          "correct": 24,
+          "accept": 0,
+          "premature": 0,
+          "invalid": 7,
+          "steps": 57
+        },
+        "wrong": {
+          "success": 23,
+          "correct": 24,
+          "accept": 0,
+          "premature": 0,
+          "invalid": 10,
+          "steps": 89
+        }
+      }
+    },
+    "steps": [
+      {
+        "answer": "click(144,680)",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 774,
+          "completion_tokens": 11,
+          "total_tokens": 785,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "server": "radiance-2.6.0",
+        "calls": null,
+        "logprobs": null,
+        "request": "6cdce3a84724f4324c99d3876b60539bca9f03e52de820a465fee003a76fc507",
+        "ms": 206.66,
+        "key": [
+          "collection",
+          8
+        ],
+        "xy": [
+          138,
+          435
+        ],
+        "sha": "6c19ea1485f03fcb6967deed035373513c6307cc6aaf58717344baeb3a2cca7d"
+      },
+      {
+        "answer": "click(854,916)",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 783,
+          "completion_tokens": 11,
+          "total_tokens": 794,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "server": "radiance-2.6.0",
+        "calls": null,
+        "logprobs": null,
+        "request": "c40bc022005a7a976fec8ca9f27ce969ac729801baed79541c1f8dec742a6ec4",
+        "ms": 213.73,
+        "key": "save",
+        "xy": [
+          820,
+          586
+        ],
+        "sha": "0c13ac6d120551771928249b428bf6187be8fdca6fab3a34db02aa5122dc5385"
+      },
+      {
+        "answer": "done",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 793,
+          "completion_tokens": 2,
+          "total_tokens": 795,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "server": "radiance-2.6.0",
+        "calls": null,
+        "logprobs": null,
+        "request": "7fd287ecaa822d2d40b7a8209cc30458eb690b4558945ca4fe5106016a6c98b8",
+        "ms": 169.42,
+        "key": null,
+        "xy": null,
+        "sha": "a420722b419e7926f9eb9c7a66de533eab5384eaf6c48932bb85a12b17ef6f4f"
+      }
+    ],
+    "paired": {
+      "before": {
+        "n": 24,
+        "steps": 107,
+        "invalid": 4,
+        "success": 18,
+        "premature": 0,
+        "done": 18,
+        "saved": 24,
+        "first": 24,
+        "median": 200.51,
+        "p95": 211.07,
+        "mean_episode": 880.91
+      },
+      "after": {
+        "n": 24,
+        "steps": 89,
+        "invalid": 0,
+        "success": 24,
+        "premature": 0,
+        "done": 24,
+        "saved": 24,
+        "first": 24,
+        "median": 200.82,
+        "p95": 212.45,
+        "mean_episode": 720.82
+      },
+      "by_app": {
+        "shelf": 2,
+        "wires": 4
+      },
+      "delta": 0.25,
+      "ci": [
+        0.16666666666666666,
+        0.3333333333333333
+      ],
+      "p": 0.5,
+      "gained": 6,
+      "lost": 0
+    }
+  }
+}

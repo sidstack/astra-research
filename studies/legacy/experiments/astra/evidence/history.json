@@ -1,0 +1,2068 @@
+{
+  "sources": [
+    "dev-pi-1824",
+    "dev-base-1826",
+    "strelka-router",
+    "coordinate-v1/pi-pair",
+    "coordinate-v1/pi-object",
+    "coordinate-v1/pi144-pair"
+  ],
+  "screenspot": [
+    {
+      "id": "android_studio_macos_29",
+      "app": "android_studio",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        25.42,
+        -2.62
+      ],
+      "diagnosis": "near miss"
+    },
+    {
+      "id": "android_studio_macos_63",
+      "app": "android_studio",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -26.36,
+        -2.32
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "autocad_windows_23",
+      "app": "autocad",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -42.4,
+        0.98
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "autocad_windows_17",
+      "app": "autocad",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        2461.5,
+        192.5
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "blender_windows_51",
+      "app": "blender",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        1.82,
+        -1.84
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "blender_windows_38",
+      "app": "blender",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        1.16,
+        -5.66
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "davinci_macos_5",
+      "app": "davinci",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        5.48,
+        -6.45
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "davinci_macos_39",
+      "app": "davinci",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -670.57,
+        38.76
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "eviews_windows_48",
+      "app": "eviews",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -1364.0,
+        -572.0
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "eviews_windows_5",
+      "app": "eviews",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -354.06,
+        -0.22
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "excel_macos_49",
+      "app": "excel",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -34.47,
+        15.53
+      ],
+      "diagnosis": "near miss"
+    },
+    {
+      "id": "excel_macos_56",
+      "app": "excel",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        44.76,
+        -6.96
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "fruitloops_windows_5",
+      "app": "fruitloops",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -1.66,
+        -1.46
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "fruitloops_windows_29",
+      "app": "fruitloops",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        557.3,
+        -72.96
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "illustrator_windows_11",
+      "app": "illustrator",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        22.92,
+        2.76
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "illustrator_windows_8",
+      "app": "illustrator",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        80.16,
+        -1.58
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "inventor_windows_36",
+      "app": "inventor",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        11.4,
+        6.58
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "inventor_windows_50",
+      "app": "inventor",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -368.66,
+        34.62
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "linux_common_linux_34",
+      "app": "linux_common",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        14.35,
+        -2.1
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "linux_common_linux_42",
+      "app": "linux_common",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        3.08,
+        -2.42
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "macos_common_macos_63",
+      "app": "macos_common",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -2.08,
+        3.1
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "macos_common_macos_46",
+      "app": "macos_common",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        1.82,
+        -7.43
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "matlab_macos_2",
+      "app": "matlab",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -3.8,
+        2.14
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "matlab_macos_72",
+      "app": "matlab",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -0.9,
+        -3.12
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "origin_windows_24",
+      "app": "origin",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": false,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -3.48,
+        -6.98
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "origin_windows_9",
+      "app": "origin",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        937.56,
+        -1528.22
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "photoshop_windows_6",
+      "app": "photoshop",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        3.22,
+        -1.18
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "photoshop_windows_8",
+      "app": "photoshop",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        2517.46,
+        -133.66
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "powerpoint_windows_19",
+      "app": "powerpoint",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -2.38,
+        8.1
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "powerpoint_windows_43",
+      "app": "powerpoint",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -44.84,
+        7.7
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "premiere_windows_24",
+      "app": "premiere",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        0.0,
+        31.22
+      ],
+      "diagnosis": "near miss"
+    },
+    {
+      "id": "premiere_windows_23",
+      "app": "premiere",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        816.82,
+        684.6
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "pycharm_macos_64",
+      "app": "pycharm",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -84.6,
+        -4.1
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "pycharm_macos_76",
+      "app": "pycharm",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        32.76,
+        957.2
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "quartus_windows_3",
+      "app": "quartus",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -422.5,
+        -529.5
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "quartus_windows_28",
+      "app": "quartus",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        27.46,
+        -1.08
+      ],
+      "diagnosis": "near miss"
+    },
+    {
+      "id": "solidworks_windows_20",
+      "app": "solidworks",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -69.6,
+        -2.2
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "solidworks_windows_73",
+      "app": "solidworks",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -0.96,
+        -5.64
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "stata_windows_35",
+      "app": "stata",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -26.18,
+        0.92
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "stata_windows_18",
+      "app": "stata",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -93.64,
+        1311.64
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "unreal_engine_windows_9",
+      "app": "unreal_engine",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        0.64,
+        0.08
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "unreal_engine_windows_10",
+      "app": "unreal_engine",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        4.72,
+        -6.38
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "vivado_windows_49",
+      "app": "vivado",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        33.78,
+        -1.08
+      ],
+      "diagnosis": "near miss"
+    },
+    {
+      "id": "vivado_windows_16",
+      "app": "vivado",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -32.12,
+        1.3
+      ],
+      "diagnosis": "near miss"
+    },
+    {
+      "id": "vmware_macos_10",
+      "app": "vmware",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -8.22,
+        -3.4
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "vmware_macos_15",
+      "app": "vmware",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -4.21,
+        -1.56
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "vscode_macos_35",
+      "app": "vscode",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        228.48,
+        63.92
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "vscode_macos_28",
+      "app": "vscode",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        542.04,
+        -5.43
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "windows_common_windows_34",
+      "app": "windows_common",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        -13.76,
+        -3.18
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "windows_common_windows_72",
+      "app": "windows_common",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": false,
+        "dev-base-1826": true,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        -118.66,
+        -492.92
+      ],
+      "diagnosis": "grounding or referent ambiguous"
+    },
+    {
+      "id": "word_macos_56",
+      "app": "word",
+      "kind": "text",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": false,
+        "strelka-router": false,
+        "coordinate-v1/pi-pair": false,
+        "coordinate-v1/pi-object": false,
+        "coordinate-v1/pi144-pair": false
+      },
+      "error_pixels": [
+        4.84,
+        -12.36
+      ],
+      "diagnosis": "hit"
+    },
+    {
+      "id": "word_macos_81",
+      "app": "word",
+      "kind": "icon",
+      "hits": {
+        "dev-pi-1824": true,
+        "dev-base-1826": true,
+        "strelka-router": true,
+        "coordinate-v1/pi-pair": true,
+        "coordinate-v1/pi-object": true,
+        "coordinate-v1/pi144-pair": true
+      },
+      "error_pixels": [
+        2.62,
+        2.36
+      ],
+      "diagnosis": "hit"
+    }
+  ],
+  "crops": {
+    "Pi": 28,
+    "Strelka": 17,
+    "Base": 31,
+    "Base refinement": 28,
+    "Resident chat": 26,
+    "Resident chat refinement": 29,
+    "Pi region": 28,
+    "Pi refinement": 31,
+    "Grid": 17,
+    "Any grid hit": 31,
+    "Known tile": 30,
+    "Reduced detail": 30
+  },
+  "osworld": {
+    "verified": [
+      {
+        "task": "0e763496-b6bb-4508-a427-fad0b6c3e195",
+        "score": 0.0,
+        "sol": 1.0,
+        "seconds": 36.93,
+        "steps": 31,
+        "executed": 26,
+        "repeats": 2,
+        "signals": [
+          "unverified outcome",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "c6d24d67bb18fa32cfb33850beb03a6895de2c2c92e50f9f08b37b050fe0b2a1",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "type",
+          "click",
+          "click",
+          "replace_line",
+          "press",
+          "done",
+          "done",
+          "done"
+        ]
+      },
+      {
+        "task": "1273e544-688f-496b-8d89-3e0f40aa0606",
+        "score": 1.0,
+        "sol": 1.0,
+        "seconds": 19.45,
+        "steps": 17,
+        "executed": 15,
+        "repeats": 0,
+        "signals": [],
+        "log_sha256": "32fb433da2856b1a50328ef33f7989708356571fc91382f32801c1bb6c4b4513",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "right_click",
+          "click",
+          "done",
+          "click",
+          "click",
+          "click",
+          "press",
+          "done"
+        ]
+      },
+      {
+        "task": "3ef2b351-8a84-4ff2-8724-d86eae9b842e",
+        "score": 1.0,
+        "sol": 1.0,
+        "seconds": 22.71,
+        "steps": 19,
+        "executed": 12,
+        "repeats": 1,
+        "signals": [],
+        "log_sha256": "a7d163793ac4734eb2e5983de074265b968c9be68436e859db5c208c00dd2fd3",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "press",
+          "click",
+          "done"
+        ]
+      },
+      {
+        "task": "42e0a640-4f19-4b28-973d-729602b5a4a7",
+        "score": 0.0,
+        "sol": 0.0,
+        "seconds": 21.55,
+        "steps": 19,
+        "executed": 17,
+        "repeats": 2,
+        "signals": [
+          "possible false completion or grading mismatch",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "21cf3de5f078d1bd28d81a9bc7774a75ff4467147fdd1c1df9f7f72ffa1019dd",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "press",
+          "click",
+          "click",
+          "type",
+          "click",
+          "type",
+          "press",
+          "done"
+        ]
+      },
+      {
+        "task": "6f56bf42-85b8-4fbb-8e06-6c44960184ba",
+        "score": 1.0,
+        "sol": 1.0,
+        "seconds": 10.03,
+        "steps": 4,
+        "executed": 3,
+        "repeats": 0,
+        "signals": [],
+        "log_sha256": "8daa78ed724b7752b0113e2fe20d854ce071d3e1d295f07e8208d0b42133e207",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "type",
+          "type",
+          "type",
+          "done"
+        ]
+      },
+      {
+        "task": "7a4deb26-d57d-4ea9-9a73-630f66a7b568",
+        "score": 0.0,
+        "sol": 0.0,
+        "seconds": 51.74,
+        "steps": 42,
+        "executed": 38,
+        "repeats": 7,
+        "signals": [
+          "possible false completion or grading mismatch",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "aea9c4967b0742362882abb4dfa72918be8f1dc7fd717902ca90227711157849",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "double_click",
+          "double_click",
+          "double_click",
+          "done",
+          "double_click",
+          "replace_line",
+          "click",
+          "done"
+        ]
+      },
+      {
+        "task": "8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89",
+        "score": 1.0,
+        "sol": 1.0,
+        "seconds": 58.43,
+        "steps": 50,
+        "executed": 50,
+        "repeats": 1,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "a8c4be8235e3f06212930cf704ba50677ff2f08070cefdc529c2acd7ea6123b8",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "click",
+          "press",
+          "click",
+          "replace_line",
+          "click"
+        ]
+      },
+      {
+        "task": "982d12a5-beab-424f-8d38-d2a48429e511",
+        "score": 1.0,
+        "sol": 0.0,
+        "seconds": 29.83,
+        "steps": 28,
+        "executed": 27,
+        "repeats": 1,
+        "signals": [],
+        "log_sha256": "42038137d4f677917e8a1750225cd070b14cb6a3bc01ac8e5547cdf814415fc3",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "press",
+          "click",
+          "click",
+          "press",
+          "type",
+          "type",
+          "click",
+          "click"
+        ]
+      },
+      {
+        "task": "9ec204e4-f0a3-42f8-8458-b772a6797cab",
+        "score": 0.0,
+        "sol": 1.0,
+        "seconds": 20.02,
+        "steps": 16,
+        "executed": 12,
+        "repeats": 3,
+        "signals": [
+          "possible false completion or grading mismatch",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "4c9d138633bca9cec8907b98fa484a669ac7982ac67dd696b6f7f57cb12b7e92",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "scroll",
+          "scroll",
+          "move",
+          "scroll",
+          "move",
+          "scroll",
+          "scroll",
+          "done"
+        ]
+      },
+      {
+        "task": "e0df059f-28a6-4169-924f-b9623e7184cc",
+        "score": 1.0,
+        "sol": 1.0,
+        "seconds": 6.79,
+        "steps": 5,
+        "executed": 4,
+        "repeats": 0,
+        "signals": [],
+        "log_sha256": "d38f0045ab3bf29186ac8b845b9490866e23f4bdeca1132e573038e8315d6e9a",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "right_click",
+          "click",
+          "type",
+          "click",
+          "done"
+        ]
+      }
+    ],
+    "verified-sol-pi": [
+      {
+        "task": "035f41ba-6653-43ab-aa63-c86d449d62e5",
+        "score": 0.0,
+        "sol": 1.0,
+        "seconds": 61.85,
+        "steps": 50,
+        "executed": 46,
+        "repeats": 2,
+        "signals": [
+          "budget exhausted",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "650a3e98b57cea69ac6d9ee7e2398f21db53d20fa66cde8e40677b7f9463bbce",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "drag",
+          "drag",
+          "drag",
+          "drag",
+          "type"
+        ]
+      },
+      {
+        "task": "0810415c-bde4-4443-9047-d5f70165a697",
+        "score": 0.0,
+        "sol": 1.0,
+        "seconds": 4.93,
+        "steps": 5,
+        "executed": 4,
+        "repeats": 0,
+        "signals": [
+          "keyboard dispatch failure"
+        ],
+        "log_sha256": "c2e5865df8452d858139cac63bd2eeb6b09ea513609316c92a96ec5b9f0cd073",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "type",
+          "type",
+          "click",
+          "drag",
+          "type"
+        ]
+      },
+      {
+        "task": "0ed39f63-6049-43d4-ba4d-5fa2fe04a951",
+        "score": 0.0,
+        "sol": 1.0,
+        "seconds": 16.03,
+        "steps": 14,
+        "executed": 11,
+        "repeats": 0,
+        "signals": [
+          "possible false completion or grading mismatch"
+        ],
+        "log_sha256": "29b1429477c39b53838234de9217105070dcbba4b747df8b404c226c38b8f16f",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "press",
+          "replace_line",
+          "click",
+          "type",
+          "click",
+          "click",
+          "click",
+          "done"
+        ]
+      },
+      {
+        "task": "215dfd39-f493-4bc3-a027-8a97d72c61bf",
+        "score": 0.0,
+        "sol": 1.0,
+        "seconds": 59.36,
+        "steps": 50,
+        "executed": 49,
+        "repeats": 2,
+        "signals": [
+          "budget exhausted",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "35e784a5638efc094ab88cb42698f1745a4779136f352a88e30fa4037d1d3212",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "type",
+          "click",
+          "type",
+          "click",
+          "type",
+          "replace_line",
+          "type",
+          "replace_line"
+        ]
+      },
+      {
+        "task": "4bcb1253-a636-4df4-8cb0-a35c04dfef31",
+        "score": 0.9977414640627076,
+        "sol": 0.9973439575033199,
+        "seconds": 47.19,
+        "steps": 37,
+        "executed": 27,
+        "repeats": 5,
+        "signals": [
+          "unverified outcome",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "4d4cf0800bba6ea040a59eab373d24b466499dde7561df7189250e61860b5236",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "done"
+        ]
+      },
+      {
+        "task": "51b11269-2ca8-4b2a-9163-f21758420e78",
+        "score": 1.0,
+        "sol": 1.0,
+        "seconds": 29.19,
+        "steps": 26,
+        "executed": 25,
+        "repeats": 0,
+        "signals": [],
+        "log_sha256": "e3c5babb34f5932382b05118d729e59c2c128fba7c60c00ffa9520d8d7417ad5",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "done"
+        ]
+      },
+      {
+        "task": "5c1075ca-bb34-46a3-a7a0-029bd7463e79",
+        "score": 1.0,
+        "sol": 1.0,
+        "seconds": 6.9,
+        "steps": 2,
+        "executed": 1,
+        "repeats": 0,
+        "signals": [],
+        "log_sha256": "75105ce7399bec8058bc1a8f6a96eeeddb1302e0e8ea7ce8627c54c50211a56c",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "type",
+          "done"
+        ]
+      },
+      {
+        "task": "72f83cdc-bf76-4531-9a1b-eb893a13f8aa",
+        "score": 0.0,
+        "sol": 1.0,
+        "seconds": 48.23,
+        "steps": 38,
+        "executed": 31,
+        "repeats": 2,
+        "signals": [
+          "unverified outcome",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "d82f32c8636b7a63c8c23a4ed3a074c1c056c52d569a5a90b84af2f5b230e60f",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click"
+        ]
+      },
+      {
+        "task": "73c99fb9-f828-43ce-b87a-01dc07faa224",
+        "score": 0.0,
+        "sol": 1.0,
+        "seconds": 6.78,
+        "steps": 6,
+        "executed": 4,
+        "repeats": 0,
+        "signals": [
+          "possible false completion or grading mismatch"
+        ],
+        "log_sha256": "8324aa34450d172f8ac2d470ebdea6dd746e559654cc49ca6fcbf51e7441bec4",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "wait",
+          "click",
+          "click",
+          "double_click",
+          "type",
+          "done"
+        ]
+      },
+      {
+        "task": "bedcedc4-4d72-425e-ad62-21960b11fe0d",
+        "score": 1.0,
+        "sol": 1.0,
+        "seconds": 16.93,
+        "steps": 13,
+        "executed": 11,
+        "repeats": 1,
+        "signals": [],
+        "log_sha256": "1cf3507831f657ca0ce42621d4e905bf746494d9f1858bac1c9bd94fcce0ce8b",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "move",
+          "scroll",
+          "scroll",
+          "click",
+          "done"
+        ]
+      }
+    ],
+    "v2.1": [
+      {
+        "task": "003",
+        "score": 0.0,
+        "sol": 0.0,
+        "seconds": 26.22,
+        "steps": 20,
+        "executed": 16,
+        "repeats": 0,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "9265bf26bc88a83818d02e4707b01db6e5859fb80005c14b0a14c52764ae9809",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "done",
+          "click",
+          "wait",
+          "click",
+          "type",
+          "type",
+          "type"
+        ]
+      },
+      {
+        "task": "004",
+        "score": 0.0,
+        "sol": 0.0,
+        "seconds": 21.07,
+        "steps": 20,
+        "executed": 11,
+        "repeats": 5,
+        "signals": [
+          "budget exhausted",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "2c828e403c002dbbb8bc7e4e01c246b6ae0400ee58d655177a959636d95404be",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "scroll",
+          "scroll",
+          "scroll",
+          "scroll",
+          "done",
+          "scroll",
+          "scroll",
+          "scroll"
+        ]
+      },
+      {
+        "task": "042",
+        "score": 0.0,
+        "sol": 0.01,
+        "seconds": 26.8,
+        "steps": 20,
+        "executed": 18,
+        "repeats": 0,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "ab6e37d96ac1a367a9c42587c36e06cf8b073da678c23ab135a294ab23a247ce",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "type",
+          "type",
+          "type",
+          "type",
+          "type",
+          "type",
+          "type"
+        ]
+      },
+      {
+        "task": "049",
+        "score": 0.0,
+        "sol": 0.0,
+        "seconds": 35.52,
+        "steps": 20,
+        "executed": 19,
+        "repeats": 0,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "cbdc19da6f2cd000666f62f3b0f6e3e772ba0c8050f034ed5bb5e6b9db565e83",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "drag",
+          "drag",
+          "replace_line",
+          "drag",
+          "replace_line",
+          "click",
+          "done",
+          "click"
+        ]
+      },
+      {
+        "task": "051",
+        "score": 0.0,
+        "sol": 0.0,
+        "seconds": 10.52,
+        "steps": 7,
+        "executed": 4,
+        "repeats": 0,
+        "signals": [
+          "unverified outcome"
+        ],
+        "log_sha256": "c2425d5719e9a721ee09d84c9ea58a13c9ddb50a752797280893fbaadbbd6791",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "move",
+          "click",
+          "click",
+          "click",
+          "done",
+          "click",
+          "click"
+        ]
+      },
+      {
+        "task": "054",
+        "score": 0.0,
+        "sol": 0.0,
+        "seconds": 24.78,
+        "steps": 20,
+        "executed": 18,
+        "repeats": 2,
+        "signals": [
+          "budget exhausted",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "925237bdc5c552d7d038a5cec94cc72ee91cd9aefb2fbb6947e8d1096c5fb086",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "type",
+          "click",
+          "click",
+          "type",
+          "click",
+          "click",
+          "click",
+          "click"
+        ]
+      },
+      {
+        "task": "059",
+        "score": 0.0,
+        "sol": 0.0,
+        "seconds": 26.5,
+        "steps": 20,
+        "executed": 19,
+        "repeats": 0,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "7be17144f5ba622354bd83569f95ca4d257a55f713c29cf2f278771c6ffa684a",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "type",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "type",
+          "type"
+        ]
+      },
+      {
+        "task": "066",
+        "score": 0.0,
+        "sol": 0.0,
+        "seconds": 24.63,
+        "steps": 20,
+        "executed": 18,
+        "repeats": 0,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "b10d237121dda3106cd2b6ca97111e031ce4d1bda52bca32f33f1ec2859317ad",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "done",
+          "drag",
+          "drag",
+          "drag",
+          "drag",
+          "drag",
+          "click"
+        ]
+      },
+      {
+        "task": "076",
+        "score": 0.05,
+        "sol": 0.05,
+        "seconds": 24.69,
+        "steps": 19,
+        "executed": 14,
+        "repeats": 2,
+        "signals": [
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "a44558cd5db94bb03f07c965cf9b2212aa3d0074b7f24fdf2a2dc13b23b83415",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "drag",
+          "drag",
+          "drag",
+          "drag",
+          "stroke",
+          "click",
+          "type",
+          "done"
+        ]
+      },
+      {
+        "task": "088",
+        "score": 0.0,
+        "sol": 0.08,
+        "seconds": 25.37,
+        "steps": 20,
+        "executed": 18,
+        "repeats": 0,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "5f22fa8a95a9dee240c1e5d95c9c4e141a2001bab2ea282a288373c10ddced1e",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click"
+        ]
+      }
+    ],
+    "v2.1-pi50": [
+      {
+        "task": "003",
+        "score": 0.0,
+        "sol": null,
+        "seconds": 63.69,
+        "steps": 50,
+        "executed": 43,
+        "repeats": 1,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "3ce0d6d12a58781609d634e054982505eb61565afdf7cd7e79b6001115ef1d2c",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "type",
+          "type",
+          "click",
+          "click",
+          "type",
+          "type",
+          "type",
+          "replace_line"
+        ]
+      },
+      {
+        "task": "004",
+        "score": 0.0,
+        "sol": null,
+        "seconds": 59.27,
+        "steps": 50,
+        "executed": 45,
+        "repeats": 8,
+        "signals": [
+          "possible false completion or grading mismatch",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "4c50e1e1c1096452f7d2532a2ef1871fefb5a096f9fcdfa8eefb57e0da453b7a",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "type",
+          "click",
+          "click",
+          "click",
+          "click",
+          "done"
+        ]
+      },
+      {
+        "task": "042",
+        "score": 0.0,
+        "sol": null,
+        "seconds": 70.33,
+        "steps": 50,
+        "executed": 40,
+        "repeats": 0,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "270399eff1e4447c69543671d5aed0c9222cfc469a08cf1c1390e82592ca009b",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "type",
+          "replace_line",
+          "click",
+          "type",
+          "replace_line",
+          "click",
+          "replace_line",
+          "click"
+        ]
+      },
+      {
+        "task": "049",
+        "score": 0.0,
+        "sol": null,
+        "seconds": 63.54,
+        "steps": 50,
+        "executed": 45,
+        "repeats": 0,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "7bc4e3785d8e8eed8c80db48c91fe6329083df360f95c1baac536b1ff4ba19aa",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "move",
+          "drag",
+          "done",
+          "click",
+          "move",
+          "drag",
+          "click",
+          "click"
+        ]
+      },
+      {
+        "task": "051",
+        "score": 0.0,
+        "sol": null,
+        "seconds": 64.08,
+        "steps": 45,
+        "executed": 30,
+        "repeats": 10,
+        "signals": [
+          "unverified outcome",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "92a2090750d1dac194c2638c69dc52cf7cf5d41bbd1e460f94b995b3c8f5a06b",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "type",
+          "click",
+          "click",
+          "click",
+          "click"
+        ]
+      },
+      {
+        "task": "054",
+        "score": 0.0,
+        "sol": null,
+        "seconds": 71.09,
+        "steps": 50,
+        "executed": 40,
+        "repeats": 1,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "b0f3530658cb489c1fabc4a1bb2b76abe5c5f0813f948e1ebe79a620c578ab64",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "done",
+          "type",
+          "type",
+          "done",
+          "press",
+          "type",
+          "press",
+          "done"
+        ]
+      },
+      {
+        "task": "059",
+        "score": 0.0,
+        "sol": null,
+        "seconds": 53.85,
+        "steps": 50,
+        "executed": 49,
+        "repeats": 1,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "b79f80b64087c92cfc3def88c5f58d9ce9ef0f440bfc44ea2d78c24725d44707",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "press",
+          "click",
+          "press",
+          "click",
+          "press",
+          "click",
+          "press"
+        ]
+      },
+      {
+        "task": "066",
+        "score": 0.0,
+        "sol": null,
+        "seconds": 35.84,
+        "steps": 25,
+        "executed": 18,
+        "repeats": 2,
+        "signals": [
+          "unverified outcome",
+          "repeated proposals, recovery uncertain"
+        ],
+        "log_sha256": "a858429dd100beb14d2985633bb021d8cdc90d26f556d6906f1e77a11501fbad",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "drag",
+          "drag",
+          "move",
+          "drag",
+          "drag",
+          "drag",
+          "done",
+          "done"
+        ]
+      },
+      {
+        "task": "076",
+        "score": 0.05,
+        "sol": null,
+        "seconds": 60.58,
+        "steps": 50,
+        "executed": 47,
+        "repeats": 0,
+        "signals": [
+          "budget exhausted"
+        ],
+        "log_sha256": "222fcffe1e1320e193852f5305f1fdfe13e437997dcde2f85e0c6917d65ed0c5",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click"
+        ]
+      },
+      {
+        "task": "088",
+        "score": 0.0,
+        "sol": null,
+        "seconds": 14.15,
+        "steps": 9,
+        "executed": 7,
+        "repeats": 0,
+        "signals": [
+          "response truncated"
+        ],
+        "log_sha256": "81684fe5381c531ed072a9089d07d90ccea14c4bea7386709586284bf8632b81",
+        "screens": [
+          "final.png",
+          "initial.png"
+        ],
+        "tail": [
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "click",
+          "replace_line"
+        ]
+      }
+    ]
+  },
+  "rocket": [
+    [
+      "off",
+      3.5,
+      7.5,
+      11.0,
+      10,
+      0,
+      0
+    ],
+    [
+      "low",
+      10.0,
+      131.1,
+      141.1,
+      27,
+      22831,
+      2049
+    ],
+    [
+      "high",
+      25.6,
+      208.7,
+      234.3,
+      25,
+      44527,
+      2049
+    ],
+    [
+      "xhigh",
+      29.6,
+      216.3,
+      245.9,
+      27,
+      45843,
+      2049
+    ]
+  ]
+}

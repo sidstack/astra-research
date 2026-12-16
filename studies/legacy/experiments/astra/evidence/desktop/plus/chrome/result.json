@@ -1,0 +1,14 @@
+{
+  "task": "chrome",
+  "success": true,
+  "exit": 0,
+  "seconds": 4.913,
+  "actions": 4,
+  "claims_success": true,
+  "submitted": [
+    [
+      "Maple",
+      "Olive"
+    ]
+  ]
+}

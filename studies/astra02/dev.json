@@ -1,0 +1,886 @@
+[
+ {
+  "application": "android_studio",
+  "bbox": [
+   2016,
+   1595,
+   2065,
+   1620
+  ],
+  "id": "android_studio_macos_29",
+  "img_size": [
+   3840,
+   2160
+  ],
+  "instruction": "crop the photo witnin the virtual android machine in android studio",
+  "kind": "text",
+  "sha256": "125c2291878be455dded3eeafc9c7ee377513841b84da8f989fb216cf9c65e95"
+ },
+ {
+  "application": "android_studio",
+  "bbox": [
+   484,
+   262,
+   498,
+   274
+  ],
+  "id": "android_studio_macos_63",
+  "img_size": [
+   3840,
+   2160
+  ],
+  "instruction": "reverse the sorting by device name in AVD in android studio",
+  "kind": "icon",
+  "sha256": "b3e07d8a6b92e4f09b07affdddea0aa9f4a245dacfc8a0c4124ed0e2a069df1e"
+ },
+ {
+  "application": "autocad",
+  "bbox": [
+   213,
+   175,
+   371,
+   214
+  ],
+  "id": "autocad_windows_23",
+  "img_size": [
+   3840,
+   1080
+  ],
+  "instruction": "circle center mark",
+  "kind": "text",
+  "sha256": "9860449fc191562e6e7e6f37373a36f34a22ee44294fe0fa792bb860a528f3d6"
+ },
+ {
+  "application": "autocad",
+  "bbox": [
+   206,
+   122,
+   247,
+   141
+  ],
+  "id": "autocad_windows_17",
+  "img_size": [
+   3840,
+   1080
+  ],
+  "instruction": "Fill",
+  "kind": "icon",
+  "sha256": "2ea9a35f94db169a73630910c7c55d9df0f66a90b6c3c1acd38e989e4e7fb75b"
+ },
+ {
+  "application": "blender",
+  "bbox": [
+   2162,
+   159,
+   2171,
+   173
+  ],
+  "id": "blender_windows_51",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "expand the icing layer",
+  "kind": "text",
+  "sha256": "de855bb2d98454e8751a513d3d8865c99034a95a15d1efa805eceb49addcf3ab"
+ },
+ {
+  "application": "blender",
+  "bbox": [
+   9,
+   185,
+   45,
+   218
+  ],
+  "id": "blender_windows_38",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "Use the moving tool",
+  "kind": "icon",
+  "sha256": "44cee4baab7db6a1f03be5d62febccfc973c1bb664ea669e40a9013c0291f435"
+ },
+ {
+  "application": "davinci",
+  "bbox": [
+   465,
+   1272,
+   706,
+   1310
+  ],
+  "id": "davinci_macos_5",
+  "img_size": [
+   3456,
+   2234
+  ],
+  "instruction": "Blur dissove",
+  "kind": "text",
+  "sha256": "f933498a14420884a52a723e5bf73bda88fbcd9b8e8041db970947134d063dc5"
+ },
+ {
+  "application": "davinci",
+  "bbox": [
+   3290,
+   1724,
+   3325,
+   1755
+  ],
+  "id": "davinci_macos_39",
+  "img_size": [
+   3456,
+   2234
+  ],
+  "instruction": "keyframes",
+  "kind": "icon",
+  "sha256": "c92a3043409d884849dcc2ecfb90fb43d49a499560a740f1ba44269919b93a7e"
+ },
+ {
+  "application": "eviews",
+  "bbox": [
+   1325,
+   560,
+   1403,
+   584
+  ],
+  "id": "eviews_windows_48",
+  "img_size": [
+   2160,
+   1440
+  ],
+  "instruction": "install",
+  "kind": "text",
+  "sha256": "e967e0c44eb76fe749e4a12b0bb28d05f99c4195cc2031e1a684edc1d907002f"
+ },
+ {
+  "application": "eviews",
+  "bbox": [
+   1385,
+   909,
+   1414,
+   926
+  ],
+  "id": "eviews_windows_5",
+  "img_size": [
+   2160,
+   1440
+  ],
+  "instruction": "choose default add-ins directory",
+  "kind": "icon",
+  "sha256": "65ab809a6f37b4be7a7317d3c54e3f560e989a9ae772dbc7a4598f22d2cb3be9"
+ },
+ {
+  "application": "excel",
+  "bbox": [
+   345,
+   177,
+   505,
+   203
+  ],
+  "id": "excel_macos_49",
+  "img_size": [
+   3456,
+   2234
+  ],
+  "instruction": "set the selected area as print area",
+  "kind": "text",
+  "sha256": "db8d55f778da5e2ecafc391cfedd9286906e5b9aa1b4028660c001de3a8b7bc8"
+ },
+ {
+  "application": "excel",
+  "bbox": [
+   1059,
+   204,
+   1071,
+   216
+  ],
+  "id": "excel_macos_56",
+  "img_size": [
+   3840,
+   2160
+  ],
+  "instruction": "expand the collapsed columns by clicking th plus sign above the column names",
+  "kind": "icon",
+  "sha256": "7c24681d057e2578cb537442dd3cf774365360bcf5a30c3f932227120cd30f2a"
+ },
+ {
+  "application": "fruitloops",
+  "bbox": [
+   1418,
+   864,
+   1601,
+   913
+  ],
+  "id": "fruitloops_windows_5",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "missing plugins help",
+  "kind": "text",
+  "sha256": "2d6d30c614b89a86f98eac569348a30573c20f365a79ba42691e4679b0e19763"
+ },
+ {
+  "application": "fruitloops",
+  "bbox": [
+   392,
+   121,
+   439,
+   143
+  ],
+  "id": "fruitloops_windows_29",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "show audio clips",
+  "kind": "icon",
+  "sha256": "c05767500fef469981b4633c9b4a747261b0bd54e262947912204df7763805f6"
+ },
+ {
+  "application": "illustrator",
+  "bbox": [
+   2576,
+   127,
+   2662,
+   167
+  ],
+  "id": "illustrator_windows_11",
+  "img_size": [
+   5120,
+   1440
+  ],
+  "instruction": "create a new file in AI",
+  "kind": "text",
+  "sha256": "4868abbd58fb39902588e927ad2544e098de45ec28385c17a07f1cba576f65cb"
+ },
+ {
+  "application": "illustrator",
+  "bbox": [
+   4216,
+   551,
+   4256,
+   584
+  ],
+  "id": "illustrator_windows_8",
+  "img_size": [
+   5120,
+   1440
+  ],
+  "instruction": "Change orientation to landscape",
+  "kind": "icon",
+  "sha256": "7ad6075876868c7fc80882bbcb2fbb61b2198962c0f40ae03992ca81ff7d71fb"
+ },
+ {
+  "application": "inventor",
+  "bbox": [
+   2,
+   47,
+   52,
+   104
+  ],
+  "id": "inventor_windows_36",
+  "img_size": [
+   3840,
+   1080
+  ],
+  "instruction": "Stress Analysis",
+  "kind": "text",
+  "sha256": "811c2729a4b4187a4f44da004e204354ce9c7982fe4903dcc9e032fbda55b533"
+ },
+ {
+  "application": "inventor",
+  "bbox": [
+   936,
+   51,
+   961,
+   72
+  ],
+  "id": "inventor_windows_50",
+  "img_size": [
+   3840,
+   1080
+  ],
+  "instruction": "Draw the construction line.",
+  "kind": "icon",
+  "sha256": "6fdbe6e666914a2555fc818f5db56becb6d2a970d60d02ddc46461dd9a292548"
+ },
+ {
+  "application": "linux_common",
+  "bbox": [
+   1948,
+   887,
+   2053,
+   910
+  ],
+  "id": "linux_common_linux_34",
+  "img_size": [
+   3456,
+   2160
+  ],
+  "instruction": "remove the environment variable",
+  "kind": "text",
+  "sha256": "5d52656493eb59dd28c2a29fb837fc6eebbf36d572b65cf363d107113adbedf2"
+ },
+ {
+  "application": "linux_common",
+  "bbox": [
+   2014,
+   766,
+   2051,
+   807
+  ],
+  "id": "linux_common_linux_42",
+  "img_size": [
+   3456,
+   2160
+  ],
+  "instruction": "rename the app group",
+  "kind": "icon",
+  "sha256": "7a46648e266cf18ee7c18439d05d3d5b804fb10fca5319e7391ab2d3c2511086"
+ },
+ {
+  "application": "macos_common",
+  "bbox": [
+   3097,
+   87,
+   3439,
+   157
+  ],
+  "id": "macos_common_macos_63",
+  "img_size": [
+   3456,
+   2234
+  ],
+  "instruction": "wechat notification",
+  "kind": "text",
+  "sha256": "3bd9cc4caeeb7eb975e9f1cb7dcf3f797168f6908e4b4f0eb685e06f5122f0ed"
+ },
+ {
+  "application": "macos_common",
+  "bbox": [
+   2040,
+   1244,
+   2069,
+   1264
+  ],
+  "id": "macos_common_macos_46",
+  "img_size": [
+   3456,
+   2234
+  ],
+  "instruction": "turn off dock animation",
+  "kind": "icon",
+  "sha256": "a7a1b2953fc2ec9cfc32aaa20b87cf7ea5c7c15955892de41414099ac120122d"
+ },
+ {
+  "application": "matlab",
+  "bbox": [
+   1771,
+   645,
+   1923,
+   664
+  ],
+  "id": "matlab_macos_2",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "edit XTicks in plot",
+  "kind": "text",
+  "sha256": "88edde5ab34c3080f3d374c21f52b5a03d6dea264b46e8fb537faf1e72006227"
+ },
+ {
+  "application": "matlab",
+  "bbox": [
+   1296,
+   355,
+   1317,
+   377
+  ],
+  "id": "matlab_macos_72",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "insert retangular",
+  "kind": "icon",
+  "sha256": "783703e87a6db33c9186ee6a102a0dc8bfd50e64b39a9377a427bbf0d74e5e7a"
+ },
+ {
+  "application": "origin",
+  "bbox": [
+   1179,
+   1324,
+   1347,
+   1485
+  ],
+  "id": "origin_windows_24",
+  "img_size": [
+   3840,
+   2160
+  ],
+  "instruction": "select the vertical line chart",
+  "kind": "text",
+  "sha256": "c093fe54ea6ffed3fd7bd9c3557fe431b07f968e1b08836bb84f8a9552c9a751"
+ },
+ {
+  "application": "origin",
+  "bbox": [
+   239,
+   2077,
+   259,
+   2094
+  ],
+  "id": "origin_windows_9",
+  "img_size": [
+   3840,
+   2160
+  ],
+  "instruction": "plot an area chart",
+  "kind": "icon",
+  "sha256": "798ad7c323eca53b9e2f5d1cf38f9e74fa6dcf04ffdf85a73f930a134250b333"
+ },
+ {
+  "application": "photoshop",
+  "bbox": [
+   321,
+   31,
+   374,
+   52
+  ],
+  "id": "photoshop_windows_6",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "enter the size of pen",
+  "kind": "text",
+  "sha256": "0b59d0672073ff028ea43d77a48c63a58ff6c4d5c6f8b4aa964d164870cba451"
+ },
+ {
+  "application": "photoshop",
+  "bbox": [
+   4,
+   245,
+   35,
+   270
+  ],
+  "id": "photoshop_windows_8",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "select the color picker",
+  "kind": "icon",
+  "sha256": "67be6a6e04f009cc5bae994e062031da71ac6be0cee4e2b6a2fd024ba4030284"
+ },
+ {
+  "application": "powerpoint",
+  "bbox": [
+   51,
+   70,
+   92,
+   137
+  ],
+  "id": "powerpoint_windows_19",
+  "img_size": [
+   2880,
+   1800
+  ],
+  "instruction": "Lasso select",
+  "kind": "text",
+  "sha256": "7daa4d04514fd780140a9c6d9603055b3f6df154d3929f5d7585708315f176c7"
+ },
+ {
+  "application": "powerpoint",
+  "bbox": [
+   604,
+   854,
+   822,
+   873
+  ],
+  "id": "powerpoint_windows_43",
+  "img_size": [
+   2880,
+   1800
+  ],
+  "instruction": "check out synonyms",
+  "kind": "icon",
+  "sha256": "b4b03eca0a955e0271b1834cd3729a9471eb88fef040d8e15aaacbc395ca627c"
+ },
+ {
+  "application": "premiere",
+  "bbox": [
+   2332,
+   301,
+   2532,
+   322
+  ],
+  "id": "premiere_windows_24",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "change the font",
+  "kind": "text",
+  "sha256": "1d46fe3ed6eb38e4023f29040c37cbc8c5ed55735de7a75bbad5cd5742624477"
+ },
+ {
+  "application": "premiere",
+  "bbox": [
+   253,
+   120,
+   274,
+   138
+  ],
+  "id": "premiere_windows_23",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "hide timeline view in effect controls",
+  "kind": "icon",
+  "sha256": "0bf7bd41cd787f2674d4b75c40867f1f5d8ec2141646b6b2b1e35bb2bd11f98a"
+ },
+ {
+  "application": "pycharm",
+  "bbox": [
+   1631,
+   864,
+   2071,
+   901
+  ],
+  "id": "pycharm_macos_64",
+  "img_size": [
+   5120,
+   2880
+  ],
+  "instruction": "resize project windows of pycharm stretch to right",
+  "kind": "text",
+  "sha256": "123b8d86bb4f99bda291e90d1ebdfd75fe8845ce6779caf9203d96efb7530b5d"
+ },
+ {
+  "application": "pycharm",
+  "bbox": [
+   52,
+   1790,
+   118,
+   1854
+  ],
+  "id": "pycharm_macos_76",
+  "img_size": [
+   5120,
+   2880
+  ],
+  "instruction": "python package",
+  "kind": "icon",
+  "sha256": "1dc4973f84135b4e72012f15784b9ec36597b153f0be72f6201fa60b8486671b"
+ },
+ {
+  "application": "quartus",
+  "bbox": [
+   298,
+   516,
+   547,
+   543
+  ],
+  "id": "quartus_windows_3",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "Tcl Scripts",
+  "kind": "text",
+  "sha256": "296cc692622393c72c7087ad4ed76fb03339a9c086125ca6e4e8da5a5289e281"
+ },
+ {
+  "application": "quartus",
+  "bbox": [
+   128,
+   50,
+   155,
+   76
+  ],
+  "id": "quartus_windows_28",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "Copy",
+  "kind": "icon",
+  "sha256": "a46338a09ad9463be5aeea76e53267adb1bac11d13db6438863de0f169ccd056"
+ },
+ {
+  "application": "solidworks",
+  "bbox": [
+   176,
+   349,
+   424,
+   379
+  ],
+  "id": "solidworks_windows_20",
+  "img_size": [
+   3840,
+   1080
+  ],
+  "instruction": "3D Print",
+  "kind": "text",
+  "sha256": "0ca2ac90b1750358c7553b410c78eb73e1e0031d1a0e27249748c576ea762113"
+ },
+ {
+  "application": "solidworks",
+  "bbox": [
+   104,
+   37,
+   136,
+   65
+  ],
+  "id": "solidworks_windows_73",
+  "img_size": [
+   3840,
+   1080
+  ],
+  "instruction": "Line tool",
+  "kind": "icon",
+  "sha256": "f80922a2ea8487b8c2d63d09f861ff442dfc113146e6a69f985b74c4af61a603"
+ },
+ {
+  "application": "stata",
+  "bbox": [
+   1915,
+   234,
+   2034,
+   248
+  ],
+  "id": "stata_windows_35",
+  "img_size": [
+   2160,
+   1440
+  ],
+  "instruction": "select double type",
+  "kind": "text",
+  "sha256": "8bf809ff057781b4da9040af2ae8e3a0dc29781c25a5fb065e05525a889cd6c8"
+ },
+ {
+  "application": "stata",
+  "bbox": [
+   184,
+   56,
+   202,
+   74
+  ],
+  "id": "stata_windows_18",
+  "img_size": [
+   2160,
+   1440
+  ],
+  "instruction": "find",
+  "kind": "icon",
+  "sha256": "88171928ca8dd6edebf3876d12b2a1880bc6dcc49af457e45472f06922c2e29d"
+ },
+ {
+  "application": "unreal_engine",
+  "bbox": [
+   1105,
+   772,
+   1167,
+   796
+  ],
+  "id": "unreal_engine_windows_9",
+  "img_size": [
+   3840,
+   2160
+  ],
+  "instruction": "Add a new Variable, Graph, Function, Macro, or Event Dispatcher",
+  "kind": "text",
+  "sha256": "8cbb6a71d626c32fab0d94f9a1494f7a87e396d2b6c919b9706a192727329ae3"
+ },
+ {
+  "application": "unreal_engine",
+  "bbox": [
+   7,
+   59,
+   45,
+   92
+  ],
+  "id": "unreal_engine_windows_10",
+  "img_size": [
+   3840,
+   2160
+  ],
+  "instruction": "save the current level",
+  "kind": "icon",
+  "sha256": "5ca212420bd7f6f97f2556640db671b109e47c29ebaa1c89d07c13726794a7a0"
+ },
+ {
+  "application": "vivado",
+  "bbox": [
+   1267,
+   517,
+   1292,
+   545
+  ],
+  "id": "vivado_windows_49",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "hidden unrelated IP in vivado in catalog",
+  "kind": "text",
+  "sha256": "e509a027c88891893de84914ef1895d68e266180cc59c13999ec90a323058df7"
+ },
+ {
+  "application": "vivado",
+  "bbox": [
+   1231,
+   517,
+   1255,
+   546
+  ],
+  "id": "vivado_windows_16",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "expand all ip catalog in vivado",
+  "kind": "icon",
+  "sha256": "4940d0ee48e71a5d5f987294a0db65a4b73590aca7d99a1eb4cdc21a58ad08a6"
+ },
+ {
+  "application": "vmware",
+  "bbox": [
+   507,
+   539,
+   643,
+   558
+  ],
+  "id": "vmware_macos_10",
+  "img_size": [
+   3456,
+   2234
+  ],
+  "instruction": "send a print screen key to the VM",
+  "kind": "text",
+  "sha256": "0b64a6c7dbb07c49f410bb46643f1910faf1fd32f328fe85af4b825d4fbe72cf"
+ },
+ {
+  "application": "vmware",
+  "bbox": [
+   1654,
+   1562,
+   1686,
+   1600
+  ],
+  "id": "vmware_macos_15",
+  "img_size": [
+   3456,
+   2234
+  ],
+  "instruction": "open windows menu",
+  "kind": "icon",
+  "sha256": "6c4462b6f7475616f3128114e4ac4516b0932f1f69639dc8d71a168f0d0403d3"
+ },
+ {
+  "application": "vscode",
+  "bbox": [
+   1929,
+   495,
+   2007,
+   512
+  ],
+  "id": "vscode_macos_35",
+  "img_size": [
+   2560,
+   1664
+  ],
+  "instruction": "Find the explanation of AIPC.",
+  "kind": "text",
+  "sha256": "37f312a3d1b4eac628f6d05a54ab25cb8ece2a1e7211d37ab11dca17ecd646d1"
+ },
+ {
+  "application": "vscode",
+  "bbox": [
+   498,
+   891,
+   512,
+   907
+  ],
+  "id": "vscode_macos_28",
+  "img_size": [
+   2560,
+   1664
+  ],
+  "instruction": "Close the jupyter notebook which contains a LoadLLM class.",
+  "kind": "icon",
+  "sha256": "36a6278abb941d0cfd9d53379a4892b689c03203831e977e2a900d4d90f39f01"
+ },
+ {
+  "application": "windows_common",
+  "bbox": [
+   3356,
+   999,
+   3604,
+   1032
+  ],
+  "id": "windows_common_windows_34",
+  "img_size": [
+   5120,
+   1440
+  ],
+  "instruction": "confirm to add the optional feature",
+  "kind": "text",
+  "sha256": "2bb94442d01e1bbb10c6b65bd1e0d8ed5d011ec1901b0fbc2b8917205bcf4beb"
+ },
+ {
+  "application": "windows_common",
+  "bbox": [
+   3650,
+   1787,
+   3699,
+   1847
+  ],
+  "id": "windows_common_windows_72",
+  "img_size": [
+   3840,
+   2160
+  ],
+  "instruction": "open bluetooth detail",
+  "kind": "icon",
+  "sha256": "d17f363af17e6d760d0197fbd825bb10ed1cfd9cd1af3de6e92c17f08b6d554a"
+ },
+ {
+  "application": "word",
+  "bbox": [
+   1318,
+   223,
+   1432,
+   251
+  ],
+  "id": "word_macos_56",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "the cross-reference function in word",
+  "kind": "text",
+  "sha256": "66c97a67f13e3fdc532846fc5e3ca5d164ba46a6be11c80843cd0af8047c9ca9"
+ },
+ {
+  "application": "word",
+  "bbox": [
+   748,
+   175,
+   793,
+   235
+  ],
+  "id": "word_macos_81",
+  "img_size": [
+   2560,
+   1440
+  ],
+  "instruction": "choose the yellow pen to draw in word",
+  "kind": "icon",
+  "sha256": "de122d251acdd802a338447c37d3834da07ab4618d9633b7a518ae9869333e29"
+ }
+]

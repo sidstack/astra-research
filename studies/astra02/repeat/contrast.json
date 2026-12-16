@@ -1,0 +1,778 @@
+{
+  "ctrl": {
+    "motion": [
+      {
+        "i": 1,
+        "h": 0,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.9840435393733875,
+        "passed": true
+      },
+      {
+        "i": 0,
+        "h": 1,
+        "answer": "blue",
+        "label": "red",
+        "margin": -2.8827293174045194,
+        "passed": false
+      },
+      {
+        "i": 2,
+        "h": 0,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.992201520209421,
+        "passed": true
+      },
+      {
+        "i": 0,
+        "h": 2,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.2993760977190965,
+        "passed": true
+      },
+      {
+        "i": 4,
+        "h": 3,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.644349507054754,
+        "passed": true
+      },
+      {
+        "i": 3,
+        "h": 4,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.904293260337424,
+        "passed": true
+      },
+      {
+        "i": 5,
+        "h": 3,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.689640708309829,
+        "passed": true
+      },
+      {
+        "i": 3,
+        "h": 5,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.027838926989412,
+        "passed": true
+      },
+      {
+        "i": 7,
+        "h": 6,
+        "answer": "red",
+        "label": "red",
+        "margin": 8.697431873201758,
+        "passed": true
+      },
+      {
+        "i": 6,
+        "h": 7,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.713949455348129,
+        "passed": true
+      },
+      {
+        "i": 8,
+        "h": 6,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.8848119491890705,
+        "passed": true
+      },
+      {
+        "i": 6,
+        "h": 8,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.113869516020439,
+        "passed": true
+      },
+      {
+        "i": 10,
+        "h": 9,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.782738719668781,
+        "passed": true
+      },
+      {
+        "i": 9,
+        "h": 10,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.116594797955782,
+        "passed": true
+      },
+      {
+        "i": 11,
+        "h": 9,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.121586396910335,
+        "passed": true
+      },
+      {
+        "i": 9,
+        "h": 11,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.550964359843307,
+        "passed": true
+      },
+      {
+        "i": 13,
+        "h": 12,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.410968295246111,
+        "passed": true
+      },
+      {
+        "i": 12,
+        "h": 13,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.1385446730791156,
+        "passed": true
+      },
+      {
+        "i": 14,
+        "h": 12,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.695192706461693,
+        "passed": true
+      },
+      {
+        "i": 12,
+        "h": 14,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -7.627428246277443,
+        "passed": true
+      },
+      {
+        "i": 16,
+        "h": 15,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.274520444734143,
+        "passed": true
+      },
+      {
+        "i": 15,
+        "h": 16,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.893151296579549,
+        "passed": true
+      },
+      {
+        "i": 17,
+        "h": 15,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -0.49282717051627917,
+        "passed": true
+      },
+      {
+        "i": 15,
+        "h": 17,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.997562657506266,
+        "passed": true
+      },
+      {
+        "i": 19,
+        "h": 18,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.015123240139773,
+        "passed": true
+      },
+      {
+        "i": 18,
+        "h": 19,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.4422840471478935,
+        "passed": true
+      },
+      {
+        "i": 20,
+        "h": 18,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.26326977697237,
+        "passed": true
+      },
+      {
+        "i": 18,
+        "h": 20,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.4386809023984197,
+        "passed": true
+      },
+      {
+        "i": 22,
+        "h": 21,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.942689102151828,
+        "passed": true
+      },
+      {
+        "i": 21,
+        "h": 22,
+        "answer": "red",
+        "label": "red",
+        "margin": 7.4790657884240295,
+        "passed": true
+      },
+      {
+        "i": 23,
+        "h": 21,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.556922361157337,
+        "passed": true
+      },
+      {
+        "i": 21,
+        "h": 23,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.7707011590833814,
+        "passed": true
+      },
+      {
+        "i": 25,
+        "h": 24,
+        "answer": "red",
+        "label": "red",
+        "margin": 11.120789743395159,
+        "passed": true
+      },
+      {
+        "i": 24,
+        "h": 25,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.1790587518350995,
+        "passed": true
+      },
+      {
+        "i": 26,
+        "h": 24,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.112300128385413,
+        "passed": true
+      },
+      {
+        "i": 24,
+        "h": 26,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.8362092896084095,
+        "passed": true
+      },
+      {
+        "i": 28,
+        "h": 27,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.490034780089862,
+        "passed": true
+      },
+      {
+        "i": 27,
+        "h": 28,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.3008388925504635,
+        "passed": true
+      },
+      {
+        "i": 29,
+        "h": 27,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.033909311155245,
+        "passed": true
+      },
+      {
+        "i": 27,
+        "h": 29,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.036275301310458,
+        "passed": true
+      },
+      {
+        "i": 31,
+        "h": 30,
+        "answer": "red",
+        "label": "red",
+        "margin": 7.214367596969919,
+        "passed": true
+      },
+      {
+        "i": 30,
+        "h": 31,
+        "answer": "red",
+        "label": "red",
+        "margin": 2.723716385160544,
+        "passed": true
+      },
+      {
+        "i": 32,
+        "h": 30,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.42802086918306,
+        "passed": true
+      },
+      {
+        "i": 30,
+        "h": 32,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.3457140828857295,
+        "passed": true
+      },
+      {
+        "i": 34,
+        "h": 33,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.090028904394388,
+        "passed": true
+      },
+      {
+        "i": 33,
+        "h": 34,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.168084375431695,
+        "passed": true
+      },
+      {
+        "i": 35,
+        "h": 33,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.118372767816073,
+        "passed": true
+      },
+      {
+        "i": 33,
+        "h": 35,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.748174943120058,
+        "passed": true
+      }
+    ]
+  },
+  "shared": {
+    "motion": [
+      {
+        "i": 1,
+        "h": 0,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.775988313754792,
+        "passed": true
+      },
+      {
+        "i": 0,
+        "h": 1,
+        "answer": "blue",
+        "label": "red",
+        "margin": -2.7445477133767766,
+        "passed": false
+      },
+      {
+        "i": 2,
+        "h": 0,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.921824984207721,
+        "passed": true
+      },
+      {
+        "i": 0,
+        "h": 2,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.225634190499046,
+        "passed": true
+      },
+      {
+        "i": 4,
+        "h": 3,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.782844750199563,
+        "passed": true
+      },
+      {
+        "i": 3,
+        "h": 4,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.006417167526652,
+        "passed": true
+      },
+      {
+        "i": 5,
+        "h": 3,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.412913927274329,
+        "passed": true
+      },
+      {
+        "i": 3,
+        "h": 5,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.559797005712087,
+        "passed": true
+      },
+      {
+        "i": 7,
+        "h": 6,
+        "answer": "red",
+        "label": "red",
+        "margin": 8.342560852733342,
+        "passed": true
+      },
+      {
+        "i": 6,
+        "h": 7,
+        "answer": "red",
+        "label": "red",
+        "margin": 1.883384119637992,
+        "passed": true
+      },
+      {
+        "i": 8,
+        "h": 6,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.143425183621603,
+        "passed": true
+      },
+      {
+        "i": 6,
+        "h": 8,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.605498417482975,
+        "passed": true
+      },
+      {
+        "i": 10,
+        "h": 9,
+        "answer": "red",
+        "label": "red",
+        "margin": 5.374287948245453,
+        "passed": true
+      },
+      {
+        "i": 9,
+        "h": 10,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.197340381681673,
+        "passed": true
+      },
+      {
+        "i": 11,
+        "h": 9,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.43157219798077,
+        "passed": true
+      },
+      {
+        "i": 9,
+        "h": 11,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.799483954474974,
+        "passed": true
+      },
+      {
+        "i": 13,
+        "h": 12,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.091597144083622,
+        "passed": true
+      },
+      {
+        "i": 12,
+        "h": 13,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.9932164046711787,
+        "passed": true
+      },
+      {
+        "i": 14,
+        "h": 12,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.629504988107513,
+        "passed": true
+      },
+      {
+        "i": 12,
+        "h": 14,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -7.416434564640572,
+        "passed": true
+      },
+      {
+        "i": 16,
+        "h": 15,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.6275370965692093,
+        "passed": true
+      },
+      {
+        "i": 15,
+        "h": 16,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.112642443551469,
+        "passed": true
+      },
+      {
+        "i": 17,
+        "h": 15,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -0.41488533985953086,
+        "passed": true
+      },
+      {
+        "i": 15,
+        "h": 17,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.6631540395025635,
+        "passed": true
+      },
+      {
+        "i": 19,
+        "h": 18,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.290664273325001,
+        "passed": true
+      },
+      {
+        "i": 18,
+        "h": 19,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.571286374594873,
+        "passed": true
+      },
+      {
+        "i": 20,
+        "h": 18,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.4944017275767236,
+        "passed": true
+      },
+      {
+        "i": 18,
+        "h": 20,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -2.6541512414129795,
+        "passed": true
+      },
+      {
+        "i": 22,
+        "h": 21,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.699320543739137,
+        "passed": true
+      },
+      {
+        "i": 21,
+        "h": 22,
+        "answer": "red",
+        "label": "red",
+        "margin": 7.173709008178521,
+        "passed": true
+      },
+      {
+        "i": 23,
+        "h": 21,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -3.7598215759992573,
+        "passed": true
+      },
+      {
+        "i": 21,
+        "h": 23,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -1.8396300752479537,
+        "passed": true
+      },
+      {
+        "i": 25,
+        "h": 24,
+        "answer": "red",
+        "label": "red",
+        "margin": 10.429919909830017,
+        "passed": true
+      },
+      {
+        "i": 24,
+        "h": 25,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.069018423773525,
+        "passed": true
+      },
+      {
+        "i": 26,
+        "h": 24,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.379483275331374,
+        "passed": true
+      },
+      {
+        "i": 24,
+        "h": 26,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.1364223236885485,
+        "passed": true
+      },
+      {
+        "i": 28,
+        "h": 27,
+        "answer": "red",
+        "label": "red",
+        "margin": 6.40678191803455,
+        "passed": true
+      },
+      {
+        "i": 27,
+        "h": 28,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.100789411064712,
+        "passed": true
+      },
+      {
+        "i": 29,
+        "h": 27,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.33272546200261,
+        "passed": true
+      },
+      {
+        "i": 27,
+        "h": 29,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.2376633007224855,
+        "passed": true
+      },
+      {
+        "i": 31,
+        "h": 30,
+        "answer": "red",
+        "label": "red",
+        "margin": 7.4406593591251555,
+        "passed": true
+      },
+      {
+        "i": 30,
+        "h": 31,
+        "answer": "red",
+        "label": "red",
+        "margin": 3.1040638753649166,
+        "passed": true
+      },
+      {
+        "i": 32,
+        "h": 30,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.583749525473299,
+        "passed": true
+      },
+      {
+        "i": 30,
+        "h": 32,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -4.549049142009742,
+        "passed": true
+      },
+      {
+        "i": 34,
+        "h": 33,
+        "answer": "red",
+        "label": "red",
+        "margin": 4.46577067814712,
+        "passed": true
+      },
+      {
+        "i": 33,
+        "h": 34,
+        "answer": "red",
+        "label": "red",
+        "margin": 5.821797345234769,
+        "passed": true
+      },
+      {
+        "i": 35,
+        "h": 33,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -5.039997960705322,
+        "passed": true
+      },
+      {
+        "i": 33,
+        "h": 35,
+        "answer": "blue",
+        "label": "blue",
+        "margin": -6.470104310988029,
+        "passed": true
+      }
+    ]
+  }
+}

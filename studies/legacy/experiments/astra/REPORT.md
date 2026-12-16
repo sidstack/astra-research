@@ -1,0 +1,87 @@
+# Astra 01 · no transferable weight improvement demonstrated
+
+**Keep the original Qwen4/Pi deployment.** Three persistent gradient-free edits loaded in stock Radiance. None gained the two additional development hits required to enter validation. We did not open either the 36-image validation set or the 48-image web test for scoring. No user-facing model or model default was replaced.
+
+## Primary outcomes
+
+One pass per arm, same 52 already-known ScreenSpot-Pro examples and five local GUI tasks. A hit means a point falls in the annotation. GUI success means the resulting artifact or saved state passed its own test, even if the actor timed out. The controlled runs used real X11 input and the same release binary. The initial screenshot hashes match for each task across arms.
+
+| RAD | Pro hits | Gained / lost vs control | Median error | GUI successes | Render answers | Text checks |
+|---|---:|---:|---:|---:|---:|---:|
+| Pi writeback | 35/52 | 0 / 0 | 8.065 px | 3/5 | 3/5 | 4/6 |
+| Position +8% | 33/52 | 1 / 3 | 11.875 px | 3/5 | 3/5 | 4/6 |
+| Position −8% | 34/52 | 1 / 2 | 12.829 px | 3/5 | 4/5 | 4/6 |
+| Base attention blocks 3 and 7 | 35/52 | 0 / 0 | 12.100 px | 1/5 | 3/5 | 4/6 |
+
+The error statistic is median Euclidean distance to annotation center across all examples. The exact two-sided binomial tests on discordant pairs give p = 0.625, 1 and 1 respectively. These small, selected, correlated sets cannot establish equivalence. All points parsed. Using OpenDive's rounded physical coordinate convention instead of the benchmark convention changed zero outcomes. Reversing the order of the attention edit and the control reproduced all 52 individual coordinates for each. The two arms differ on 31 coordinates but agree on every hit. The live router and control differed on four coordinates without changing scores.
+
+The [paired breakdown](evidence/diagnostic.json) shows where the edits fell short. Control hit 22/26 text items and 13/26 icons. Twelve of the 16 items missed by every arm were icons. Both directions of the position edit recovered the exact same item. That is weak evidence for a directional effect. Of seven historical base-only hits, compact-output Pi already recovered five. The early attention substitution recovered those same five. Historic comparisons used different prompts, so the matched control is the relevant comparison.
+
+### What changed
+
+* **Position.** Apply P′ = μ + (1 ± 0.08)(P − μ) to v.pos.weight only. μ is the per-channel mean over 2304 positions. Decode BF16 to FP32, do centered arithmetic, then round to nearest even BF16. Both signs shifted localizations but neither improved precision or overall success. This argues against this simple rescaling. It does not isolate the limits of visual encoding.
+* **Attention.** Restore the entire matching base planes of attn_k, attn_qg, attn_v and attn_output in blocks 3 and 7. Preserve all other Pi-adapted blocks. Verify RAD2 layout, shapes, quantizer options, encoding table and plane offsets first. No packed arithmetic or quantization conversion. Removing early adaptation was insufficient to recover the prior base wins. This is a discrete ablation of the served model, not a reconstructed LoRA.
+* **Control.** The unedited round trip and rollback had the exact Pi file hash. Every candidate was generated from immutable source planes and verified on disk. [Export code](export.py) and the [control](evidence/export-ctrl.json), [positive](evidence/export-plus.json), [negative](evidence/export-minus.json) and [attention](evidence/export-early.json) receipts specify all changed offsets and digests. They add no inference operator, context or runtime parameters. There is one 42,733,756,416-byte temporary file, not a BF16 copy of the 35B network. No teacher, gradients, training or hidden activation hooks were used.
+
+### Elicitation and failure attribution
+
+Before generating an edit, we replayed eight of the existing compact-output misses. Pi reproduced all eight misses without thinking. A panel and alignment reminder recovered none. High reasoning recovered three with 2,753 reasoning tokens in total. Median request wall time rose from 1.15 to 2.73 seconds. These were selected failures with no preservation examples. The control comparison always used reasoning off.
+
+After the weight decision, a [fresh full development pass](evidence/reasoning.json) with high reasoning scored 39/52 against the routed original's 35/52. It recovered six misses and lost two hits, two-sided paired p = 0.2891. Text went from 22 to 24 and icons from 13 to 15 out of 26 each. Median center distance fell from 8.1 to 5.7 px. Median wall time rose from 1.08 to 2.27 s, p95 from 1.31 to 3.46 s. The full pass cost 125.73 s against 54.65 s with reasoning off. All responses parsed and none truncated. This compares a 512-token reasoning budget and 640-token total cap with a 16-token cap when off. The same routed model served both at different times with different cache histories. The initial eight examples are included once in each full score. Do not count diagnostic reruns as new data. A slower second look is worth investigating for difficult targets. This small development sample does not support changing the default.
+
+The new CLI validation rejects control bytes other than tab and newline before typing any prefix. A previous X11 error reported keysym 8, but the redacted trace cannot prove the exact literal text. On a controlled retry fixture OpenDive suppressed all further clicks after an explicit failed save. A first change yielded contradictory verification fields. The frozen change permits a fresh decision after one independently reviewed explicit failure. Unedited Pi subsequently saved successfully. See [before](evidence/desktop/ctrl/retry/agent.log), [intermediate](evidence/desktop/baseline/retry/result.json) and [frozen](evidence/desktop/ctrlFixed/retry/result.json). This is a harness repair, not a weight gain. The reviewer is another invocation of the same model. The independent grader reads the saved settings.
+
+### Actual behavior
+
+* **Desktop.** The fixed control saved after a transient error, made an exact change to one section of a configuration file, and selected the two requested items on a local Chrome page across a scroll. Both position edits passed the same three tasks. The attention edit succeeded only on the editor in the first pass. On replication the unedited model passed only the retry. It oscillated between browser views and ran out of steps in the editor. The attention edit passed the editor and retry on replication. Over both passes on the same five starts that is 4/10 successes for Pi and 3/10 for the edit. Each run had one false completion on the drawing. The repeats are dependent and the ordering reversed on the second pass. Native decoding inherits the deployment sampler, so a single trajectory is not causal evidence.
+* **Drawing.** All four first-pass agents declared success. All failed the ink test. The unedited triangle had a height-to-base ratio of 0.679. An equilateral triangle needs about 0.866. The attention edit described its normalized deltas as pixel lengths. This suggested a separate coordinate-unit test. See [ink](evidence/desktop/early/draw/final.png) and [trace](evidence/desktop/early/draw/agent.log).
+* **Blender.** [CPU Blender 4.5.3](evidence/renders/) rendered two camera views plus a controlled local-axis move and its prior view. Only PNGs went to the actor. All arms answered the simpler occlusion and camera reversal questions. None identified the moving object. The one extra answer under reduced position contrast did not transfer to a saved transform. In Blender's actual GUI, the reduced-contrast arm selected the sphere and saved a world Z displacement of +1.92 instead of +1. The grader reopens the file and compares matrices, vertex coordinates, visibility and Object Mode. Other first-pass arms left the persisted sphere unchanged. One scene with intersecting shapes, repeated questions and limited mode changes cannot establish general 3D ability.
+* **Regression checks.** Each arm passed both coding choices, language and the high-reasoning question. All missed a stale-document tool choice and the digit rotation question. The attention edit also ran into the short response limit on the latter. These few fixed-answer probes say little about real coding or long-context quality.
+
+## Separate interface finding on unedited Pi
+
+In [one native trace](evidence/pen/wide-1440x900-normalized/agent.log) the agent explicitly verified a 600 by 300 rectangle in normalized coordinates. The display was 1440 by 900. A horizontal unit therefore spanned 1.6 times as many pixels as a vertical unit. The result was about 3.2 to 1 on the screen. With [pixel coordinates](evidence/pen/wide-1440x900-pixels/agent.log), the same Pi model gave a physical 600 by 300 outline. This mistake affects the verification step too.
+
+The optional [patch](pixel-stroke.patch) gives stroke vertices a common physical unit, updates their schema and history, and converts them through the existing mouse interface. It provides no shape plans or fitting. Both arms use one isolated executable. Other actions keep their existing coordinates. This intervention changes the model's instructions and argument representation together. The stock app still uses normalized coordinates.
+
+* A blank-board, single-response test improved from 2/24 to 5/24. Five gains and two losses give exact paired p = 0.453. Accuracy was poor in both conditions.
+* On actual X11 pen motion in a Tk drawing fixture, 1/12 outlines passed with normalized vertices and 6/12 with pixels. All five discordances favored pixels, two-sided p = 0.0625 before accounting for dependence between portrait and landscape layouts. Both arms failed all hexagons and octagons. The extra hits were one diamond, one square and three rectangles. The normalized arm used 25 total actions in 93.46 s and the pixel arm 15 in 65.45 s, including failures. Six and two processes respectively exited nonzero. Every successful artifact used one action. This was a post hoc diagnostic on six related families.
+* [Paired summaries and raw family counts](evidence/summary.json) separate these cohorts. Each matched pair starts from identical pixels. Drawing success comes from the output artifact. A successful exit can still accompany incorrect geometry.
+
+### Does the pixel interface work outside the first board?
+
+On a new local Chrome canvas the observed direction held on both layouts. It **missed the replication threshold**. Ten new patterns, each at two sizes, produced 1/20 passes for normalized strokes and 6/20 for pixels. Six paired gains, one loss and thirteen joint failures. Landscape went from 1/10 to 3/10, portrait from 0/10 to 3/10. Five drawing families improved overall and one regressed. Counting one direction per pattern to avoid treating its layouts as independent gives an exact two-sided p = 0.21875. The rule required p < 0.05, four winning families and positive effects on both layouts. No pooling with the earlier screens.
+
+The pixel arm drew both chevrons and one each of a right angle, staircase, triangle and house. It lost the landscape W. Both arms missed every plus, trapezoid, inverted V and notched square. Inspect the [house before](evidence/transfer/house-840x1260-normalized/final.png), [house after](evidence/transfer/house-840x1260-pixels/final.png), [W before](evidence/transfer/wave-1366x768-normalized/final.png) and [W after](evidence/transfer/wave-1366x768-pixels/final.png). The browser shows the same startup warning in both conditions. The grader checked only visible pen ink. Its tolerance is relative to the longest edge of the bounding box, so local angle and corner defects can survive it. The model received no reference drawing. No general illustration, cross-application planning or 3D improvement follows from this result.
+
+Across 20 attempts, normalized and pixel arms executed 20 and 21 actions in 82.33 and 75.76 seconds respectively, including errors. Total inference round trips were 36.68 and 35.20 seconds, with p95 of 818 and 883 ms. Five nonzero exits each, no timeouts or truncation. Both arms used one action per successful drawing. See [the rules](transfer.md), [results](evidence/transfer.json), [trial code](transfer.py) and [independent disk regrade](transfer_report.py). No changes were made to the drawing interface between tests.
+
+## Performance and limitations
+
+| First pass | Actions, all 5 | Actions per successful task | Total GUI seconds | Point p95 ms | Server TTFT p95 s | Median decode tok/s | Peak VRAM GiB | Server memory GiB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Pi control | 29 | 5.67 | 31.9 | 1376 | 1.01 | 210 | 30.97 | 39.06 |
+| Position +8% | 27 | 5.33 | 32.8 | 1362 | 1.01 | 208 | 30.98 | 39.09 |
+| Position −8% | 31 | 6.33 | 38.3 | 1377 | 1.02 | 191 | 30.97 | 39.02 |
+| Base blocks 3 and 7 | 30 | 4.00 | 35.0 | 1352 | 1.02 | 190 | 30.98 | 39.04 |
+
+Actions per success include only successful trajectories. Totals include failures. These rates are especially misleading for the attention edit with only one success. Time excludes app launch and grading. All tasks use a 12-proposal ceiling, 512 completion tokens per decision and a 90-second trial timeout. The ground command equivalent is a separate 16-token compact-pair request, temperature zero, native source PNG and 60-second timeout. Its wall time includes preparation and transport. Median decode rates refer to short completions, not sustained throughput. The 52-point control took 57.11 s including 0.48 s for client image reading, hashing and encoding, with 50.08 s in the engine. Server image encoding and prefill were not separately instrumented. Tk logs capture inference round trips. The residual includes display capture, tool execution, settling and orchestration. No pure tool-only timing is claimed.
+
+Memory is sampled once a second from device sysfs and the serving cgroup during the point and text stages. It includes other device use, may miss transients and excludes the separate CPU editor and client. No full-context capacity or OOM stress test. A private test container exited during the initial reload. The controller replaced only its isolated pod and repeated the hash-verified export before any edited trials. No model error or score was assigned to that infrastructure incident.
+
+### Contention on restored Pi
+
+The [streaming probe](load.py) ran 20 synchronized trios over 40.47 seconds. With no qualifying export, only the unedited production profile was probed. P95 first nonempty content and stream completion were 2264 and 2285 ms for the planner, 2298 and 2307 ms for the observer, and 40 and 50 ms for the text listener. Four planner outputs hit the 24-token limit. All 20 identical pause requests received “No.” from the listener when asked whether they were directed at a desktop assistant. These repeated requests are one failed example. The latency does not show that an interruption succeeded. It is a short synthetic prompt, separate from OpenDive's microphone mode and actual audio path. No pause, acknowledgement, ASR timing or false-interruption rate was measured.
+
+Forty memory samples during that interval peaked at 30.97 GiB device use and 38.14 GiB server cgroup memory. The measurements do not establish full-context capacity, cache behavior with multiple long conversations, or GPU performance isolation under live user activity.
+
+See [results](evidence/results.json) for each application, repeated proposals, lower bounds on invalid tool calls, positive claims on failed tasks, start hashes, elapsed time and actions. [Checks](evidence/checks.json) covers repeated trials, ink and cost accounting. [Inventory](INVENTORY.md) documents the original failure sources and provenance gaps. [Reproduction and rollback](README.md) covers access, prerequisites and exact commands.
+
+
+## Operational close
+
+The [existing OpenDive integration test](evidence/intents.log) chose all five expected microphone and media tools on synthetic frames, including two different mute requests. This checks tool selection after the assistant receives a request. It leaves open whether speech in a room should be treated as a request in the first place.
+
+The [receipt](evidence/receipt.json) counts 1,163 requests and at most 59,282 generated tokens, including a conservative allowance of 512 per tool test without recorded usage. The run stopped within the 1,200 request, 80,000 token and six-hour ceilings. The wall interval including preparation, analysis and checks was about 57 minutes. The private serving pod was released earlier. The [restored scratch hash](evidence/export-restore.json) matches the original Pi. No edited checkpoint remains loaded. The final [router check](evidence/ready.json) shows the original 512K Pi profile loaded and ready. The temporary local cluster credential was removed. No new grant was required for the follow-up diagnostics.
+
+Keep the original weights and reasoning default. The input validation and explicit-failure recovery change is in the working tree. The optional pixel patch is a separate review artifact. A broader trial should cover more independent drawing tasks, actual creative applications and repeated runs with blinded inspection of both gains and losses. No evidence here establishes general improvements to computer use, Blender skill, or unattended execution.

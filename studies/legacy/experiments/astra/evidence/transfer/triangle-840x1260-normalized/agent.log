@@ -1,0 +1,5 @@
+The image shows a blue right isosceles triangle with a horizontal base and a vertical left edge meeting at a 90-degree angle at the bottom left. The shape is drawn in a single continuous stroke and is large and neat.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[200,780],[200,280],[700,780],[200,780]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

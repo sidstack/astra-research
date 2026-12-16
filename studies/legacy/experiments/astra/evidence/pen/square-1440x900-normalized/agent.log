@@ -1,0 +1,6 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[250,111],[750,111],[750,889],[250,889],[250,111]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+Step 3 proposed {"action":"done"}
+A large closed outline is visible on the canvas, drawn with the freehand pen. It is axis-aligned with four straight sides, one per side. The width and height of the shape appear equal, confirming its square proportions.

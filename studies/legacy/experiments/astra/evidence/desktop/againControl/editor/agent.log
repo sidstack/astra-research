@@ -1,0 +1,24 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":49,"y":343}
+Executed click
+Step 2 proposed {"action":"click","x":86,"y":335}
+Executed click
+Step 3 proposed {"action":"click","x":178,"y":334}
+Executed click
+Step 4 proposed {"action":"click","x":128,"y":345}
+Executed click
+Step 5 proposed {"action":"replace_line","x":500,"y":500}
+Step 6 proposed {"action":"click","x":68,"y":335}
+Executed click
+Step 7 proposed {"action":"click","x":141,"y":334}
+Executed click
+Step 8 proposed {"action":"replace_line","x":67,"y":337}
+Step 9 proposed {"action":"click","x":86,"y":335}
+Executed click
+Step 10 proposed {"action":"drag","x":72,"y":336}
+Executed drag
+Step 11 proposed {"action":"drag","x":124,"y":337}
+Executed drag
+Step 12 proposed {"action":"drag","x":98,"y":336}
+Executed drag
+Error: Step limit reached

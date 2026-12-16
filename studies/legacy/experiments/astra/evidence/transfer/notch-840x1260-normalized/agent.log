@@ -1,0 +1,5 @@
+The canvas displays a large, neatly drawn continuous outline in the shape of a thick L (a square with the upper right quarter cut out). The shape is complete and correctly oriented.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[150,120],[530,120],[530,480],[350,480],[350,660],[150,660],[150,120]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

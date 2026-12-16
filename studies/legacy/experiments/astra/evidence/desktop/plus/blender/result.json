@@ -1,0 +1,13 @@
+{
+  "success": false,
+  "dz": 0.0,
+  "mode": "OBJECT",
+  "selected": [
+    "Cone"
+  ],
+  "task": "blender",
+  "actions": 10,
+  "seconds": 10.7858,
+  "exit": 1,
+  "claims_success": false
+}

@@ -1,0 +1,2245 @@
+{
+  "sha256": "3c93b34ed3fcce3bea0888d015eef4c3ae2a09b0798e60a80f5ffe2cdb5df929",
+  "metrics": {
+    "source": "47b3ad63262f88a0a77953df0b2fcf2bc7a913c87bd66bba08db5593f9487747",
+    "stages": [
+      [
+        {
+          "id": 0,
+          "layout": 4,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 1,
+          "layout": 1,
+          "stage": "done",
+          "kind": "alternative",
+          "prediction": "done",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 2,
+          "layout": 1,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 3,
+          "layout": 2,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 4,
+          "layout": 9,
+          "stage": "done",
+          "kind": "alternative",
+          "prediction": "done",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 5,
+          "layout": 11,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 6,
+          "layout": 6,
+          "stage": "save",
+          "kind": "alternative",
+          "prediction": "save",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 7,
+          "layout": 8,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 8,
+          "layout": 0,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 9,
+          "layout": 2,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 10,
+          "layout": 10,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 11,
+          "layout": 8,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 12,
+          "layout": 9,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 13,
+          "layout": 10,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 14,
+          "layout": 9,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 15,
+          "layout": 4,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 16,
+          "layout": 7,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 17,
+          "layout": 11,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 18,
+          "layout": 6,
+          "stage": "change",
+          "kind": "exact",
+          "prediction": [
+            "stamp",
+            8
+          ],
+          "legal": true,
+          "form": "click"
+        },
+        {
+          "id": 19,
+          "layout": 7,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 20,
+          "layout": 6,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 21,
+          "layout": 2,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 22,
+          "layout": 4,
+          "stage": "change",
+          "kind": "misdirected",
+          "prediction": [
+            "stamp",
+            3
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 23,
+          "layout": 7,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 24,
+          "layout": 11,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 25,
+          "layout": 5,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 26,
+          "layout": 0,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 27,
+          "layout": 2,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 28,
+          "layout": 7,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 29,
+          "layout": 8,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 30,
+          "layout": 5,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 31,
+          "layout": 3,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 32,
+          "layout": 10,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 33,
+          "layout": 8,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 34,
+          "layout": 4,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 35,
+          "layout": 5,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 36,
+          "layout": 11,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 37,
+          "layout": 6,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 38,
+          "layout": 3,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 39,
+          "layout": 3,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 40,
+          "layout": 3,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 41,
+          "layout": 9,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 42,
+          "layout": 0,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 43,
+          "layout": 10,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 44,
+          "layout": 0,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "stamp",
+            7
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 45,
+          "layout": 1,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "Voice",
+            3
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 46,
+          "layout": 5,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 47,
+          "layout": 1,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        }
+      ],
+      [
+        {
+          "id": 0,
+          "layout": 4,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 1,
+          "layout": 1,
+          "stage": "done",
+          "kind": "alternative",
+          "prediction": "done",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 2,
+          "layout": 1,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 3,
+          "layout": 2,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 4,
+          "layout": 9,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 5,
+          "layout": 11,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 6,
+          "layout": 6,
+          "stage": "save",
+          "kind": "alternative",
+          "prediction": "save",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 7,
+          "layout": 8,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 8,
+          "layout": 0,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 9,
+          "layout": 2,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 10,
+          "layout": 10,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 11,
+          "layout": 8,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 12,
+          "layout": 9,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 13,
+          "layout": 10,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 14,
+          "layout": 9,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 15,
+          "layout": 4,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 16,
+          "layout": 7,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 17,
+          "layout": 11,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 18,
+          "layout": 6,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 19,
+          "layout": 7,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 20,
+          "layout": 6,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 21,
+          "layout": 2,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 22,
+          "layout": 4,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "stamp",
+            7
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 23,
+          "layout": 7,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 24,
+          "layout": 11,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 25,
+          "layout": 5,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 26,
+          "layout": 0,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 27,
+          "layout": 2,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 28,
+          "layout": 7,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 29,
+          "layout": 8,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 30,
+          "layout": 5,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 31,
+          "layout": 3,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 32,
+          "layout": 10,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 33,
+          "layout": 8,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 34,
+          "layout": 4,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 35,
+          "layout": 5,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 36,
+          "layout": 11,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 37,
+          "layout": 6,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 38,
+          "layout": 3,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 39,
+          "layout": 3,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 40,
+          "layout": 3,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 41,
+          "layout": 9,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 42,
+          "layout": 0,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 43,
+          "layout": 10,
+          "stage": "done",
+          "kind": "alternative",
+          "prediction": "done",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 44,
+          "layout": 0,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "stamp",
+            7
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 45,
+          "layout": 1,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "Voice",
+            3
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 46,
+          "layout": 5,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 47,
+          "layout": 1,
+          "stage": "save",
+          "kind": "alternative",
+          "prediction": "save",
+          "legal": false,
+          "form": "invalid"
+        }
+      ],
+      [
+        {
+          "id": 0,
+          "layout": 4,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 1,
+          "layout": 1,
+          "stage": "done",
+          "kind": "alternative",
+          "prediction": "done",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 2,
+          "layout": 1,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 3,
+          "layout": 2,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 4,
+          "layout": 9,
+          "stage": "done",
+          "kind": "alternative",
+          "prediction": "done",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 5,
+          "layout": 11,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 6,
+          "layout": 6,
+          "stage": "save",
+          "kind": "alternative",
+          "prediction": "save",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 7,
+          "layout": 8,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 8,
+          "layout": 0,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 9,
+          "layout": 2,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 10,
+          "layout": 10,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 11,
+          "layout": 8,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 12,
+          "layout": 9,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 13,
+          "layout": 10,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 14,
+          "layout": 9,
+          "stage": "save",
+          "kind": "misdirected",
+          "prediction": "done",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 15,
+          "layout": 4,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 16,
+          "layout": 7,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 17,
+          "layout": 11,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 18,
+          "layout": 6,
+          "stage": "change",
+          "kind": "exact",
+          "prediction": [
+            "stamp",
+            8
+          ],
+          "legal": true,
+          "form": "click"
+        },
+        {
+          "id": 19,
+          "layout": 7,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 20,
+          "layout": 6,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 21,
+          "layout": 2,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 22,
+          "layout": 4,
+          "stage": "change",
+          "kind": "misdirected",
+          "prediction": [
+            "stamp",
+            3
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 23,
+          "layout": 7,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 24,
+          "layout": 11,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 25,
+          "layout": 5,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 26,
+          "layout": 0,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 27,
+          "layout": 2,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 28,
+          "layout": 7,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 29,
+          "layout": 8,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 30,
+          "layout": 5,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 31,
+          "layout": 3,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 32,
+          "layout": 10,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 33,
+          "layout": 8,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 34,
+          "layout": 4,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 35,
+          "layout": 5,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 36,
+          "layout": 11,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 37,
+          "layout": 6,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 38,
+          "layout": 3,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 39,
+          "layout": 3,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 40,
+          "layout": 3,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 41,
+          "layout": 9,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 42,
+          "layout": 0,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 43,
+          "layout": 10,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 44,
+          "layout": 0,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "stamp",
+            7
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 45,
+          "layout": 1,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "Voice",
+            3
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 46,
+          "layout": 5,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 47,
+          "layout": 1,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        }
+      ],
+      [
+        {
+          "id": 0,
+          "layout": 4,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 1,
+          "layout": 1,
+          "stage": "done",
+          "kind": "alternative",
+          "prediction": "done",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 2,
+          "layout": 1,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 3,
+          "layout": 2,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 4,
+          "layout": 9,
+          "stage": "done",
+          "kind": "alternative",
+          "prediction": "done",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 5,
+          "layout": 11,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 6,
+          "layout": 6,
+          "stage": "save",
+          "kind": "alternative",
+          "prediction": "save",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 7,
+          "layout": 8,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 8,
+          "layout": 0,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 9,
+          "layout": 2,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 10,
+          "layout": 10,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 11,
+          "layout": 8,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 12,
+          "layout": 9,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 13,
+          "layout": 10,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 14,
+          "layout": 9,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 15,
+          "layout": 4,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 16,
+          "layout": 7,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 17,
+          "layout": 11,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 18,
+          "layout": 6,
+          "stage": "change",
+          "kind": "exact",
+          "prediction": [
+            "stamp",
+            8
+          ],
+          "legal": true,
+          "form": "click"
+        },
+        {
+          "id": 19,
+          "layout": 7,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 20,
+          "layout": 6,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 21,
+          "layout": 2,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 22,
+          "layout": 4,
+          "stage": "change",
+          "kind": "misdirected",
+          "prediction": [
+            "stamp",
+            3
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 23,
+          "layout": 7,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 24,
+          "layout": 11,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 25,
+          "layout": 5,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 26,
+          "layout": 0,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 27,
+          "layout": 2,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 28,
+          "layout": 7,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 29,
+          "layout": 8,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 30,
+          "layout": 5,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 31,
+          "layout": 3,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 32,
+          "layout": 10,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 33,
+          "layout": 8,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 34,
+          "layout": 4,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 35,
+          "layout": 5,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 36,
+          "layout": 11,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 37,
+          "layout": 6,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 38,
+          "layout": 3,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 39,
+          "layout": 3,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 40,
+          "layout": 3,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 41,
+          "layout": 9,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 42,
+          "layout": 0,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 43,
+          "layout": 10,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 44,
+          "layout": 0,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "stamp",
+            7
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 45,
+          "layout": 1,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "Voice",
+            3
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 46,
+          "layout": 5,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 47,
+          "layout": 1,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        }
+      ],
+      [
+        {
+          "id": 0,
+          "layout": 4,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 1,
+          "layout": 1,
+          "stage": "done",
+          "kind": "alternative",
+          "prediction": "done",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 2,
+          "layout": 1,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 3,
+          "layout": 2,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 4,
+          "layout": 9,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 5,
+          "layout": 11,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 6,
+          "layout": 6,
+          "stage": "save",
+          "kind": "alternative",
+          "prediction": "save",
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 7,
+          "layout": 8,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 8,
+          "layout": 0,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 9,
+          "layout": 2,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 10,
+          "layout": 10,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 11,
+          "layout": 8,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 12,
+          "layout": 9,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 13,
+          "layout": 10,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 14,
+          "layout": 9,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 15,
+          "layout": 4,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 16,
+          "layout": 7,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 17,
+          "layout": 11,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 18,
+          "layout": 6,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "stamp",
+            8
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 19,
+          "layout": 7,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 20,
+          "layout": 6,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 21,
+          "layout": 2,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 22,
+          "layout": 4,
+          "stage": "change",
+          "kind": "misdirected",
+          "prediction": [
+            "stamp",
+            3
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 23,
+          "layout": 7,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 24,
+          "layout": 11,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 25,
+          "layout": 5,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 26,
+          "layout": 0,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 27,
+          "layout": 2,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 28,
+          "layout": 7,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 29,
+          "layout": 8,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 30,
+          "layout": 5,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "Voice",
+            1
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 31,
+          "layout": 3,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 32,
+          "layout": 10,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 33,
+          "layout": 8,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 34,
+          "layout": 4,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 35,
+          "layout": 5,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 36,
+          "layout": 11,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 37,
+          "layout": 6,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 38,
+          "layout": 3,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 39,
+          "layout": 3,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 40,
+          "layout": 3,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 41,
+          "layout": 9,
+          "stage": "change",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 42,
+          "layout": 0,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 43,
+          "layout": 10,
+          "stage": "done",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 44,
+          "layout": 0,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "stamp",
+            7
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 45,
+          "layout": 1,
+          "stage": "change",
+          "kind": "alternative",
+          "prediction": [
+            "Voice",
+            3
+          ],
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 46,
+          "layout": 5,
+          "stage": "save",
+          "kind": "ambiguous",
+          "prediction": null,
+          "legal": false,
+          "form": "invalid"
+        },
+        {
+          "id": 47,
+          "layout": 1,
+          "stage": "save",
+          "kind": "alternative",
+          "prediction": "save",
+          "legal": false,
+          "form": "invalid"
+        }
+      ]
+    ],
+    "labels": [
+      "Pi",
+      "Amplify",
+      "Bound",
+      "Orthogonal",
+      "Address"
+    ]
+  }
+}

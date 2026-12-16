@@ -1,0 +1,5 @@
+The screenshot displays a right-pointing chevron drawn in Sketchbook using the active pen. The shape consists of two straight line segments meeting at a vertex pointing to the right, with both segments appearing equal in length and angled at approximately 45 degrees relative to the vertical. The drawing is large and continuous, forming a single stroke without breaks. The status bar confirms 'Pen selected'.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[256,310],[403,571],[256,832]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

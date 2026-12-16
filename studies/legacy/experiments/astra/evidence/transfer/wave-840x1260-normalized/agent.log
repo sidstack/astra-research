@@ -1,0 +1,5 @@
+The canvas displays a capital W drawn in blue using four equal diagonal segments at approximately 45 degrees, with both valleys at the same height. The shape is large and neat, rendered as a single continuous stroke, consistent with the executed inputs.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[220,300],[360,600],[500,300],[640,600],[780,300]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

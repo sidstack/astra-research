@@ -1,0 +1,451 @@
+{
+  "ctrl": {
+    "scores": {
+      "ground": {
+        "n": 52,
+        "hit": 35,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "views": {
+        "n": 5,
+        "hit": 3,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "text": {
+        "n": 6,
+        "hit": 4,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "pixels": {
+        "n": 24,
+        "hit": 5,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "normalized": {
+        "n": 24,
+        "hit": 2,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "motion": {
+        "n": 32,
+        "hit": 30,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "rescue": {
+        "n": 1,
+        "hit": 0,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      }
+    },
+    "median_ms": {
+      "ground": 1114.145,
+      "views": 164,
+      "text": 59.230000000000004,
+      "draw": 428.71681549877394
+    }
+  },
+  "delta": {
+    "scores": {
+      "ground": {
+        "n": 52,
+        "hit": 35,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "views": {
+        "n": 5,
+        "hit": 3,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "text": {
+        "n": 6,
+        "hit": 4,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "pixels": {
+        "n": 24,
+        "hit": 5,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "normalized": {
+        "n": 24,
+        "hit": 2,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "motion": {
+        "n": 32,
+        "hit": 30,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "rescue": {
+        "n": 1,
+        "hit": 0,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      }
+    },
+    "median_ms": {
+      "ground": 1127.38,
+      "views": 166,
+      "text": 55.055,
+      "draw": 423.58709950349294
+    }
+  },
+  "neighbor": {
+    "scores": {
+      "ground": {
+        "n": 52,
+        "hit": 35,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "views": {
+        "n": 5,
+        "hit": 3,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "text": {
+        "n": 6,
+        "hit": 4,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "pixels": {
+        "n": 24,
+        "hit": 5,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "normalized": {
+        "n": 24,
+        "hit": 2,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "motion": {
+        "n": 32,
+        "hit": 30,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "rescue": {
+        "n": 1,
+        "hit": 0,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      }
+    },
+    "median_ms": {
+      "ground": 1128.585,
+      "views": 161,
+      "text": 57.06,
+      "draw": 423.2080074980331
+    }
+  },
+  "rank": {
+    "scores": {
+      "ground": {
+        "n": 52,
+        "hit": 35,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "views": {
+        "n": 5,
+        "hit": 3,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "text": {
+        "n": 6,
+        "hit": 5,
+        "gain": [
+          3
+        ],
+        "loss": [],
+        "p": 1
+      },
+      "pixels": {
+        "n": 24,
+        "hit": 5,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "normalized": {
+        "n": 24,
+        "hit": 1,
+        "gain": [],
+        "loss": [
+          3
+        ],
+        "p": 1
+      },
+      "motion": {
+        "n": 32,
+        "hit": 32,
+        "gain": [
+          1,
+          24
+        ],
+        "loss": [],
+        "p": 0.5
+      },
+      "rescue": {
+        "n": 1,
+        "hit": 1,
+        "gain": [
+          0
+        ],
+        "loss": [],
+        "p": 1
+      }
+    },
+    "median_ms": {
+      "ground": 1121.02,
+      "views": 166,
+      "text": 57.17,
+      "draw": 424.1400739992969
+    }
+  },
+  "protected": {
+    "scores": {
+      "ground": {
+        "n": 52,
+        "hit": 35,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "views": {
+        "n": 5,
+        "hit": 3,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "text": {
+        "n": 6,
+        "hit": 5,
+        "gain": [
+          3
+        ],
+        "loss": [],
+        "p": 1
+      },
+      "pixels": {
+        "n": 24,
+        "hit": 5,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "normalized": {
+        "n": 24,
+        "hit": 1,
+        "gain": [],
+        "loss": [
+          3
+        ],
+        "p": 1
+      },
+      "motion": {
+        "n": 32,
+        "hit": 32,
+        "gain": [
+          1,
+          24
+        ],
+        "loss": [],
+        "p": 0.5
+      },
+      "rescue": {
+        "n": 1,
+        "hit": 1,
+        "gain": [
+          0
+        ],
+        "loss": [],
+        "p": 1
+      }
+    },
+    "median_ms": {
+      "ground": 1126.365,
+      "views": 154,
+      "text": 56.44,
+      "draw": 424.2522845015628
+    }
+  },
+  "ablate": {
+    "scores": {
+      "ground": {
+        "n": 52,
+        "hit": 35,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "views": {
+        "n": 5,
+        "hit": 3,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "text": {
+        "n": 6,
+        "hit": 5,
+        "gain": [
+          3
+        ],
+        "loss": [],
+        "p": 1
+      },
+      "pixels": {
+        "n": 24,
+        "hit": 5,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "normalized": {
+        "n": 24,
+        "hit": 1,
+        "gain": [],
+        "loss": [
+          3
+        ],
+        "p": 1
+      },
+      "motion": {
+        "n": 32,
+        "hit": 32,
+        "gain": [
+          1,
+          24
+        ],
+        "loss": [],
+        "p": 0.5
+      },
+      "rescue": {
+        "n": 1,
+        "hit": 1,
+        "gain": [
+          0
+        ],
+        "loss": [],
+        "p": 1
+      }
+    },
+    "median_ms": {
+      "ground": 1126.745,
+      "views": 164,
+      "text": 55.765,
+      "draw": 424.55993400290026
+    }
+  },
+  "shared": {
+    "scores": {
+      "ground": {
+        "n": 52,
+        "hit": 35,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "views": {
+        "n": 5,
+        "hit": 3,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "text": {
+        "n": 6,
+        "hit": 5,
+        "gain": [
+          3
+        ],
+        "loss": [],
+        "p": 1
+      },
+      "pixels": {
+        "n": 24,
+        "hit": 6,
+        "gain": [
+          14
+        ],
+        "loss": [],
+        "p": 1
+      },
+      "normalized": {
+        "n": 24,
+        "hit": 2,
+        "gain": [],
+        "loss": [],
+        "p": 1
+      },
+      "motion": {
+        "n": 32,
+        "hit": 32,
+        "gain": [
+          1,
+          24
+        ],
+        "loss": [],
+        "p": 0.5
+      },
+      "rescue": {
+        "n": 1,
+        "hit": 1,
+        "gain": [
+          0
+        ],
+        "loss": [],
+        "p": 1
+      }
+    },
+    "median_ms": {
+      "ground": 1126.325,
+      "views": 161,
+      "text": 56.985,
+      "draw": 421.8688875043881
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "sha256": "131c4802eaa4ad9a777a30457145a8beae5d8f29ad38257c31b24900da85cce2",
+  "metrics": {
+    "config": {
+      "dataset": "compass",
+      "sha": "f30de302c4d6655db9c7679663b9d2687eed6b513ce34cf0e3da88a4710b4ba7",
+      "model": "qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k",
+      "endpoint": "resident",
+      "artifact": null,
+      "effort": "off",
+      "prompt": "Use the image to answer the question. Return only the integer option number from 0 to 3.",
+      "temperature": 0,
+      "timeout": 120,
+      "max_tokens": 16,
+      "runner": "8bb7c640816b9136bb2f821a4fb7dbdbb2d6bab07ab06795ec8dc171185dc32d"
+    },
+    "score": {
+      "overall": {
+        "n": 56,
+        "correct": 17,
+        "groups": 14,
+        "complete": 0,
+        "constant": 5,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 139.95499999999998,
+        "p95_ms": 144.42,
+        "false_accepts": 0,
+        "changed": 6,
+        "false_rejects": 2,
+        "identical": 2
+      },
+      "abstraction": {
+        "n": 8,
+        "correct": 2,
+        "groups": 2,
+        "complete": 0,
+        "constant": 1,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 138.84,
+        "p95_ms": 141.02
+      },
+      "depth": {
+        "n": 8,
+        "correct": 6,
+        "groups": 2,
+        "complete": 0,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 137.76,
+        "p95_ms": 144.14
+      },
+      "perception": {
+        "n": 8,
+        "correct": 4,
+        "groups": 2,
+        "complete": 0,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 137.215,
+        "p95_ms": 143.15
+      },
+      "simulation": {
+        "n": 8,
+        "correct": 1,
+        "groups": 2,
+        "complete": 0,
+        "constant": 0,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 142.05,
+        "p95_ms": 144.4
+      },
+      "spatial": {
+        "n": 8,
+        "correct": 1,
+        "groups": 2,
+        "complete": 0,
+        "constant": 1,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 138.315,
+        "p95_ms": 141.73
+      },
+      "tracking": {
+        "n": 8,
+        "correct": 2,
+        "groups": 2,
+        "complete": 0,
+        "constant": 2,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 140.66,
+        "p95_ms": 179.24
+      },
+      "verification": {
+        "n": 8,
+        "correct": 1,
+        "groups": 2,
+        "complete": 0,
+        "constant": 1,
+        "invalid": 0,
+        "transport": 0,
+        "median_ms": 141.235,
+        "p95_ms": 144.42,
+        "false_accepts": 0,
+        "changed": 6,
+        "false_rejects": 2,
+        "identical": 2
+      }
+    }
+  }
+}

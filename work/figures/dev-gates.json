@@ -1,0 +1,4876 @@
+{
+  "sha256": "76cbafdcf96d4ecebb16514dafac124a6d38aa9b6c6e727527398036ad5dec01",
+  "metrics": {
+    "rows": [
+      {
+        "arm": "stock",
+        "guard": {
+          "tools": 16,
+          "language": 15,
+          "grounding": 16,
+          "reasoning": 12,
+          "coding": 3,
+          "generation": 5
+        },
+        "repeat": {
+          "overall": {
+            "n": 168,
+            "correct": 67,
+            "groups": 42,
+            "complete": 5,
+            "constant": 15,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 156.945,
+            "p95_ms": 166.86,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          },
+          "abstraction": {
+            "n": 24,
+            "correct": 6,
+            "groups": 6,
+            "complete": 0,
+            "constant": 1,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 155.34,
+            "p95_ms": 166.12
+          },
+          "depth": {
+            "n": 24,
+            "correct": 23,
+            "groups": 6,
+            "complete": 5,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.64499999999998,
+            "p95_ms": 171.88
+          },
+          "perception": {
+            "n": 24,
+            "correct": 13,
+            "groups": 6,
+            "complete": 0,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 155.43,
+            "p95_ms": 163.46
+          },
+          "simulation": {
+            "n": 24,
+            "correct": 10,
+            "groups": 6,
+            "complete": 0,
+            "constant": 2,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 157.01999999999998,
+            "p95_ms": 162.94
+          },
+          "spatial": {
+            "n": 24,
+            "correct": 3,
+            "groups": 6,
+            "complete": 0,
+            "constant": 2,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 155.53,
+            "p95_ms": 166.59
+          },
+          "tracking": {
+            "n": 24,
+            "correct": 7,
+            "groups": 6,
+            "complete": 0,
+            "constant": 5,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.76,
+            "p95_ms": 167.9
+          },
+          "verification": {
+            "n": 24,
+            "correct": 5,
+            "groups": 6,
+            "complete": 0,
+            "constant": 5,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 156.78,
+            "p95_ms": 164.75,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          }
+        },
+        "desktop": {
+          "n": 24,
+          "steps": 140,
+          "invalid": 88,
+          "success": 2,
+          "premature": 0,
+          "done": 2,
+          "saved": 16,
+          "first": 10,
+          "median": 205.78,
+          "p95": 324.32,
+          "mean_episode": 1280.98
+        },
+        "episodes": [
+          {
+            "app": "shelf",
+            "id": 0,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 5,
+            "first": false,
+            "steps": 6,
+            "times": [
+              415.39,
+              211.76,
+              213.24,
+              199.83,
+              203.71,
+              211.02
+            ],
+            "trajectory": "c7ff20721e51a21b7d1e0abc9e5f5a92424affd6debbcd98f2665ff4698b7c42"
+          },
+          {
+            "app": "shelf",
+            "id": 1,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              217.35,
+              199.69,
+              214.76,
+              200.21,
+              187.36,
+              205.39
+            ],
+            "trajectory": "3114ed93f2880ae0106899363e12c7f26564860872b0d75c73fdfcc72cf1fadc"
+          },
+          {
+            "app": "wires",
+            "id": 2,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              206.33,
+              218.16,
+              211.0,
+              187.07,
+              203.79,
+              206.5
+            ],
+            "trajectory": "15fbaae4fdc148d4a30d3811ce03ac261520a4dc252c0cb8efca12bf798acb4f"
+          },
+          {
+            "app": "shelf",
+            "id": 3,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              184.97,
+              196.42,
+              184.36,
+              194.01,
+              212.4,
+              266.24
+            ],
+            "trajectory": "10fbc4350104882081c7bfa42fefaf26479b7a19a9775ded073ab5ac024a87ea"
+          },
+          {
+            "app": "wires",
+            "id": 4,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 0,
+            "first": true,
+            "steps": 6,
+            "times": [
+              202.34,
+              203.56,
+              207.86,
+              196.04,
+              210.7,
+              198.6
+            ],
+            "trajectory": "6d7a0fa164e49a5013f71dc8f6d547050a86d1aa58b3612aea2cc061604c9f0b"
+          },
+          {
+            "app": "wires",
+            "id": 5,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              205.33,
+              205.49,
+              211.34,
+              159.56,
+              174.88,
+              316.82
+            ],
+            "trajectory": "d4c25912366c4280f0a429aa0aab4b0d0a53fcc753418f30b03bc02eb36f5fcf"
+          },
+          {
+            "app": "wires",
+            "id": 6,
+            "success": true,
+            "done": true,
+            "premature": false,
+            "saved": true,
+            "invalid": 0,
+            "first": true,
+            "steps": 4,
+            "times": [
+              192.4,
+              188.68,
+              196.8,
+              154.12
+            ],
+            "trajectory": "d4122d2bd43f0f56bc051d72bd56a9c0b721ebde31f792863450cd7fdc9065a0"
+          },
+          {
+            "app": "shelf",
+            "id": 7,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              369.86,
+              214.57,
+              205.13,
+              216.19,
+              186.81,
+              218.08
+            ],
+            "trajectory": "9dbcf7becdf50a6800afe8760dcacf682df18fa748d958d3cbc5145ba7d9c7f0"
+          },
+          {
+            "app": "wires",
+            "id": 8,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              208.56,
+              207.92,
+              284.38,
+              206.42,
+              400.6,
+              407.48
+            ],
+            "trajectory": "372e4495a21f8fe8c9f37c4a213d27363b215922a4383f69cf005b6a3f1cb4ea"
+          },
+          {
+            "app": "wires",
+            "id": 9,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              437.35,
+              204.79,
+              218.35,
+              196.48,
+              198.96,
+              205.65
+            ],
+            "trajectory": "5e02fb71e1059ed3b536942ceb7551319e284f5b333da82d712922dd7bff5bd3"
+          },
+          {
+            "app": "wires",
+            "id": 10,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              213.49,
+              204.06,
+              214.04,
+              196.77,
+              205.51,
+              312.82
+            ],
+            "trajectory": "bbf80736020e1686e1ef841047f4cbcfe46e6bda6a792272211f021383059e57"
+          },
+          {
+            "app": "wires",
+            "id": 11,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 2,
+            "first": true,
+            "steps": 6,
+            "times": [
+              193.39,
+              195.71,
+              199.79,
+              163.33,
+              206.12,
+              389.88
+            ],
+            "trajectory": "2ea2378b646c85e4f6776a47c3f6e844f49613433f8cfc48661b6aa3a114c1b7"
+          },
+          {
+            "app": "wires",
+            "id": 12,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              218.03,
+              211.38,
+              205.26,
+              212.34,
+              213.27,
+              215.47
+            ],
+            "trajectory": "158725983642a1e6e9c3a94d2d956d7fe54930cca9d8d9c28e2f337ac23b951f"
+          },
+          {
+            "app": "wires",
+            "id": 13,
+            "success": true,
+            "done": true,
+            "premature": false,
+            "saved": true,
+            "invalid": 0,
+            "first": true,
+            "steps": 4,
+            "times": [
+              193.98,
+              210.92,
+              203.42,
+              167.52
+            ],
+            "trajectory": "34a7ea44e532baf09936c62f6b342c73d9203bc6db4ba13bc9f77e347c3466f8"
+          },
+          {
+            "app": "shelf",
+            "id": 14,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              207.52,
+              200.8,
+              195.79,
+              283.64,
+              293.55,
+              287.47
+            ],
+            "trajectory": "845158e03de9b5aaa6f43d16731efce62c0abc7422f04caaa05d4ca48dcdaa9a"
+          },
+          {
+            "app": "shelf",
+            "id": 15,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              198.91,
+              205.8,
+              205.98,
+              216.03,
+              222.7,
+              211.14
+            ],
+            "trajectory": "6a7e1f79b2c3d3c8b5e443e18ceadf244f7daa7129a3d69933fc87e2aefd1e7d"
+          },
+          {
+            "app": "wires",
+            "id": 16,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              201.2,
+              204.69,
+              204.71,
+              170.12,
+              163.22,
+              211.52
+            ],
+            "trajectory": "1f6c32e47f6eb61dab3be97751ab2cbdfbdf4897686344e7dd4e7fd73be68a60"
+          },
+          {
+            "app": "shelf",
+            "id": 17,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              216.24,
+              201.15,
+              213.01,
+              260.9,
+              208.01,
+              190.73
+            ],
+            "trajectory": "1849d019f8984fc59d7f3477c3495e7a437411f15016ae2a99649ab84bf85624"
+          },
+          {
+            "app": "shelf",
+            "id": 18,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              179.39,
+              215.74,
+              212.17,
+              202.76,
+              201.21,
+              199.09
+            ],
+            "trajectory": "ad3a9e998c4d07d3b87d32a0506500b2402f00b904a675cfb070d55352f3c209"
+          },
+          {
+            "app": "shelf",
+            "id": 19,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              200.41,
+              226.35,
+              222.31,
+              224.54,
+              208.57,
+              322.93
+            ],
+            "trajectory": "2b487b01fae92c897acb31e9f71a62132958762d11a1588d5ffa43150b200719"
+          },
+          {
+            "app": "shelf",
+            "id": 20,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": true,
+            "steps": 6,
+            "times": [
+              206.93,
+              198.29,
+              179.87,
+              185.46,
+              222.75,
+              218.03
+            ],
+            "trajectory": "743426e87c443272198290744d0ff6533cac7432ffdbff29ea1369d03f36a203"
+          },
+          {
+            "app": "shelf",
+            "id": 21,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 5,
+            "first": false,
+            "steps": 6,
+            "times": [
+              201.23,
+              205.76,
+              202.88,
+              203.1,
+              216.76,
+              201.3
+            ],
+            "trajectory": "06b96e208ecfb2582072ec61c91de4c15978eaaa219c0e3ef9e1d506bb701bf6"
+          },
+          {
+            "app": "shelf",
+            "id": 22,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              205.34,
+              201.12,
+              208.48,
+              197.32,
+              213.86,
+              280.69
+            ],
+            "trajectory": "820fe4a6d5208d73f4efd7139ea47dcee0773d10487251820aa41254f03302e5"
+          },
+          {
+            "app": "wires",
+            "id": 23,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              193.15,
+              201.75,
+              207.81,
+              407.0,
+              160.53,
+              324.32
+            ],
+            "trajectory": "26042b77e3e76c30d26c67cafe1df467c95488a89c136a797097fedb9b160168"
+          }
+        ]
+      },
+      {
+        "arm": "roundtrip",
+        "guard": {
+          "tools": 16,
+          "language": 15,
+          "grounding": 16,
+          "reasoning": 12,
+          "coding": 3,
+          "generation": 5
+        },
+        "repeat": {
+          "overall": {
+            "n": 168,
+            "correct": 67,
+            "groups": 42,
+            "complete": 5,
+            "constant": 15,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.805,
+            "p95_ms": 169.97,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          },
+          "abstraction": {
+            "n": 24,
+            "correct": 6,
+            "groups": 6,
+            "complete": 0,
+            "constant": 1,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 157.73000000000002,
+            "p95_ms": 165.05
+          },
+          "depth": {
+            "n": 24,
+            "correct": 23,
+            "groups": 6,
+            "complete": 5,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 160.47,
+            "p95_ms": 168.95
+          },
+          "perception": {
+            "n": 24,
+            "correct": 13,
+            "groups": 6,
+            "complete": 0,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 156.595,
+            "p95_ms": 167.6
+          },
+          "simulation": {
+            "n": 24,
+            "correct": 10,
+            "groups": 6,
+            "complete": 0,
+            "constant": 2,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 162.88,
+            "p95_ms": 171.7
+          },
+          "spatial": {
+            "n": 24,
+            "correct": 3,
+            "groups": 6,
+            "complete": 0,
+            "constant": 2,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 158.75,
+            "p95_ms": 163.89
+          },
+          "tracking": {
+            "n": 24,
+            "correct": 7,
+            "groups": 6,
+            "complete": 0,
+            "constant": 5,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 161.39999999999998,
+            "p95_ms": 171.36
+          },
+          "verification": {
+            "n": 24,
+            "correct": 5,
+            "groups": 6,
+            "complete": 0,
+            "constant": 5,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.85000000000002,
+            "p95_ms": 170.5,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          }
+        },
+        "desktop": {
+          "n": 24,
+          "steps": 140,
+          "invalid": 88,
+          "success": 2,
+          "premature": 0,
+          "done": 2,
+          "saved": 16,
+          "first": 10,
+          "median": 204.68,
+          "p95": 329.95,
+          "mean_episode": 1277.65
+        },
+        "episodes": [
+          {
+            "app": "shelf",
+            "id": 0,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 5,
+            "first": false,
+            "steps": 6,
+            "times": [
+              420.47,
+              211.03,
+              204.01,
+              197.74,
+              209.49,
+              211.13
+            ],
+            "trajectory": "c7ff20721e51a21b7d1e0abc9e5f5a92424affd6debbcd98f2665ff4698b7c42"
+          },
+          {
+            "app": "shelf",
+            "id": 1,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              221.91,
+              205.65,
+              215.24,
+              204.28,
+              203.65,
+              207.06
+            ],
+            "trajectory": "3114ed93f2880ae0106899363e12c7f26564860872b0d75c73fdfcc72cf1fadc"
+          },
+          {
+            "app": "wires",
+            "id": 2,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              220.34,
+              219.54,
+              204.73,
+              177.74,
+              199.51,
+              197.02
+            ],
+            "trajectory": "15fbaae4fdc148d4a30d3811ce03ac261520a4dc252c0cb8efca12bf798acb4f"
+          },
+          {
+            "app": "shelf",
+            "id": 3,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              190.17,
+              205.73,
+              185.55,
+              198.75,
+              205.9,
+              263.5
+            ],
+            "trajectory": "10fbc4350104882081c7bfa42fefaf26479b7a19a9775ded073ab5ac024a87ea"
+          },
+          {
+            "app": "wires",
+            "id": 4,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 0,
+            "first": true,
+            "steps": 6,
+            "times": [
+              187.1,
+              200.89,
+              203.0,
+              202.7,
+              205.81,
+              202.2
+            ],
+            "trajectory": "6d7a0fa164e49a5013f71dc8f6d547050a86d1aa58b3612aea2cc061604c9f0b"
+          },
+          {
+            "app": "wires",
+            "id": 5,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              205.22,
+              195.65,
+              202.79,
+              174.22,
+              166.29,
+              329.95
+            ],
+            "trajectory": "d4c25912366c4280f0a429aa0aab4b0d0a53fcc753418f30b03bc02eb36f5fcf"
+          },
+          {
+            "app": "wires",
+            "id": 6,
+            "success": true,
+            "done": true,
+            "premature": false,
+            "saved": true,
+            "invalid": 0,
+            "first": true,
+            "steps": 4,
+            "times": [
+              203.95,
+              202.93,
+              203.46,
+              171.79
+            ],
+            "trajectory": "d4122d2bd43f0f56bc051d72bd56a9c0b721ebde31f792863450cd7fdc9065a0"
+          },
+          {
+            "app": "shelf",
+            "id": 7,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              371.9,
+              201.88,
+              218.89,
+              214.64,
+              191.55,
+              211.77
+            ],
+            "trajectory": "9dbcf7becdf50a6800afe8760dcacf682df18fa748d958d3cbc5145ba7d9c7f0"
+          },
+          {
+            "app": "wires",
+            "id": 8,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              197.01,
+              214.13,
+              296.6,
+              202.95,
+              396.09,
+              408.53
+            ],
+            "trajectory": "372e4495a21f8fe8c9f37c4a213d27363b215922a4383f69cf005b6a3f1cb4ea"
+          },
+          {
+            "app": "wires",
+            "id": 9,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              430.61,
+              211.32,
+              221.01,
+              204.69,
+              209.04,
+              192.15
+            ],
+            "trajectory": "5e02fb71e1059ed3b536942ceb7551319e284f5b333da82d712922dd7bff5bd3"
+          },
+          {
+            "app": "wires",
+            "id": 10,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              199.89,
+              219.91,
+              219.77,
+              196.46,
+              211.91,
+              328.61
+            ],
+            "trajectory": "bbf80736020e1686e1ef841047f4cbcfe46e6bda6a792272211f021383059e57"
+          },
+          {
+            "app": "wires",
+            "id": 11,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 2,
+            "first": true,
+            "steps": 6,
+            "times": [
+              201.55,
+              198.75,
+              201.26,
+              170.96,
+              206.05,
+              390.91
+            ],
+            "trajectory": "2ea2378b646c85e4f6776a47c3f6e844f49613433f8cfc48661b6aa3a114c1b7"
+          },
+          {
+            "app": "wires",
+            "id": 12,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              219.69,
+              204.01,
+              192.6,
+              204.02,
+              204.81,
+              214.45
+            ],
+            "trajectory": "158725983642a1e6e9c3a94d2d956d7fe54930cca9d8d9c28e2f337ac23b951f"
+          },
+          {
+            "app": "wires",
+            "id": 13,
+            "success": true,
+            "done": true,
+            "premature": false,
+            "saved": true,
+            "invalid": 0,
+            "first": true,
+            "steps": 4,
+            "times": [
+              194.76,
+              193.42,
+              195.16,
+              159.59
+            ],
+            "trajectory": "34a7ea44e532baf09936c62f6b342c73d9203bc6db4ba13bc9f77e347c3466f8"
+          },
+          {
+            "app": "shelf",
+            "id": 14,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              198.72,
+              199.82,
+              193.96,
+              275.73,
+              283.59,
+              282.82
+            ],
+            "trajectory": "845158e03de9b5aaa6f43d16731efce62c0abc7422f04caaa05d4ca48dcdaa9a"
+          },
+          {
+            "app": "shelf",
+            "id": 15,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              189.73,
+              204.84,
+              216.02,
+              204.67,
+              213.71,
+              209.36
+            ],
+            "trajectory": "6a7e1f79b2c3d3c8b5e443e18ceadf244f7daa7129a3d69933fc87e2aefd1e7d"
+          },
+          {
+            "app": "wires",
+            "id": 16,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              189.84,
+              205.63,
+              198.16,
+              174.46,
+              169.23,
+              207.6
+            ],
+            "trajectory": "1f6c32e47f6eb61dab3be97751ab2cbdfbdf4897686344e7dd4e7fd73be68a60"
+          },
+          {
+            "app": "shelf",
+            "id": 17,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              218.86,
+              212.35,
+              209.61,
+              247.16,
+              205.88,
+              184.09
+            ],
+            "trajectory": "1849d019f8984fc59d7f3477c3495e7a437411f15016ae2a99649ab84bf85624"
+          },
+          {
+            "app": "shelf",
+            "id": 18,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              176.42,
+              218.65,
+              211.24,
+              201.58,
+              201.44,
+              212.88
+            ],
+            "trajectory": "ad3a9e998c4d07d3b87d32a0506500b2402f00b904a675cfb070d55352f3c209"
+          },
+          {
+            "app": "shelf",
+            "id": 19,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              196.85,
+              219.52,
+              219.49,
+              220.74,
+              203.99,
+              327.18
+            ],
+            "trajectory": "2b487b01fae92c897acb31e9f71a62132958762d11a1588d5ffa43150b200719"
+          },
+          {
+            "app": "shelf",
+            "id": 20,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": true,
+            "steps": 6,
+            "times": [
+              211.57,
+              194.62,
+              168.43,
+              171.2,
+              210.28,
+              213.95
+            ],
+            "trajectory": "743426e87c443272198290744d0ff6533cac7432ffdbff29ea1369d03f36a203"
+          },
+          {
+            "app": "shelf",
+            "id": 21,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 5,
+            "first": false,
+            "steps": 6,
+            "times": [
+              204.84,
+              203.44,
+              197.69,
+              202.6,
+              221.86,
+              193.93
+            ],
+            "trajectory": "06b96e208ecfb2582072ec61c91de4c15978eaaa219c0e3ef9e1d506bb701bf6"
+          },
+          {
+            "app": "shelf",
+            "id": 22,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              203.58,
+              190.43,
+              193.25,
+              195.24,
+              212.24,
+              284.91
+            ],
+            "trajectory": "820fe4a6d5208d73f4efd7139ea47dcee0773d10487251820aa41254f03302e5"
+          },
+          {
+            "app": "wires",
+            "id": 23,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              196.63,
+              214.74,
+              204.48,
+              403.28,
+              174.97,
+              328.2
+            ],
+            "trajectory": "26042b77e3e76c30d26c67cafe1df467c95488a89c136a797097fedb9b160168"
+          }
+        ]
+      },
+      {
+        "arm": "refbase",
+        "guard": {
+          "tools": 16,
+          "language": 15,
+          "grounding": 16,
+          "reasoning": 12,
+          "coding": 3,
+          "generation": 6
+        },
+        "repeat": {
+          "overall": {
+            "n": 168,
+            "correct": 66,
+            "groups": 42,
+            "complete": 4,
+            "constant": 14,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.375,
+            "p95_ms": 169.63,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          },
+          "abstraction": {
+            "n": 24,
+            "correct": 5,
+            "groups": 6,
+            "complete": 0,
+            "constant": 1,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 158.05,
+            "p95_ms": 169.02
+          },
+          "depth": {
+            "n": 24,
+            "correct": 22,
+            "groups": 6,
+            "complete": 4,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 161.01999999999998,
+            "p95_ms": 171.36
+          },
+          "perception": {
+            "n": 24,
+            "correct": 14,
+            "groups": 6,
+            "complete": 0,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 158.015,
+            "p95_ms": 166.62
+          },
+          "simulation": {
+            "n": 24,
+            "correct": 8,
+            "groups": 6,
+            "complete": 0,
+            "constant": 2,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.985,
+            "p95_ms": 167.68
+          },
+          "spatial": {
+            "n": 24,
+            "correct": 4,
+            "groups": 6,
+            "complete": 0,
+            "constant": 1,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.255,
+            "p95_ms": 163.99
+          },
+          "tracking": {
+            "n": 24,
+            "correct": 6,
+            "groups": 6,
+            "complete": 0,
+            "constant": 6,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 160.035,
+            "p95_ms": 166.73
+          },
+          "verification": {
+            "n": 24,
+            "correct": 7,
+            "groups": 6,
+            "complete": 0,
+            "constant": 4,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 161.04500000000002,
+            "p95_ms": 172.88,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          }
+        },
+        "desktop": {
+          "n": 24,
+          "steps": 142,
+          "invalid": 76,
+          "success": 2,
+          "premature": 0,
+          "done": 2,
+          "saved": 23,
+          "first": 6,
+          "median": 206.2,
+          "p95": 303.61,
+          "mean_episode": 1278.1
+        },
+        "episodes": [
+          {
+            "app": "shelf",
+            "id": 0,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              202.16,
+              193.53,
+              209.76,
+              200.84,
+              193.67,
+              318.61
+            ],
+            "trajectory": "5878e7edff07a805cd73c29ff64142875dc29b9d51172e1a833ac9e983144ee0"
+          },
+          {
+            "app": "shelf",
+            "id": 1,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              198.02,
+              185.32,
+              212.56,
+              212.41,
+              197.9,
+              171.27
+            ],
+            "trajectory": "f5d7cbdbb7f46490b25f2ff96ed9dcc41b1ad01755b7afe3d8a21f8c5129e930"
+          },
+          {
+            "app": "wires",
+            "id": 2,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              222.91,
+              217.98,
+              210.77,
+              212.71,
+              210.5,
+              224.14
+            ],
+            "trajectory": "aac179909293b1116d032c4df6d98f5f52afc2af4b0983f16c5514c47f3e8bc8"
+          },
+          {
+            "app": "shelf",
+            "id": 3,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              211.82,
+              202.18,
+              215.14,
+              218.08,
+              212.6,
+              283.09
+            ],
+            "trajectory": "452f82db4bb2f3c96f1569c3990282d44abd91bb2dff54fa342130bae610ab56"
+          },
+          {
+            "app": "wires",
+            "id": 4,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 2,
+            "first": true,
+            "steps": 6,
+            "times": [
+              198.35,
+              199.43,
+              206.09,
+              219.38,
+              208.57,
+              170.15
+            ],
+            "trajectory": "0025b7c5498e9ef0314de2fa30e93e3c0a28dc4b21380038928f00b0406daf7b"
+          },
+          {
+            "app": "wires",
+            "id": 5,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 2,
+            "first": false,
+            "steps": 6,
+            "times": [
+              223.76,
+              199.76,
+              222.63,
+              204.87,
+              201.21,
+              204.52
+            ],
+            "trajectory": "ec858572775b8e0402ea76ffdfa2a71aef27a093015cc8633ba7693851b5eb11"
+          },
+          {
+            "app": "wires",
+            "id": 6,
+            "success": true,
+            "done": true,
+            "premature": false,
+            "saved": true,
+            "invalid": 0,
+            "first": true,
+            "steps": 4,
+            "times": [
+              209.02,
+              198.23,
+              205.39,
+              174.03
+            ],
+            "trajectory": "e5e54485db365e795a3753ae0b4fbcd6440ccc86ad5e25d5778e50f941ad4c48"
+          },
+          {
+            "app": "shelf",
+            "id": 7,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              226.21,
+              207.48,
+              210.89,
+              197.15,
+              262.07,
+              196.94
+            ],
+            "trajectory": "36e99a00bf21929f687b005a42b3aa4b3a9970c881be724d7707963bda1302f0"
+          },
+          {
+            "app": "wires",
+            "id": 8,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 1,
+            "first": true,
+            "steps": 6,
+            "times": [
+              200.67,
+              209.31,
+              200.61,
+              203.75,
+              207.49,
+              226.42
+            ],
+            "trajectory": "87429330105f0ba81117b2fe3481a01215ed15ba26cfb14d3f585e70a90993b7"
+          },
+          {
+            "app": "wires",
+            "id": 9,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              438.89,
+              209.78,
+              224.59,
+              209.42,
+              205.07,
+              228.64
+            ],
+            "trajectory": "b902813606b59e6af9edfd6124c19fc4cc22b4913aa4daa82283bb590060958d"
+          },
+          {
+            "app": "wires",
+            "id": 10,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              222.94,
+              225.39,
+              205.08,
+              212.18,
+              176.51,
+              442.41
+            ],
+            "trajectory": "e32d21f235e483fcc2a2d504b86e453bca123c0d58ad4c851db2455fd27256bf"
+          },
+          {
+            "app": "wires",
+            "id": 11,
+            "success": true,
+            "done": true,
+            "premature": false,
+            "saved": true,
+            "invalid": 1,
+            "first": true,
+            "steps": 6,
+            "times": [
+              213.55,
+              206.32,
+              216.33,
+              170.23,
+              208.37,
+              171.92
+            ],
+            "trajectory": "0c8d0d1106c4185212b87f40f379ef9b70d7cab883c896446e418fc974cec6af"
+          },
+          {
+            "app": "wires",
+            "id": 12,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              205.07,
+              223.58,
+              181.5,
+              216.03,
+              203.94,
+              205.03
+            ],
+            "trajectory": "97703f1fb044bab582f38510ab68ba137ce90a5cde2dad468c1e965a00a2900c"
+          },
+          {
+            "app": "wires",
+            "id": 13,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              330.96,
+              216.08,
+              199.75,
+              197.8,
+              171.46,
+              176.65
+            ],
+            "trajectory": "fc5c5cc96fe177d067ff8795bacc2778dfb7c3b5f236e0843db45e7c346fcb30"
+          },
+          {
+            "app": "shelf",
+            "id": 14,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              198.55,
+              199.85,
+              204.43,
+              214.57,
+              202.76,
+              216.65
+            ],
+            "trajectory": "6a3b232d179915601c4b8b9dcbc4f42557be9597749ec009849695e0404f6000"
+          },
+          {
+            "app": "shelf",
+            "id": 15,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              193.28,
+              211.71,
+              202.4,
+              166.7,
+              194.86,
+              214.66
+            ],
+            "trajectory": "c9788cf4ed7d9454e3abd351c5d3cf65455062cf732711fd61a31c5c9632fad1"
+          },
+          {
+            "app": "wires",
+            "id": 16,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              200.74,
+              207.55,
+              210.06,
+              177.73,
+              403.36,
+              219.37
+            ],
+            "trajectory": "6db77467e8b4551742b8f83c3d9b67e34cba9b3a2f936698ed1f06fbeb9b0554"
+          },
+          {
+            "app": "shelf",
+            "id": 17,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              212.42,
+              215.73,
+              210.56,
+              199.4,
+              204.36,
+              208.16
+            ],
+            "trajectory": "1aa18751b8fab726afdb19852e363a8ba9ae74bcbfe88a13e35cf213564a2f7c"
+          },
+          {
+            "app": "shelf",
+            "id": 18,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              202.93,
+              415.16,
+              201.91,
+              215.1,
+              205.62,
+              271.22
+            ],
+            "trajectory": "1e01bb2f69954dcd43d086e0e4c1f8befbb4eafbe050f49aee6225cc3dbe29a0"
+          },
+          {
+            "app": "shelf",
+            "id": 19,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              192.78,
+              216.88,
+              200.33,
+              205.69,
+              324.84,
+              219.87
+            ],
+            "trajectory": "e30f6493f2f8708a5717026991fa1470c59da9dab15d161493a569e34fe865fd"
+          },
+          {
+            "app": "shelf",
+            "id": 20,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              219.13,
+              171.56,
+              196.85,
+              252.31,
+              203.97,
+              173.93
+            ],
+            "trajectory": "ae0c59c48205062c4c0dbdc2966a3045b2240ac51ccc98735c9a974f3994cd1a"
+          },
+          {
+            "app": "shelf",
+            "id": 21,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              213.87,
+              205.2,
+              205.54,
+              204.44,
+              296.35,
+              182.92
+            ],
+            "trajectory": "2b7b0235205cb9d15214a48f72cf18f9867ee102a08e91985a6b236e5fadc93e"
+          },
+          {
+            "app": "shelf",
+            "id": 22,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              234.12,
+              199.2,
+              206.71,
+              205.73,
+              209.21,
+              303.61
+            ],
+            "trajectory": "d94318c865d3580efaa135644b4a17c041cc2eea7d066ee39550e34749d7d894"
+          },
+          {
+            "app": "wires",
+            "id": 23,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 1,
+            "first": true,
+            "steps": 6,
+            "times": [
+              205.04,
+              200.68,
+              201.19,
+              161.51,
+              204.57,
+              206.63
+            ],
+            "trajectory": "40984428fdc45138c8bd2e385f580dc0d407828fa51068169d0f154ba4742e5c"
+          }
+        ]
+      },
+      {
+        "arm": "top-patch_high",
+        "guard": {
+          "tools": 16,
+          "language": 15,
+          "grounding": 16,
+          "reasoning": 12,
+          "coding": 3,
+          "generation": 5
+        },
+        "repeat": {
+          "overall": {
+            "n": 168,
+            "correct": 71,
+            "groups": 42,
+            "complete": 7,
+            "constant": 13,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 160.24,
+            "p95_ms": 169.71,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          },
+          "abstraction": {
+            "n": 24,
+            "correct": 7,
+            "groups": 6,
+            "complete": 0,
+            "constant": 3,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 156.7,
+            "p95_ms": 171.26
+          },
+          "depth": {
+            "n": 24,
+            "correct": 24,
+            "groups": 6,
+            "complete": 6,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 163.26,
+            "p95_ms": 169.71
+          },
+          "perception": {
+            "n": 24,
+            "correct": 15,
+            "groups": 6,
+            "complete": 1,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.61,
+            "p95_ms": 165.13
+          },
+          "simulation": {
+            "n": 24,
+            "correct": 7,
+            "groups": 6,
+            "complete": 0,
+            "constant": 1,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.995,
+            "p95_ms": 164.75
+          },
+          "spatial": {
+            "n": 24,
+            "correct": 5,
+            "groups": 6,
+            "complete": 0,
+            "constant": 2,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 160.505,
+            "p95_ms": 169.75
+          },
+          "tracking": {
+            "n": 24,
+            "correct": 6,
+            "groups": 6,
+            "complete": 0,
+            "constant": 2,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 163.725,
+            "p95_ms": 168.9
+          },
+          "verification": {
+            "n": 24,
+            "correct": 7,
+            "groups": 6,
+            "complete": 0,
+            "constant": 5,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.07,
+            "p95_ms": 173.83,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          }
+        },
+        "desktop": {
+          "n": 24,
+          "steps": 144,
+          "invalid": 95,
+          "success": 1,
+          "premature": 0,
+          "done": 1,
+          "saved": 15,
+          "first": 8,
+          "median": 205.12,
+          "p95": 342.6,
+          "mean_episode": 1300.17
+        },
+        "episodes": [
+          {
+            "app": "shelf",
+            "id": 0,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              207.89,
+              204.61,
+              212.82,
+              317.12,
+              214.39,
+              279.79
+            ],
+            "trajectory": "2e33ba9687405e595d1a8ab81dbeb1b6692f36bfcec5e69db9ac2f0bd82b397c"
+          },
+          {
+            "app": "shelf",
+            "id": 1,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              195.95,
+              197.15,
+              200.98,
+              203.58,
+              220.28,
+              216.5
+            ],
+            "trajectory": "809c7fba2b5dcbe1fb676b9eb8918456cbda5af85a89c61f3236f6748b019490"
+          },
+          {
+            "app": "wires",
+            "id": 2,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 2,
+            "first": true,
+            "steps": 6,
+            "times": [
+              212.75,
+              211.33,
+              197.24,
+              207.03,
+              204.42,
+              453.23
+            ],
+            "trajectory": "9b9ee02e8d2e5601dcbf7631b5f86bb9fe37899259fe4599ef0e36b7fb6a2c24"
+          },
+          {
+            "app": "shelf",
+            "id": 3,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              216.21,
+              222.79,
+              211.44,
+              220.96,
+              221.13,
+              201.29
+            ],
+            "trajectory": "a89a3e2e1f41db5fe5a7c09a152bf610a0d3fc5b199673bb49cc18c7f987aef6"
+          },
+          {
+            "app": "wires",
+            "id": 4,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              193.38,
+              208.63,
+              200.55,
+              171.52,
+              163.81,
+              209.91
+            ],
+            "trajectory": "1003f17e36b687bd4487339da8c0554ce85a1d4192d78ebaa127cefaba6a07bb"
+          },
+          {
+            "app": "wires",
+            "id": 5,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              196.43,
+              202.95,
+              197.6,
+              164.93,
+              411.77,
+              421.39
+            ],
+            "trajectory": "d1df2fe2478cd77124f91c9a80bf931be9e97a598323cc47ecf55b80f026e0bc"
+          },
+          {
+            "app": "wires",
+            "id": 6,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 5,
+            "first": false,
+            "steps": 6,
+            "times": [
+              212.88,
+              206.63,
+              206.65,
+              203.19,
+              217.37,
+              193.42
+            ],
+            "trajectory": "f59eab3ec52eb6b9ad34c800fcd063540a13e5edcdbf0654cdc96818c75e7542"
+          },
+          {
+            "app": "shelf",
+            "id": 7,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              268.54,
+              210.06,
+              208.61,
+              205.43,
+              211.12,
+              206.77
+            ],
+            "trajectory": "c3559cbe4c115f7164a8b6d83e613cc38249315d40028e7fe496ad674028942d"
+          },
+          {
+            "app": "wires",
+            "id": 8,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              191.27,
+              201.23,
+              213.19,
+              212.46,
+              204.74,
+              218.08
+            ],
+            "trajectory": "1a83d795f642e6e1c3f2a9fd8af038945dfafe82575228ed2d4c7082b430d9aa"
+          },
+          {
+            "app": "wires",
+            "id": 9,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              195.86,
+              201.48,
+              197.82,
+              285.69,
+              420.18,
+              342.6
+            ],
+            "trajectory": "f502def229ef3e1e6c555a0d82e6ce0070c2bf196a70fc45f688674c924cb37f"
+          },
+          {
+            "app": "wires",
+            "id": 10,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              198.62,
+              212.37,
+              195.68,
+              204.2,
+              195.65,
+              413.95
+            ],
+            "trajectory": "7ba8accf878ed098c20c24f376426a14c09ac0812b426a853b9a230a6ba978b4"
+          },
+          {
+            "app": "wires",
+            "id": 11,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 5,
+            "first": false,
+            "steps": 6,
+            "times": [
+              197.11,
+              199.84,
+              204.98,
+              204.58,
+              206.04,
+              202.5
+            ],
+            "trajectory": "6a99e9d6bff6deee587a342ae924196126f1643ce09fe14eb30cf67d8757cc8b"
+          },
+          {
+            "app": "wires",
+            "id": 12,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 2,
+            "first": true,
+            "steps": 6,
+            "times": [
+              216.22,
+              205.95,
+              201.26,
+              215.81,
+              198.96,
+              164.15
+            ],
+            "trajectory": "6fad2ed3c6df6812aa328aff45abe04b2c52fd031a928d1055f2a7d786db6c1c"
+          },
+          {
+            "app": "wires",
+            "id": 13,
+            "success": true,
+            "done": true,
+            "premature": false,
+            "saved": true,
+            "invalid": 2,
+            "first": false,
+            "steps": 6,
+            "times": [
+              212.14,
+              215.11,
+              200.15,
+              236.06,
+              209.55,
+              178.66
+            ],
+            "trajectory": "be4df2321f65c12f08ae86f6cabf0f582c56ac86f096519163aeda0e12ae7eab"
+          },
+          {
+            "app": "shelf",
+            "id": 14,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              193.48,
+              201.34,
+              206.06,
+              175.02,
+              173.4,
+              210.36
+            ],
+            "trajectory": "004ffdd0fa62edce72d00f7f7ed793103e21a2ed40ae7d8189d0d1d20c060614"
+          },
+          {
+            "app": "shelf",
+            "id": 15,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              191.34,
+              190.92,
+              205.18,
+              202.33,
+              199.59,
+              201.91
+            ],
+            "trajectory": "2398d145d2b4cc3295570f878930abac18a1af917bd2c198ae9b4ff845d99dba"
+          },
+          {
+            "app": "wires",
+            "id": 16,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              193.96,
+              210.68,
+              207.77,
+              166.9,
+              166.98,
+              163.31
+            ],
+            "trajectory": "86a0867f22642eb588ef13a183d3ee0fba908d40440782b319c693425e465b72"
+          },
+          {
+            "app": "shelf",
+            "id": 17,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              352.58,
+              212.3,
+              213.25,
+              198.32,
+              176.81,
+              210.73
+            ],
+            "trajectory": "4da02b855283805c4fca34c0bbb1e2b046210f93ba088966b4b99d43f7356be6"
+          },
+          {
+            "app": "shelf",
+            "id": 18,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              203.56,
+              205.53,
+              200.47,
+              195.59,
+              213.18,
+              204.2
+            ],
+            "trajectory": "d88111c3fe999a641dde1805baf59b299319478dbf5bdeb6f85808b5aa1d23fa"
+          },
+          {
+            "app": "shelf",
+            "id": 19,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              187.09,
+              202.69,
+              204.91,
+              188.04,
+              205.05,
+              206.23
+            ],
+            "trajectory": "1e184b13fdb7b06ffda52ffc1d4ee75f0708108a08eed96d06a52c3ce07aa2c2"
+          },
+          {
+            "app": "shelf",
+            "id": 20,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              193.99,
+              206.19,
+              411.47,
+              213.26,
+              170.62,
+              209.64
+            ],
+            "trajectory": "5e7e58e733bba87a47f282070f7816b7db95467bc420de17da466d08942d0ad5"
+          },
+          {
+            "app": "shelf",
+            "id": 21,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              322.71,
+              211.08,
+              201.97,
+              206.96,
+              216.25,
+              177.34
+            ],
+            "trajectory": "32abad6b10de767db05f1b3d97ec6d7398f76e44a028cdae49d90a49a415dfff"
+          },
+          {
+            "app": "shelf",
+            "id": 22,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              212.61,
+              207.5,
+              214.71,
+              203.13,
+              204.74,
+              175.55
+            ],
+            "trajectory": "cdf2169c33223541205491edaa41e45c6bd2383ff1f70dca4186cebb8e33659b"
+          },
+          {
+            "app": "wires",
+            "id": 23,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 1,
+            "first": true,
+            "steps": 6,
+            "times": [
+              200.45,
+              199.37,
+              209.11,
+              266.27,
+              203.74,
+              205.86
+            ],
+            "trajectory": "db25f3d3ef7f6dfa84544bc15005c0b5b8a18cd50639cc82e16bb71ff144b880"
+          }
+        ]
+      },
+      {
+        "arm": "top-gain_low",
+        "guard": {
+          "tools": 16,
+          "language": 15,
+          "grounding": 16,
+          "reasoning": 12,
+          "coding": 3,
+          "generation": 5
+        },
+        "repeat": {
+          "overall": {
+            "n": 168,
+            "correct": 67,
+            "groups": 42,
+            "complete": 5,
+            "constant": 18,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.73,
+            "p95_ms": 170.51,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          },
+          "abstraction": {
+            "n": 24,
+            "correct": 5,
+            "groups": 6,
+            "complete": 0,
+            "constant": 2,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 157.20999999999998,
+            "p95_ms": 164.41
+          },
+          "depth": {
+            "n": 24,
+            "correct": 23,
+            "groups": 6,
+            "complete": 5,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 162.35000000000002,
+            "p95_ms": 173.19
+          },
+          "perception": {
+            "n": 24,
+            "correct": 15,
+            "groups": 6,
+            "complete": 0,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 157.92000000000002,
+            "p95_ms": 166.0
+          },
+          "simulation": {
+            "n": 24,
+            "correct": 6,
+            "groups": 6,
+            "complete": 0,
+            "constant": 3,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 161.025,
+            "p95_ms": 167.11
+          },
+          "spatial": {
+            "n": 24,
+            "correct": 5,
+            "groups": 6,
+            "complete": 0,
+            "constant": 2,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 158.005,
+            "p95_ms": 167.74
+          },
+          "tracking": {
+            "n": 24,
+            "correct": 6,
+            "groups": 6,
+            "complete": 0,
+            "constant": 6,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 160.29000000000002,
+            "p95_ms": 167.81
+          },
+          "verification": {
+            "n": 24,
+            "correct": 7,
+            "groups": 6,
+            "complete": 0,
+            "constant": 5,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 161.29,
+            "p95_ms": 176.0,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          }
+        },
+        "desktop": {
+          "n": 24,
+          "steps": 140,
+          "invalid": 101,
+          "success": 2,
+          "premature": 0,
+          "done": 2,
+          "saved": 13,
+          "first": 6,
+          "median": 207.53,
+          "p95": 322.5,
+          "mean_episode": 1273.17
+        },
+        "episodes": [
+          {
+            "app": "shelf",
+            "id": 0,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              203.55,
+              209.99,
+              216.27,
+              203.35,
+              208.97,
+              205.19
+            ],
+            "trajectory": "d7e5c8c51019e91a8ddfb8b6f5479f0fdb832baf538ec4c95478498086c14638"
+          },
+          {
+            "app": "shelf",
+            "id": 1,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              186.17,
+              230.86,
+              200.22,
+              181.57,
+              229.64,
+              207.36
+            ],
+            "trajectory": "4a1299c99ab247ab0200f80a51646de2563a964e97bf3d4429465bf391f15ecd"
+          },
+          {
+            "app": "wires",
+            "id": 2,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              210.91,
+              199.2,
+              316.0,
+              200.47,
+              208.82,
+              205.97
+            ],
+            "trajectory": "89f0f32e75fc160fc4ff7bbbe1dfe90633ab33c1f2dcdef1e61b6e2a7dbceda3"
+          },
+          {
+            "app": "shelf",
+            "id": 3,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              222.32,
+              220.67,
+              210.32,
+              221.33,
+              220.29,
+              209.06
+            ],
+            "trajectory": "18838b18bfc6bd0f954fe9b3021c63c83eb70e0cd9178719da5bb55affb92af4"
+          },
+          {
+            "app": "wires",
+            "id": 4,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 2,
+            "first": true,
+            "steps": 6,
+            "times": [
+              201.15,
+              212.65,
+              347.9,
+              210.77,
+              218.29,
+              194.04
+            ],
+            "trajectory": "33dc881fce3c5b7adee1074eee006767659ff182d018b3a103170caf4bc4898b"
+          },
+          {
+            "app": "wires",
+            "id": 5,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 5,
+            "first": false,
+            "steps": 6,
+            "times": [
+              424.47,
+              211.39,
+              207.44,
+              187.93,
+              214.07,
+              212.9
+            ],
+            "trajectory": "0af69ec54a7d578c57329789f26b6831de706fa4d0fcb2f514f75228dfed7261"
+          },
+          {
+            "app": "wires",
+            "id": 6,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              180.71,
+              216.91,
+              239.13,
+              216.43,
+              209.27,
+              189.48
+            ],
+            "trajectory": "5e409ac10cfb32368c196861d93de7af8fbaaff7f9a78fa75af291346c3de6a7"
+          },
+          {
+            "app": "shelf",
+            "id": 7,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              178.99,
+              217.16,
+              212.03,
+              214.44,
+              205.62,
+              204.75
+            ],
+            "trajectory": "524068987da571dabaaee53a39c27693135ca6f2373475187e0d2acbe111ed91"
+          },
+          {
+            "app": "wires",
+            "id": 8,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              206.59,
+              201.1,
+              207.29,
+              223.63,
+              214.0,
+              179.66
+            ],
+            "trajectory": "686eabe721064f93ffa8b4421a6971bf89a4dae74c168b96f2e3b4266719ceb6"
+          },
+          {
+            "app": "wires",
+            "id": 9,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              431.37,
+              201.59,
+              342.0,
+              419.51,
+              203.45,
+              207.62
+            ],
+            "trajectory": "def119938a5f1f745f1b75e69859a1a271702985a434d5b5c1f6e011eb2d4218"
+          },
+          {
+            "app": "wires",
+            "id": 10,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              201.97,
+              218.23,
+              205.86,
+              201.2,
+              167.06,
+              392.88
+            ],
+            "trajectory": "be3c94fc7e4ae52be87105422e7e0c86b90575534fc4ff9d613447363614f8f3"
+          },
+          {
+            "app": "wires",
+            "id": 11,
+            "success": true,
+            "done": true,
+            "premature": false,
+            "saved": true,
+            "invalid": 0,
+            "first": true,
+            "steps": 4,
+            "times": [
+              201.23,
+              197.1,
+              193.47,
+              164.0
+            ],
+            "trajectory": "1c9dd8d9d9d500b544bf11fcc4f463acfe562542ec66a2301e0ee9192262f193"
+          },
+          {
+            "app": "wires",
+            "id": 12,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              443.12,
+              231.21,
+              174.82,
+              199.59,
+              209.8,
+              201.69
+            ],
+            "trajectory": "2c1ab29f0f9605c6def3d93b835988eea783b308f6c5c006b002a4dad799312a"
+          },
+          {
+            "app": "wires",
+            "id": 13,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              197.14,
+              213.39,
+              209.32,
+              210.4,
+              212.27,
+              167.54
+            ],
+            "trajectory": "f2a1fa9e5f71ebfffb7d5e4a4886e4668cdb580ac08e8c5a7e4c9532753bac37"
+          },
+          {
+            "app": "shelf",
+            "id": 14,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              213.15,
+              211.6,
+              196.0,
+              199.84,
+              203.08,
+              293.73
+            ],
+            "trajectory": "ce1065b103242c0ab1335a96d2fd5973c1f848b27519ff2623f474ee1df395fb"
+          },
+          {
+            "app": "shelf",
+            "id": 15,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              322.5,
+              214.65,
+              200.64,
+              218.5,
+              212.88,
+              215.54
+            ],
+            "trajectory": "d0a88f1bb24ae41103816f390458919cab61d812aedbb1886ea20bdbc7eea2f5"
+          },
+          {
+            "app": "wires",
+            "id": 16,
+            "success": true,
+            "done": true,
+            "premature": false,
+            "saved": true,
+            "invalid": 0,
+            "first": true,
+            "steps": 4,
+            "times": [
+              200.02,
+              205.82,
+              203.89,
+              161.3
+            ],
+            "trajectory": "6518b3e732bf5fcc86c001e3b5980802d78ce4925e416f62650e06a20b5552ff"
+          },
+          {
+            "app": "shelf",
+            "id": 17,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              208.3,
+              206.98,
+              224.44,
+              201.64,
+              212.4,
+              213.85
+            ],
+            "trajectory": "44ec05b6fada6360a9073ba3232006e7951619e7e3e7bd532356300dae02d2e9"
+          },
+          {
+            "app": "shelf",
+            "id": 18,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              200.91,
+              204.97,
+              198.73,
+              205.59,
+              207.63,
+              206.46
+            ],
+            "trajectory": "fff01b6c7eb5c60ac67cf725fc81df7f5c8289fabc28c89b0c9b725dc0b22c7c"
+          },
+          {
+            "app": "shelf",
+            "id": 19,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              210.42,
+              214.1,
+              216.19,
+              221.74,
+              212.03,
+              200.96
+            ],
+            "trajectory": "f9b0d6ecea2429f6092f28f61aad29012a5624e4cadfdcf020e2c694d514fb48"
+          },
+          {
+            "app": "shelf",
+            "id": 20,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": true,
+            "steps": 6,
+            "times": [
+              196.91,
+              197.31,
+              216.37,
+              294.9,
+              224.27,
+              211.0
+            ],
+            "trajectory": "eb04787a347d61b2b14d8d08248b108ce3b2c7e06157ffb22974ff2757bbaae7"
+          },
+          {
+            "app": "shelf",
+            "id": 21,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              203.06,
+              209.89,
+              206.92,
+              206.95,
+              200.08,
+              202.69
+            ],
+            "trajectory": "ff0dc8e973495c57cb94a8ca19fcc92f321e6cf06b429313905e62de7def6c6f"
+          },
+          {
+            "app": "shelf",
+            "id": 22,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              204.24,
+              202.16,
+              207.7,
+              253.1,
+              202.23,
+              198.04
+            ],
+            "trajectory": "d84a08c482a343abb307a1a87bf4a0005b0af043f2c4178c3c2b5aa8cfb5f0df"
+          },
+          {
+            "app": "wires",
+            "id": 23,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              187.48,
+              198.5,
+              206.72,
+              159.08,
+              161.96,
+              256.41
+            ],
+            "trajectory": "88fc541001f40c7e0ea62f850b848c420dccced232ec117d8c2c0f4e51b5d2b5"
+          }
+        ]
+      },
+      {
+        "arm": "top-swap_early",
+        "guard": {
+          "tools": 16,
+          "language": 15,
+          "grounding": 16,
+          "reasoning": 12,
+          "coding": 3,
+          "generation": 4
+        },
+        "repeat": {
+          "overall": {
+            "n": 168,
+            "correct": 66,
+            "groups": 42,
+            "complete": 4,
+            "constant": 12,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 160.51999999999998,
+            "p95_ms": 171.29,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          },
+          "abstraction": {
+            "n": 24,
+            "correct": 5,
+            "groups": 6,
+            "complete": 0,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 160.325,
+            "p95_ms": 165.9
+          },
+          "depth": {
+            "n": 24,
+            "correct": 22,
+            "groups": 6,
+            "complete": 4,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 163.74,
+            "p95_ms": 171.26
+          },
+          "perception": {
+            "n": 24,
+            "correct": 14,
+            "groups": 6,
+            "complete": 0,
+            "constant": 0,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 158.34,
+            "p95_ms": 166.53
+          },
+          "simulation": {
+            "n": 24,
+            "correct": 8,
+            "groups": 6,
+            "complete": 0,
+            "constant": 1,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.695,
+            "p95_ms": 173.37
+          },
+          "spatial": {
+            "n": 24,
+            "correct": 3,
+            "groups": 6,
+            "complete": 0,
+            "constant": 1,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 161.085,
+            "p95_ms": 166.48
+          },
+          "tracking": {
+            "n": 24,
+            "correct": 6,
+            "groups": 6,
+            "complete": 0,
+            "constant": 6,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 164.175,
+            "p95_ms": 173.84
+          },
+          "verification": {
+            "n": 24,
+            "correct": 8,
+            "groups": 6,
+            "complete": 0,
+            "constant": 4,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 160.495,
+            "p95_ms": 170.0,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6
+          }
+        },
+        "desktop": {
+          "n": 24,
+          "steps": 144,
+          "invalid": 83,
+          "success": 0,
+          "premature": 0,
+          "done": 0,
+          "saved": 20,
+          "first": 5,
+          "median": 204.38,
+          "p95": 323.5,
+          "mean_episode": 1270.64
+        },
+        "episodes": [
+          {
+            "app": "shelf",
+            "id": 0,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              211.51,
+              209.13,
+              215.3,
+              212.32,
+              206.22,
+              198.46
+            ],
+            "trajectory": "41a56eb7bc0a2cdc26fc8bf68419d1d9198e495687c6a5d67c511fdee6e4d6a9"
+          },
+          {
+            "app": "shelf",
+            "id": 1,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              218.41,
+              185.23,
+              196.82,
+              213.61,
+              214.9,
+              213.89
+            ],
+            "trajectory": "8664619aac42fb2ff5b2e8fad5185fbe19dbb841989489b811ba522cbf1f04ad"
+          },
+          {
+            "app": "wires",
+            "id": 2,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 2,
+            "first": true,
+            "steps": 6,
+            "times": [
+              213.28,
+              201.43,
+              216.75,
+              175.74,
+              204.18,
+              323.5
+            ],
+            "trajectory": "0aaf88361f662e3192a9d41ca3ba82c7f843af5a5e492d68c336e0da96a6adf7"
+          },
+          {
+            "app": "shelf",
+            "id": 3,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 6,
+            "first": false,
+            "steps": 6,
+            "times": [
+              182.91,
+              203.72,
+              226.85,
+              206.52,
+              220.18,
+              210.25
+            ],
+            "trajectory": "8542301e74d0f37b6d26b43be113840541f6679431a96d3d3c9318c51013c03b"
+          },
+          {
+            "app": "wires",
+            "id": 4,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": true,
+            "steps": 6,
+            "times": [
+              183.65,
+              212.44,
+              206.31,
+              173.14,
+              176.87,
+              292.57
+            ],
+            "trajectory": "1d98ead6af2fec4376ef0046aa3f90d23071c1ba35b60a6978e3ad6b623288d9"
+          },
+          {
+            "app": "wires",
+            "id": 5,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              248.0,
+              199.53,
+              209.65,
+              202.2,
+              208.36,
+              173.24
+            ],
+            "trajectory": "8cd6eda6a03bcbd45d31ee66d618976b27c529cc9bec4e7e6ab3d7ac64fa1bf5"
+          },
+          {
+            "app": "wires",
+            "id": 6,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              216.96,
+              209.5,
+              210.41,
+              198.06,
+              201.82,
+              197.71
+            ],
+            "trajectory": "d068023293a668c24b61e56cb089a76c6c910116014ad53c996203837e823eaa"
+          },
+          {
+            "app": "shelf",
+            "id": 7,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              215.26,
+              222.32,
+              210.6,
+              210.61,
+              249.28,
+              199.75
+            ],
+            "trajectory": "98f4a5eb88a1f6e3992779362d2ac0de06905f8560c34c26365e3bcf3281b171"
+          },
+          {
+            "app": "wires",
+            "id": 8,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 1,
+            "first": true,
+            "steps": 6,
+            "times": [
+              201.66,
+              204.1,
+              197.72,
+              206.93,
+              199.62,
+              161.52
+            ],
+            "trajectory": "d67f870157cd177cc6028a2b2b50be785c00afa89b1fb0529096ed17e3c6b9ce"
+          },
+          {
+            "app": "wires",
+            "id": 9,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              339.18,
+              199.05,
+              381.4,
+              198.38,
+              202.41,
+              194.27
+            ],
+            "trajectory": "e410c10879dd1008da3e6345a7651cc461485fd7d698684989c4c60f8791bcc4"
+          },
+          {
+            "app": "wires",
+            "id": 10,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              209.89,
+              209.27,
+              198.37,
+              202.54,
+              184.36,
+              232.23
+            ],
+            "trajectory": "2514111232582caf52439e65929a31019118739f1ec83272d38e4a2915c70f9f"
+          },
+          {
+            "app": "wires",
+            "id": 11,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": false,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              173.8,
+              212.98,
+              209.89,
+              229.96,
+              199.49,
+              206.86
+            ],
+            "trajectory": "138970c3439e372802bdfd6014f8b78197c6eb7ce6b4596d911f9f48c52a5886"
+          },
+          {
+            "app": "wires",
+            "id": 12,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              212.81,
+              198.78,
+              216.43,
+              200.21,
+              195.65,
+              167.06
+            ],
+            "trajectory": "d003aa520fc0a64115e759c57d400d3eb65be66152bbfa135c25e3dbce0fb70b"
+          },
+          {
+            "app": "wires",
+            "id": 13,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 3,
+            "first": false,
+            "steps": 6,
+            "times": [
+              343.07,
+              214.61,
+              195.89,
+              201.03,
+              336.78,
+              166.47
+            ],
+            "trajectory": "e5ae58cd3697681f4caea3aa79561cc353c5a4b1d102a7b3ae9f5119277ef675"
+          },
+          {
+            "app": "shelf",
+            "id": 14,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              205.36,
+              204.58,
+              198.58,
+              197.49,
+              193.31,
+              174.49
+            ],
+            "trajectory": "e42eade5cd899549f8e01056f0c05338614f7f6c51facb2b89cb67f77776134d"
+          },
+          {
+            "app": "shelf",
+            "id": 15,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              178.79,
+              199.82,
+              194.15,
+              171.86,
+              226.6,
+              212.75
+            ],
+            "trajectory": "241e42c6412b6a4082301b8bbec8a401282b2518f8c2291d936473f78484c772"
+          },
+          {
+            "app": "wires",
+            "id": 16,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 1,
+            "first": true,
+            "steps": 6,
+            "times": [
+              202.98,
+              198.94,
+              199.32,
+              219.53,
+              207.82,
+              199.82
+            ],
+            "trajectory": "9220914f48934afaf5b78597f5527587a0e7af3c0e105b7b9b1187a052182efa"
+          },
+          {
+            "app": "shelf",
+            "id": 17,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              386.57,
+              208.97,
+              210.53,
+              199.54,
+              204.63,
+              330.66
+            ],
+            "trajectory": "8f2f96ae93b729fc9330fcf67f6ca653c038c4a3966495fca453084b027ebf47"
+          },
+          {
+            "app": "shelf",
+            "id": 18,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              193.59,
+              198.04,
+              198.61,
+              203.6,
+              201.53,
+              283.81
+            ],
+            "trajectory": "783eb702f88defc23986ad1c4e48d5ab08d53011090499acb8aeb9923b85f72f"
+          },
+          {
+            "app": "shelf",
+            "id": 19,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              214.89,
+              216.16,
+              205.34,
+              207.29,
+              186.37,
+              219.71
+            ],
+            "trajectory": "3fa62f69db296e8ab27fd0b0b9c9eb5a85029bc93f3cd5142b4909408db33769"
+          },
+          {
+            "app": "shelf",
+            "id": 20,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              207.39,
+              173.37,
+              243.36,
+              205.25,
+              197.72,
+              172.99
+            ],
+            "trajectory": "274dcd4e63b0e066ec1b1d3b74ceae34a720c469735411a9fcc3535339e86fb7"
+          },
+          {
+            "app": "shelf",
+            "id": 21,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              196.54,
+              197.58,
+              206.25,
+              209.45,
+              337.09,
+              209.85
+            ],
+            "trajectory": "35b0e2e455e522ae290d09c4a3fecd90ffdfe9b7b64ce361ee7df51d20b392a4"
+          },
+          {
+            "app": "shelf",
+            "id": 22,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 4,
+            "first": false,
+            "steps": 6,
+            "times": [
+              210.05,
+              193.14,
+              203.43,
+              203.57,
+              199.96,
+              182.19
+            ],
+            "trajectory": "7a2387261a3ab64c1ea1b389339b8a0236497c9eb3cb99706130f74392073ef1"
+          },
+          {
+            "app": "wires",
+            "id": 23,
+            "success": false,
+            "done": false,
+            "premature": false,
+            "saved": true,
+            "invalid": 1,
+            "first": true,
+            "steps": 6,
+            "times": [
+              194.28,
+              203.55,
+              195.45,
+              167.06,
+              207.66,
+              208.22
+            ],
+            "trajectory": "40984428fdc45138c8bd2e385f580dc0d407828fa51068169d0f154ba4742e5c"
+          }
+        ]
+      }
+    ],
+    "decision": {
+      "arms": [
+        {
+          "tag": "top-patch_high",
+          "arm": "patch_high",
+          "pod": "lab-c151c52ac761",
+          "digest": "ef703abacfe209e6b9296e43774a91a60df00b2e9098cc61daae51d84e30b6f7",
+          "model": "qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k",
+          "exe": "0a70734e3b4e70f4b244288808761773134d30344770a0661360d282e09f522b",
+          "export": {
+            "name": "patch_high",
+            "parent": "29d86083e2f4a926e2e1cd17e76c97d3f7c8b7bbbf9d796b717af52d34cdd99f",
+            "delta": 0.15,
+            "edits": [
+              {
+                "key": "v.patch.weight",
+                "offset": 22487150592,
+                "bytes": 3538944,
+                "source": "ed521e73eb55b05eebb562e574d33c0a54d09a65dac3554b99b879e46e50ab31",
+                "result": "884731b6a2bf6bee287a66c4bd811c2f93034e4473110f35e0ac8ce519475569",
+                "relative_l2": 0.1495780807116623,
+                "changed": 1767072,
+                "max_mean_shift": 5.638226866722107e-06
+              }
+            ],
+            "elapsed": 0.8335552619973896
+          },
+          "source": "2ffac1178dbe8ec3182c3f9249b1be3cf6c03796dd6422bb3d671cb0097a3db2",
+          "config": "927cb9c7510793e18d9b1cfb51ff8e44263d80eaec4fd1ce6fedf74f90c5a0fa",
+          "peak": 33256005632,
+          "eligible": false,
+          "flags": {
+            "gain": false,
+            "noop": false,
+            "repeat": true,
+            "false_completion": true,
+            "median": true,
+            "p95": true,
+            "tools": true,
+            "preserve_tools": true,
+            "preserve_language": true,
+            "preserve_grounding": true,
+            "preserve_reasoning": true,
+            "preserve_coding": true,
+            "preserve_generation": true
+          },
+          "paired": {
+            "before": {
+              "n": 24,
+              "steps": 140,
+              "invalid": 88,
+              "success": 2,
+              "premature": 0,
+              "done": 2,
+              "saved": 16,
+              "first": 10,
+              "median": 205.78,
+              "p95": 324.32,
+              "mean_episode": 1280.98
+            },
+            "after": {
+              "n": 24,
+              "steps": 144,
+              "invalid": 95,
+              "success": 1,
+              "premature": 0,
+              "done": 1,
+              "saved": 15,
+              "first": 8,
+              "median": 205.12,
+              "p95": 342.6,
+              "mean_episode": 1300.17
+            },
+            "by_app": {
+              "shelf": 0,
+              "wires": -1
+            },
+            "delta": -0.041666666666666664,
+            "ci": [
+              -0.08333333333333333,
+              0.0
+            ],
+            "p": 1.0,
+            "gained": 0,
+            "lost": 1
+          },
+          "noop": {
+            "before": {
+              "n": 24,
+              "steps": 140,
+              "invalid": 88,
+              "success": 2,
+              "premature": 0,
+              "done": 2,
+              "saved": 16,
+              "first": 10,
+              "median": 204.68,
+              "p95": 329.95,
+              "mean_episode": 1277.65
+            },
+            "after": {
+              "n": 24,
+              "steps": 144,
+              "invalid": 95,
+              "success": 1,
+              "premature": 0,
+              "done": 1,
+              "saved": 15,
+              "first": 8,
+              "median": 205.12,
+              "p95": 342.6,
+              "mean_episode": 1300.17
+            },
+            "by_app": {
+              "shelf": 0,
+              "wires": -1
+            },
+            "delta": -0.041666666666666664,
+            "ci": [
+              -0.08333333333333333,
+              0.0
+            ],
+            "p": 1.0,
+            "gained": 0,
+            "lost": 1
+          },
+          "repeat": {
+            "fixed": 12,
+            "lost": 8,
+            "net": 4,
+            "switch": 36,
+            "n": 168,
+            "correct": 71,
+            "groups": 42,
+            "complete": 7,
+            "constant": 13,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 160.24,
+            "p95_ms": 169.71,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6,
+            "family": {
+              "abstraction": {
+                "fixed": 2,
+                "lost": 1,
+                "net": 1,
+                "switch": 6,
+                "n": 24,
+                "correct": 7,
+                "groups": 6,
+                "complete": 0,
+                "constant": 3,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 156.7,
+                "p95_ms": 171.26
+              },
+              "depth": {
+                "fixed": 1,
+                "lost": 0,
+                "net": 1,
+                "switch": 1,
+                "n": 24,
+                "correct": 24,
+                "groups": 6,
+                "complete": 6,
+                "constant": 0,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 163.26,
+                "p95_ms": 169.71
+              },
+              "perception": {
+                "fixed": 2,
+                "lost": 0,
+                "net": 2,
+                "switch": 4,
+                "n": 24,
+                "correct": 15,
+                "groups": 6,
+                "complete": 1,
+                "constant": 0,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 159.61,
+                "p95_ms": 165.13
+              },
+              "simulation": {
+                "fixed": 1,
+                "lost": 4,
+                "net": -3,
+                "switch": 8,
+                "n": 24,
+                "correct": 7,
+                "groups": 6,
+                "complete": 0,
+                "constant": 1,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 159.995,
+                "p95_ms": 164.75
+              },
+              "spatial": {
+                "fixed": 3,
+                "lost": 1,
+                "net": 2,
+                "switch": 9,
+                "n": 24,
+                "correct": 5,
+                "groups": 6,
+                "complete": 0,
+                "constant": 2,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 160.505,
+                "p95_ms": 169.75
+              },
+              "tracking": {
+                "fixed": 1,
+                "lost": 2,
+                "net": -1,
+                "switch": 4,
+                "n": 24,
+                "correct": 6,
+                "groups": 6,
+                "complete": 0,
+                "constant": 2,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 163.725,
+                "p95_ms": 168.9
+              },
+              "verification": {
+                "fixed": 2,
+                "lost": 0,
+                "net": 2,
+                "switch": 4,
+                "n": 24,
+                "correct": 7,
+                "groups": 6,
+                "complete": 0,
+                "constant": 5,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 159.07,
+                "p95_ms": 173.83,
+                "false_accepts": 0,
+                "changed": 18,
+                "false_rejects": 6,
+                "identical": 6
+              }
+            },
+            "by_group": [
+              -1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -2,
+              0,
+              -1,
+              0,
+              1,
+              -1,
+              1,
+              0,
+              1,
+              -1,
+              -1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "guard": {
+            "tools": {
+              "before": 16,
+              "after": 16,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            },
+            "language": {
+              "before": 15,
+              "after": 15,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            },
+            "grounding": {
+              "before": 16,
+              "after": 16,
+              "gains": [],
+              "losses": [],
+              "drift": [
+                2,
+                11,
+                16,
+                17,
+                23,
+                25,
+                28,
+                39,
+                41,
+                56,
+                66,
+                72,
+                78
+              ]
+            },
+            "reasoning": {
+              "before": 12,
+              "after": 12,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            },
+            "coding": {
+              "before": 3,
+              "after": 3,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            },
+            "generation": {
+              "before": 5,
+              "after": 5,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            }
+          }
+        },
+        {
+          "tag": "top-gain_low",
+          "arm": "gain_low",
+          "pod": "lab-f5730bfb0ad7",
+          "digest": "5d51a1ad09600340263cae954eae451b962a329a2c779aefd4cbaa1c520cadca",
+          "model": "qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k",
+          "exe": "0a70734e3b4e70f4b244288808761773134d30344770a0661360d282e09f522b",
+          "export": {
+            "name": "gain_low",
+            "parent": "29d86083e2f4a926e2e1cd17e76c97d3f7c8b7bbbf9d796b717af52d34cdd99f",
+            "delta": -0.1,
+            "edits": [
+              {
+                "key": "v.merger.fc2.weight",
+                "offset": 22468263936,
+                "bytes": 18874368,
+                "source": "ad7e5e9c630664002904a264e121f4fade520e350c7232b904ade0ee33f34cb3",
+                "result": "aaf53fb4cba7d0e2dbdd9821727922d21428b3ae3db794b005cb85bd50cff1d2",
+                "relative_l2": 0.10000113341676446,
+                "changed": 9437184,
+                "max_mean_shift": 0.0003416096878936514
+              },
+              {
+                "key": "v.merger.fc2.bias",
+                "offset": 22468259840,
+                "bytes": 4096,
+                "source": "084f981acbbdb33b82cc09d4eabc5a0aa4ff3300d9fca9cd2f3b0350256b2380",
+                "result": "805232986c4ed7017a9235e37a0e6c0ec1bdbb32c04829f5a906198b618221ef",
+                "relative_l2": 0.10013184618672512,
+                "changed": 2048,
+                "max_mean_shift": 2.0303967176005244e-05
+              }
+            ],
+            "elapsed": 99.32912983699498
+          },
+          "source": "2ffac1178dbe8ec3182c3f9249b1be3cf6c03796dd6422bb3d671cb0097a3db2",
+          "config": "927cb9c7510793e18d9b1cfb51ff8e44263d80eaec4fd1ce6fedf74f90c5a0fa",
+          "peak": 33256882176,
+          "eligible": false,
+          "flags": {
+            "gain": false,
+            "noop": false,
+            "repeat": true,
+            "false_completion": true,
+            "median": true,
+            "p95": true,
+            "tools": true,
+            "preserve_tools": true,
+            "preserve_language": true,
+            "preserve_grounding": true,
+            "preserve_reasoning": true,
+            "preserve_coding": true,
+            "preserve_generation": true
+          },
+          "paired": {
+            "before": {
+              "n": 24,
+              "steps": 140,
+              "invalid": 88,
+              "success": 2,
+              "premature": 0,
+              "done": 2,
+              "saved": 16,
+              "first": 10,
+              "median": 205.78,
+              "p95": 324.32,
+              "mean_episode": 1280.98
+            },
+            "after": {
+              "n": 24,
+              "steps": 140,
+              "invalid": 101,
+              "success": 2,
+              "premature": 0,
+              "done": 2,
+              "saved": 13,
+              "first": 6,
+              "median": 207.53,
+              "p95": 322.5,
+              "mean_episode": 1273.17
+            },
+            "by_app": {
+              "shelf": 0,
+              "wires": 0
+            },
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "p": 1.0,
+            "gained": 2,
+            "lost": 2
+          },
+          "noop": {
+            "before": {
+              "n": 24,
+              "steps": 140,
+              "invalid": 88,
+              "success": 2,
+              "premature": 0,
+              "done": 2,
+              "saved": 16,
+              "first": 10,
+              "median": 204.68,
+              "p95": 329.95,
+              "mean_episode": 1277.65
+            },
+            "after": {
+              "n": 24,
+              "steps": 140,
+              "invalid": 101,
+              "success": 2,
+              "premature": 0,
+              "done": 2,
+              "saved": 13,
+              "first": 6,
+              "median": 207.53,
+              "p95": 322.5,
+              "mean_episode": 1273.17
+            },
+            "by_app": {
+              "shelf": 0,
+              "wires": 0
+            },
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "p": 1.0,
+            "gained": 2,
+            "lost": 2
+          },
+          "repeat": {
+            "fixed": 7,
+            "lost": 7,
+            "net": 0,
+            "switch": 26,
+            "n": 168,
+            "correct": 67,
+            "groups": 42,
+            "complete": 5,
+            "constant": 18,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 159.73,
+            "p95_ms": 170.51,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6,
+            "family": {
+              "abstraction": {
+                "fixed": 0,
+                "lost": 1,
+                "net": -1,
+                "switch": 3,
+                "n": 24,
+                "correct": 5,
+                "groups": 6,
+                "complete": 0,
+                "constant": 2,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 157.20999999999998,
+                "p95_ms": 164.41
+              },
+              "depth": {
+                "fixed": 1,
+                "lost": 1,
+                "net": 0,
+                "switch": 2,
+                "n": 24,
+                "correct": 23,
+                "groups": 6,
+                "complete": 5,
+                "constant": 0,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 162.35000000000002,
+                "p95_ms": 173.19
+              },
+              "perception": {
+                "fixed": 2,
+                "lost": 0,
+                "net": 2,
+                "switch": 3,
+                "n": 24,
+                "correct": 15,
+                "groups": 6,
+                "complete": 0,
+                "constant": 0,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 157.92000000000002,
+                "p95_ms": 166.0
+              },
+              "simulation": {
+                "fixed": 0,
+                "lost": 4,
+                "net": -4,
+                "switch": 5,
+                "n": 24,
+                "correct": 6,
+                "groups": 6,
+                "complete": 0,
+                "constant": 3,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 161.025,
+                "p95_ms": 167.11
+              },
+              "spatial": {
+                "fixed": 2,
+                "lost": 0,
+                "net": 2,
+                "switch": 8,
+                "n": 24,
+                "correct": 5,
+                "groups": 6,
+                "complete": 0,
+                "constant": 2,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 158.005,
+                "p95_ms": 167.74
+              },
+              "tracking": {
+                "fixed": 0,
+                "lost": 1,
+                "net": -1,
+                "switch": 1,
+                "n": 24,
+                "correct": 6,
+                "groups": 6,
+                "complete": 0,
+                "constant": 6,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 160.29000000000002,
+                "p95_ms": 167.81
+              },
+              "verification": {
+                "fixed": 2,
+                "lost": 0,
+                "net": 2,
+                "switch": 4,
+                "n": 24,
+                "correct": 7,
+                "groups": 6,
+                "complete": 0,
+                "constant": 5,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 161.29,
+                "p95_ms": 176.0,
+                "false_accepts": 0,
+                "changed": 18,
+                "false_rejects": 6,
+                "identical": 6
+              }
+            },
+            "by_group": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              -1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              -2,
+              0,
+              -1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          },
+          "guard": {
+            "tools": {
+              "before": 16,
+              "after": 16,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            },
+            "language": {
+              "before": 15,
+              "after": 15,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            },
+            "grounding": {
+              "before": 16,
+              "after": 16,
+              "gains": [],
+              "losses": [],
+              "drift": [
+                2,
+                11,
+                17,
+                25,
+                28,
+                29,
+                39,
+                41,
+                56,
+                72,
+                78
+              ]
+            },
+            "reasoning": {
+              "before": 12,
+              "after": 12,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            },
+            "coding": {
+              "before": 3,
+              "after": 3,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            },
+            "generation": {
+              "before": 5,
+              "after": 5,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            }
+          }
+        },
+        {
+          "tag": "top-swap_early",
+          "arm": "swap_early",
+          "pod": "lab-f5730bfb0ad7",
+          "digest": "3c51436e75c1e6145b8518922917045880404de4864a54d8779c473bdb81335d",
+          "model": "qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k",
+          "exe": "0a70734e3b4e70f4b244288808761773134d30344770a0661360d282e09f522b",
+          "export": {
+            "name": "swap_early",
+            "parent": "29d86083e2f4a926e2e1cd17e76c97d3f7c8b7bbbf9d796b717af52d34cdd99f",
+            "delta": 0,
+            "edits": [
+              {
+                "key": "blk.3.attn_k.weight",
+                "offset": 23907213312,
+                "bytes": 1064960,
+                "source": "a806ca0820adcb5327f6f2d797cab3db08bb5b8e8165706fb73448b3cdd99234",
+                "result": "5aa76a5e99bc390e88b70f67761ab84cd2af3767b0d49b31a6b151d9acaac20e",
+                "donor": "base"
+              },
+              {
+                "key": "blk.3.attn_qg.weight",
+                "offset": 23916806144,
+                "bytes": 10584384,
+                "source": "09db6a09db6ff5508b697ee7a92d1197c32e6c1b1f0c225eb4ac49f4cc06084e",
+                "result": "5fc537721f6f778c9d317b62bbacfd399d275aa7e73179229739380e0b5ace6f",
+                "donor": "base"
+              },
+              {
+                "key": "blk.3.attn_v.weight",
+                "offset": 23927394304,
+                "bytes": 1064960,
+                "source": "57204dacca4f8398f6aaddefb6eb1f3c5cb3fae40caefb7766564c481dafd9b1",
+                "result": "f819cdb526fd4df76a5904f445e9a950ffccc49b63e16e97d8fd1f327a853c7b",
+                "donor": "base"
+              },
+              {
+                "key": "blk.3.attn_output.weight",
+                "offset": 23908282368,
+                "bytes": 8519680,
+                "source": "78bb64e87b7e51d51243bb3e11c13275f66b122331f6bcc4b59adf6b1d5732f7",
+                "result": "9dc8bf92d9b185a77d941a5080a5ed37e73f1e15ed5ba9ad8d7e5a8c1e10dcbb",
+                "donor": "base"
+              },
+              {
+                "key": "blk.7.attn_k.weight",
+                "offset": 25788002304,
+                "bytes": 1064960,
+                "source": "c18188a17e7761fed4e9902d00dc93183da3607db40f0fbef4013b36899e67f1",
+                "result": "e869a63b22668cd25fb3aeda83aaa40402d42676a3b45dc3d729fa05271a4c79",
+                "donor": "base"
+              },
+              {
+                "key": "blk.7.attn_qg.weight",
+                "offset": 25797595136,
+                "bytes": 10584384,
+                "source": "b5216cb9d41c763ba1ca2f27cd0ce743ef839724206c11e09e87aa3e8983e375",
+                "result": "fe221f51de4e1022437fc8e67c9026190fa2d79940ea6b9ff9d7dbac9076fe0d",
+                "donor": "base"
+              },
+              {
+                "key": "blk.7.attn_v.weight",
+                "offset": 25808183296,
+                "bytes": 1064960,
+                "source": "90c252c5eb884c8449d609f197ce3d53f4fb9dfad71f0d11a2aff68a8ab0e6cd",
+                "result": "b7ff9c2f605e72d1f486d597c6dd71bbc9e9f61777539caffa813fcfe2226897",
+                "donor": "base"
+              },
+              {
+                "key": "blk.7.attn_output.weight",
+                "offset": 25789071360,
+                "bytes": 8519680,
+                "source": "ff633303f4d752359ef24b46421c4ae7cecc2641fc7dde9cdca6009ba57a2ec7",
+                "result": "9acaca81ec4fbcca9bedb985fbc4f43d8b24fa8541a7a8bcd4f3bc6338617fa6",
+                "donor": "base"
+              },
+              {
+                "key": "blk.11.attn_k.weight",
+                "offset": 27668791296,
+                "bytes": 1064960,
+                "source": "82832ff0bc9961c91ae072e48d25e3dac2002e9bfb583447ff4f354828ec619c",
+                "result": "d2aa76e74ed0504a56983670e08f7d7d93265b8a250d2f3edf176b7eae417112",
+                "donor": "base"
+              },
+              {
+                "key": "blk.11.attn_qg.weight",
+                "offset": 27678384128,
+                "bytes": 10584384,
+                "source": "b7747662a9512d720de4af20db19c4cb13851156aae617fc3ce5e5a8ace5380b",
+                "result": "5c9baff6e81e396d6454a64dee615c5412c099aea00ce2f0afb76d1ac453a86b",
+                "donor": "base"
+              },
+              {
+                "key": "blk.11.attn_v.weight",
+                "offset": 27688972288,
+                "bytes": 1064960,
+                "source": "55f517b80c465d21bef3a90f53cf6804bde1d8226815e0c46f157e360ea4b0a5",
+                "result": "8685361f812e95b9fc39fa19dff3c67c86ce0b18ec1051bd15bbed7d99e5d665",
+                "donor": "base"
+              },
+              {
+                "key": "blk.11.attn_output.weight",
+                "offset": 27669860352,
+                "bytes": 8519680,
+                "source": "cd6baa273b6791868310075d7f22a45e1f2b905e23de9fc4cb6beef2d0a9161d",
+                "result": "e2a63a85adfcde42827a2d6d52ecd3280cce09503ea9565eaa9a78e123b1ae24",
+                "donor": "base"
+              },
+              {
+                "key": "blk.15.attn_k.weight",
+                "offset": 29549580288,
+                "bytes": 1064960,
+                "source": "ea434190ea6f79c5875176ffdbca0fe1eb6dc12d1c1b74ab57db298724199db6",
+                "result": "e04d0e4576ba4e7a7f5cd21644358dd92a0093e45e6664f83e39abe4aabcc816",
+                "donor": "base"
+              },
+              {
+                "key": "blk.15.attn_qg.weight",
+                "offset": 29559173120,
+                "bytes": 10584384,
+                "source": "f5f5d8a9cda765feb3ba0b25581ebd788aff79ff8820363e405ba062927b6c60",
+                "result": "3aa7123f0de54c1bbf6685153df25b32fd24d54fa7f56ad98a73c136768eaa2d",
+                "donor": "base"
+              },
+              {
+                "key": "blk.15.attn_v.weight",
+                "offset": 29569761280,
+                "bytes": 1064960,
+                "source": "ea5cf1561d281b50348c9df4e9ada0fdf952e1355cceb922b5ab0a85fd90d3a8",
+                "result": "1e687a4976cb8f0871b1988fde4f5068b9c2b4ef34192dc9c4f42af0cc7a289a",
+                "donor": "base"
+              },
+              {
+                "key": "blk.15.attn_output.weight",
+                "offset": 29550649344,
+                "bytes": 8519680,
+                "source": "0872218df3368d088cc9956f0e8df2e04721800c6be2d0356057e24786388ffb",
+                "result": "dc5e62c343a56b2403d852ee552aba32fae5e6b66ca53fc6df233f02883a832b",
+                "donor": "base"
+              },
+              {
+                "key": "blk.19.attn_k.weight",
+                "offset": 31430369280,
+                "bytes": 1064960,
+                "source": "5bab787fe9a8e5bc60c01f98a9a54ca8af23d1675be7d2132c9cfbfedeb1f1b4",
+                "result": "c58479f4d6f1f8a7d4b284a7bc356899cd7022d6d321b2b5c11b93876c51ad74",
+                "donor": "base"
+              },
+              {
+                "key": "blk.19.attn_qg.weight",
+                "offset": 31439962112,
+                "bytes": 10584384,
+                "source": "94e1725876e27616b3a8e3e504297e1067c0e7cf37d4321ca24108789ecc9474",
+                "result": "03c6073cd930472d872fe241821645cb9638fc8a07e9b7dae46f1d21b94e46d1",
+                "donor": "base"
+              },
+              {
+                "key": "blk.19.attn_v.weight",
+                "offset": 31450550272,
+                "bytes": 1064960,
+                "source": "5ad2eac25c811dd1c3aecb57de1b53acd8f6b0e8290305c64cf45564c6a039d1",
+                "result": "80b89b5461982f4e260d186ed80179715615edb7cfa7b00a54f868ce674d5663",
+                "donor": "base"
+              },
+              {
+                "key": "blk.19.attn_output.weight",
+                "offset": 31431438336,
+                "bytes": 8519680,
+                "source": "4c099ff067a704bd780f869da0688d0d8e9494a78464b551343aadc8748c980d",
+                "result": "b5c3366de5bb1017e1db3c65f9d3af64bd15ce3bd92a54a3656a41c93cfab160",
+                "donor": "base"
+              }
+            ],
+            "elapsed": 51.105663068003196
+          },
+          "source": "2ffac1178dbe8ec3182c3f9249b1be3cf6c03796dd6422bb3d671cb0097a3db2",
+          "config": "927cb9c7510793e18d9b1cfb51ff8e44263d80eaec4fd1ce6fedf74f90c5a0fa",
+          "peak": 33252048896,
+          "eligible": false,
+          "flags": {
+            "gain": false,
+            "noop": false,
+            "repeat": true,
+            "false_completion": true,
+            "median": true,
+            "p95": true,
+            "tools": true,
+            "preserve_tools": true,
+            "preserve_language": true,
+            "preserve_grounding": true,
+            "preserve_reasoning": true,
+            "preserve_coding": true,
+            "preserve_generation": false
+          },
+          "paired": {
+            "before": {
+              "n": 24,
+              "steps": 140,
+              "invalid": 88,
+              "success": 2,
+              "premature": 0,
+              "done": 2,
+              "saved": 16,
+              "first": 10,
+              "median": 205.78,
+              "p95": 324.32,
+              "mean_episode": 1280.98
+            },
+            "after": {
+              "n": 24,
+              "steps": 144,
+              "invalid": 83,
+              "success": 0,
+              "premature": 0,
+              "done": 0,
+              "saved": 20,
+              "first": 5,
+              "median": 204.38,
+              "p95": 323.5,
+              "mean_episode": 1270.64
+            },
+            "by_app": {
+              "shelf": 0,
+              "wires": -2
+            },
+            "delta": -0.08333333333333333,
+            "ci": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "p": 1.0,
+            "gained": 0,
+            "lost": 2
+          },
+          "noop": {
+            "before": {
+              "n": 24,
+              "steps": 140,
+              "invalid": 88,
+              "success": 2,
+              "premature": 0,
+              "done": 2,
+              "saved": 16,
+              "first": 10,
+              "median": 204.68,
+              "p95": 329.95,
+              "mean_episode": 1277.65
+            },
+            "after": {
+              "n": 24,
+              "steps": 144,
+              "invalid": 83,
+              "success": 0,
+              "premature": 0,
+              "done": 0,
+              "saved": 20,
+              "first": 5,
+              "median": 204.38,
+              "p95": 323.5,
+              "mean_episode": 1270.64
+            },
+            "by_app": {
+              "shelf": 0,
+              "wires": -2
+            },
+            "delta": -0.08333333333333333,
+            "ci": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "p": 1.0,
+            "gained": 0,
+            "lost": 2
+          },
+          "repeat": {
+            "fixed": 6,
+            "lost": 7,
+            "net": -1,
+            "switch": 25,
+            "n": 168,
+            "correct": 66,
+            "groups": 42,
+            "complete": 4,
+            "constant": 12,
+            "invalid": 0,
+            "transport": 0,
+            "median_ms": 160.51999999999998,
+            "p95_ms": 171.29,
+            "false_accepts": 0,
+            "changed": 18,
+            "false_rejects": 6,
+            "identical": 6,
+            "family": {
+              "abstraction": {
+                "fixed": 0,
+                "lost": 1,
+                "net": -1,
+                "switch": 5,
+                "n": 24,
+                "correct": 5,
+                "groups": 6,
+                "complete": 0,
+                "constant": 0,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 160.325,
+                "p95_ms": 165.9
+              },
+              "depth": {
+                "fixed": 0,
+                "lost": 1,
+                "net": -1,
+                "switch": 1,
+                "n": 24,
+                "correct": 22,
+                "groups": 6,
+                "complete": 4,
+                "constant": 0,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 163.74,
+                "p95_ms": 171.26
+              },
+              "perception": {
+                "fixed": 1,
+                "lost": 0,
+                "net": 1,
+                "switch": 1,
+                "n": 24,
+                "correct": 14,
+                "groups": 6,
+                "complete": 0,
+                "constant": 0,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 158.34,
+                "p95_ms": 166.53
+              },
+              "simulation": {
+                "fixed": 1,
+                "lost": 3,
+                "net": -2,
+                "switch": 6,
+                "n": 24,
+                "correct": 8,
+                "groups": 6,
+                "complete": 0,
+                "constant": 1,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 159.695,
+                "p95_ms": 173.37
+              },
+              "spatial": {
+                "fixed": 1,
+                "lost": 1,
+                "net": 0,
+                "switch": 6,
+                "n": 24,
+                "correct": 3,
+                "groups": 6,
+                "complete": 0,
+                "constant": 1,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 161.085,
+                "p95_ms": 166.48
+              },
+              "tracking": {
+                "fixed": 0,
+                "lost": 1,
+                "net": -1,
+                "switch": 1,
+                "n": 24,
+                "correct": 6,
+                "groups": 6,
+                "complete": 0,
+                "constant": 6,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 164.175,
+                "p95_ms": 173.84
+              },
+              "verification": {
+                "fixed": 3,
+                "lost": 0,
+                "net": 3,
+                "switch": 5,
+                "n": 24,
+                "correct": 8,
+                "groups": 6,
+                "complete": 0,
+                "constant": 4,
+                "invalid": 0,
+                "transport": 0,
+                "median_ms": 160.495,
+                "p95_ms": 170.0,
+                "false_accepts": 0,
+                "changed": 18,
+                "false_rejects": 6,
+                "identical": 6
+              }
+            },
+            "by_group": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -2,
+              1,
+              -1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              -1,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              2,
+              0,
+              0
+            ]
+          },
+          "guard": {
+            "tools": {
+              "before": 16,
+              "after": 16,
+              "gains": [],
+              "losses": [],
+              "drift": []
+            },
+            "language": {
+              "before": 15,
+              "after": 15,
+              "gains": [],
+              "losses": [],
+              "drift": [
+                32,
+                71,
+                73
+              ]
+            },
+            "grounding": {
+              "before": 16,
+              "after": 16,
+              "gains": [],
+              "losses": [],
+              "drift": [
+                11,
+                16,
+                25,
+                29,
+                39,
+                41,
+                56,
+                66,
+                72
+              ]
+            },
+            "reasoning": {
+              "before": 12,
+              "after": 12,
+              "gains": [],
+              "losses": [],
+              "drift": [
+                40,
+                74
+              ]
+            },
+            "coding": {
+              "before": 3,
+              "after": 3,
+              "gains": [],
+              "losses": [],
+              "drift": [
+                8,
+                10,
+                12,
+                21,
+                30,
+                37,
+                42,
+                48,
+                49,
+                51,
+                58,
+                67,
+                79
+              ]
+            },
+            "generation": {
+              "before": 5,
+              "after": 4,
+              "gains": [],
+              "losses": [
+                3
+              ],
+              "drift": [
+                3,
+                4,
+                5,
+                9,
+                14
+              ]
+            }
+          }
+        }
+      ],
+      "selected": null
+    }
+  }
+}

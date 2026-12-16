@@ -1,0 +1,4481 @@
+{
+  "sha256": "536f06fb303cc2a6dc74037b1dcdc84170b2575ef18f3666881a521177298a7f",
+  "metrics": {
+    "rows": [
+      {
+        "tag": "19-clean-clean-73-state",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "bd4b35bd2f67b7d4ab339c7162b234475c049632321504ea4dc58bf4ad60bbcc",
+        "site": 73,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "19-clean-pending-73-state",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "405a0d6f5f235973a67744e0e36787b37da4d3f06c2e222795594cd598fa7ebb",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "movement": [
+          2.461787223815918,
+          2.069913864135742
+        ],
+        "product": 910.0662841796875,
+        "norm": 966.8203125,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "19-pending-clean-73-state",
+        "case": 19,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "bd4b35bd2f67b7d4ab339c7162b234475c049632321504ea4dc58bf4ad60bbcc",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "movement": [
+          2.5625219345092773,
+          1.9924405813217163
+        ],
+        "product": 921.555419921875,
+        "norm": 966.8203125,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-wrong-73-state",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "ab8700d40a6d8c0e16c52cbc9b6d7ed8050752d7427e61cd2359c402e4a1f763",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "movement": [
+          1.679628610610962,
+          1.1285752058029175
+        ],
+        "product": 1002.7255859375,
+        "norm": 1051.5791015625,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "19-wrong-clean-73-state",
+        "case": 19,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "bd4b35bd2f67b7d4ab339c7162b234475c049632321504ea4dc58bf4ad60bbcc",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "movement": [
+          2.0809476375579834,
+          1.5814695358276367
+        ],
+        "product": 1040.67041015625,
+        "norm": 1051.5791015625,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "19-clean-pending-77-state",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "599a97442bf7302dea72a2164287280260673a6e6542f5cbda6a1ed618006957",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "movement": [
+          1.9040369987487793,
+          4.331961154937744
+        ],
+        "product": 184.12472534179688,
+        "norm": 192.93768310546875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "19-pending-clean-77-state",
+        "case": 19,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "0a155555015735922883c1803580d907231f6b182d05fe59c27765f98ee79ff5",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "movement": [
+          1.4632995128631592,
+          3.972809314727783
+        ],
+        "product": 173.32510375976562,
+        "norm": 192.93768310546875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "19-clean-wrong-77-state",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "e5a87db53d2b4608d3631afaad724fd04d9fa05747048228f0355a22ba3ab677",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "movement": [
+          1.8677525520324707,
+          4.286145210266113
+        ],
+        "product": 212.89984130859375,
+        "norm": 218.30001831054688,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "19-wrong-clean-77-state",
+        "case": 19,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "0a155555015735922883c1803580d907231f6b182d05fe59c27765f98ee79ff5",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "movement": [
+          0.6107972860336304,
+          3.226196765899658
+        ],
+        "product": 199.501708984375,
+        "norm": 218.30001831054688,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-clean-73-gate",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "16d8bdc83aa609f1e7e87ea24855f349b5b3eb086a4873d4015b7ab21f36d015",
+        "site": 73,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "19-clean-pending-73-gate",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "7f0dfd9dd1703d96288038c117109a1d625cb91c2d30ec15497776631366d22c",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "movement": [
+          -0.3292699456214905,
+          -0.346377968788147
+        ],
+        "product": 45.26492691040039,
+        "norm": 966.8203125,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "19-pending-clean-73-gate",
+        "case": 19,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "16d8bdc83aa609f1e7e87ea24855f349b5b3eb086a4873d4015b7ab21f36d015",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "movement": [
+          0.15028510987758636,
+          0.014032227918505669
+        ],
+        "product": 56.75408172607422,
+        "norm": 966.8203125,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-wrong-73-gate",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "d5906f18d9fde95192a079add864f01eebbc75c0c0a05bf1c40b415df18e609e",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "movement": [
+          -0.08193875104188919,
+          -0.2009490430355072
+        ],
+        "product": 10.908767700195312,
+        "norm": 1051.5791015625,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-wrong-clean-73-gate",
+        "case": 19,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "16d8bdc83aa609f1e7e87ea24855f349b5b3eb086a4873d4015b7ab21f36d015",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "movement": [
+          0.0772826224565506,
+          0.01572040468454361
+        ],
+        "product": 48.8535270690918,
+        "norm": 1051.5791015625,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-pending-77-gate",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "2f943fcbe8fbf83729223c6b54317ee6b62e3815795ce3658053ad433de3987c",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "movement": [
+          -0.3151615560054779,
+          -0.19356507062911987
+        ],
+        "product": 19.61260223388672,
+        "norm": 192.93768310546875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-pending-clean-77-gate",
+        "case": 19,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "76ffdfb3ea6860f80e3631bb3d0523b7fe835b811763e7f0090f2f24d6ce60d3",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          9.023426055908203,
+          8.992034912109375
+        ],
+        "movement": [
+          0.06527817249298096,
+          -0.001378968358039856
+        ],
+        "product": 8.812947273254395,
+        "norm": 192.93768310546875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-clean-wrong-77-gate",
+        "case": 19,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "cbd305fb94a0704b9df7c74fefef7e6706617f4d448280fcc9c381e7c0dcf7fa",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "movement": [
+          0.050399720668792725,
+          0.23819375038146973
+        ],
+        "product": 18.798336029052734,
+        "norm": 218.30001831054688,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "19-wrong-clean-77-gate",
+        "case": 19,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "76ffdfb3ea6860f80e3631bb3d0523b7fe835b811763e7f0090f2f24d6ce60d3",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          4.175904750823975,
+          4.517924785614014
+        ],
+        "movement": [
+          0.047327861189842224,
+          -0.32139652967453003
+        ],
+        "product": 5.400190353393555,
+        "norm": 218.30001831054688,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-clean-clean-77-state",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b391ee5c745e914cc34ff14d764f325b6932761543dfc1d1cacc15249b1ae11b",
+        "site": 77,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "20-clean-pending-73-state",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "ac25e23a12bddca11381cb300638377b136b0aa7d182fa1e009fbc57fd653c93",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "movement": [
+          2.6393043994903564,
+          2.1636760234832764
+        ],
+        "product": 937.80517578125,
+        "norm": 997.25341796875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-pending-clean-73-state",
+        "case": 20,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "1d5fea998d76ad60f0220ba17655d830ef47c3bc17a1c90c669b87e718713e7d",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "movement": [
+          2.6665492057800293,
+          2.1591222286224365
+        ],
+        "product": 979.9715576171875,
+        "norm": 997.25341796875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-clean-wrong-73-state",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "9e4351028ae618c6e6bf0534dea1c9f4544948bf2821c81d8f6b65f0a3f08d41",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "movement": [
+          2.018399953842163,
+          1.568693995475769
+        ],
+        "product": 895.3526000976562,
+        "norm": 948.9198608398438,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-wrong-clean-73-state",
+        "case": 20,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "1d5fea998d76ad60f0220ba17655d830ef47c3bc17a1c90c669b87e718713e7d",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "movement": [
+          2.539663791656494,
+          1.684224009513855
+        ],
+        "product": 917.5972290039062,
+        "norm": 948.9198608398438,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-clean-pending-77-state",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "cbc4bf1430b487e2660dccb0312cb243d545a2acee37e73064b62162f5aade95",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "movement": [
+          0.23597246408462524,
+          1.0537171363830566
+        ],
+        "product": 194.24758911132812,
+        "norm": 198.07772827148438,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-pending-clean-77-state",
+        "case": 20,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b391ee5c745e914cc34ff14d764f325b6932761543dfc1d1cacc15249b1ae11b",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "movement": [
+          0.8126389980316162,
+          1.376624584197998
+        ],
+        "product": 192.52748107910156,
+        "norm": 198.07772827148438,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-clean-wrong-77-state",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "95284223197d0d6096214a4c7ec24c7ef3e853b7ca61d9c4d22f2906b595dd2e",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "movement": [
+          0.5010446310043335,
+          1.5053635835647583
+        ],
+        "product": 218.16139221191406,
+        "norm": 235.4844512939453,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-wrong-clean-77-state",
+        "case": 20,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b391ee5c745e914cc34ff14d764f325b6932761543dfc1d1cacc15249b1ae11b",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "movement": [
+          1.1324015855789185,
+          1.7818140983581543
+        ],
+        "product": 219.48367309570312,
+        "norm": 235.4844512939453,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-clean-clean-77-gate",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "d8ada1568c57850ab8bd2fa5a7f73231719fb4205ba79a04484ed1c0e7504255",
+        "site": 77,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "20-clean-pending-73-gate",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "6803d535b94b18de493e1b4d04239e82a5f0fabe11eefb954403dcf3631bc893",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "movement": [
+          -0.7262963056564331,
+          -0.7322834730148315
+        ],
+        "product": 17.281892776489258,
+        "norm": 997.25341796875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-pending-clean-73-gate",
+        "case": 20,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "d52311936076a5feca1e26e281de2edf501b8ce2e3b978be989555e2cd4db7b5",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "movement": [
+          0.1561867892742157,
+          0.2173399031162262
+        ],
+        "product": 59.4482536315918,
+        "norm": 997.25341796875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-clean-wrong-73-gate",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "3193012aec51e1a142a3665eec7f95f6db4ebd2ac9d52b0b32f9f4714d9943b2",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "movement": [
+          -1.0311758518218994,
+          -0.9174751043319702
+        ],
+        "product": 31.32257080078125,
+        "norm": 948.9198608398438,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-wrong-clean-73-gate",
+        "case": 20,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "d52311936076a5feca1e26e281de2edf501b8ce2e3b978be989555e2cd4db7b5",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "movement": [
+          -0.41388052701950073,
+          -0.3242374658584595
+        ],
+        "product": 53.5672721862793,
+        "norm": 948.9198608398438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-clean-pending-77-gate",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "3a33556ad9905a110fe3b174b419370a1044bfbbd07c613d3e62fc0ff8d4fedc",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "movement": [
+          -0.2192348837852478,
+          -0.25590887665748596
+        ],
+        "product": 5.550259590148926,
+        "norm": 198.07772827148438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-pending-clean-77-gate",
+        "case": 20,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "d8ada1568c57850ab8bd2fa5a7f73231719fb4205ba79a04484ed1c0e7504255",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          7.780331611633301,
+          4.744699001312256
+        ],
+        "movement": [
+          0.2205958366394043,
+          0.3307282328605652
+        ],
+        "product": 3.830131769180298,
+        "norm": 198.07772827148438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "20-clean-wrong-77-gate",
+        "case": 20,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "5fb6278f8bd26b1c0c50298b6a2c3e335a43a76081bee0cd5950cd402566936c",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "movement": [
+          -0.8869151473045349,
+          -0.6674940586090088
+        ],
+        "product": 16.000783920288086,
+        "norm": 235.4844512939453,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "20-wrong-clean-77-gate",
+        "case": 20,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "d8ada1568c57850ab8bd2fa5a7f73231719fb4205ba79a04484ed1c0e7504255",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          8.14950942993164,
+          6.570652008056641
+        ],
+        "movement": [
+          -0.3654981553554535,
+          -0.18154728412628174
+        ],
+        "product": 17.323068618774414,
+        "norm": 235.4844512939453,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "21-clean-clean-73-state",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "5bea208a1eaf996be00134d4b9cc9cfb828edba682e20139a77ea0971554cf35",
+        "site": 73,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "21-clean-pending-73-state",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "5a3afde40ce00eda2f8c15581c21cc7f94670c6226d765976798063582b47c50",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "movement": [
+          2.375537633895874,
+          2.6340651512145996
+        ],
+        "product": 784.6409912109375,
+        "norm": 833.2533569335938,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-pending-clean-73-state",
+        "case": 21,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "5bea208a1eaf996be00134d4b9cc9cfb828edba682e20139a77ea0971554cf35",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "movement": [
+          1.5320408344268799,
+          1.7009789943695068
+        ],
+        "product": 797.4954223632812,
+        "norm": 833.2533569335938,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "21-clean-wrong-73-state",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "aac57ee24f92bfd23502aa7ab4b4ad9b3fb7c65f5e0e5c9417801841738c8ebe",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "movement": [
+          1.7982460260391235,
+          2.089189052581787
+        ],
+        "product": 933.7482299804688,
+        "norm": 1004.697265625,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-wrong-clean-73-state",
+        "case": 21,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "5bea208a1eaf996be00134d4b9cc9cfb828edba682e20139a77ea0971554cf35",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "movement": [
+          1.7993531227111816,
+          1.8306729793548584
+        ],
+        "product": 958.2124633789062,
+        "norm": 1004.697265625,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-clean-pending-77-state",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "c8a20f9194cd9ad9b0d7d3b9a0a80404de200882aef4a9b5f7cc964024fc68a1",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "movement": [
+          1.8153493404388428,
+          3.065546989440918
+        ],
+        "product": 231.27792358398438,
+        "norm": 239.84048461914062,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-pending-clean-77-state",
+        "case": 21,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "bc01788502541bcc49a4507c0184fa01c7b974e137f5632802a05bc324bffc15",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "movement": [
+          2.0367484092712402,
+          3.4157843589782715
+        ],
+        "product": 232.46165466308594,
+        "norm": 239.84048461914062,
+        "switch": true,
+        "same": false
+      },
+      {
+        "tag": "21-clean-wrong-77-state",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "82d1710f4fdd8c22a8b099c865c669f5609826caf4a3ad6c8d038955986f8d1b",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "movement": [
+          -0.1263645887374878,
+          0.9326012134552002
+        ],
+        "product": 262.8610534667969,
+        "norm": 269.3486633300781,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-wrong-clean-77-state",
+        "case": 21,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "bc01788502541bcc49a4507c0184fa01c7b974e137f5632802a05bc324bffc15",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "movement": [
+          -0.3170735538005829,
+          -0.09097787737846375
+        ],
+        "product": 266.9682312011719,
+        "norm": 269.3486633300781,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-clean-clean-73-gate",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "4ee89ebbac58dca7237368208950701e88417c688b41d0fc93687957d3b80c60",
+        "site": 73,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "21-clean-pending-73-gate",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "c13ccd4fba0b66040529394398c88e56779e913bab2d1c884309f6dc148a4b0f",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "movement": [
+          0.5452992916107178,
+          0.5314440727233887
+        ],
+        "product": 35.75798416137695,
+        "norm": 833.2533569335938,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-pending-clean-73-gate",
+        "case": 21,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "4ee89ebbac58dca7237368208950701e88417c688b41d0fc93687957d3b80c60",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "movement": [
+          0.1170201450586319,
+          0.3718266487121582
+        ],
+        "product": 48.6124267578125,
+        "norm": 833.2533569335938,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-clean-wrong-73-gate",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "30b97833322749b3d1214401e4f0c3de9ba7e8b4fca020e96b54c16dd99e9ff3",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "movement": [
+          0.23882529139518738,
+          0.11549079418182373
+        ],
+        "product": 46.484901428222656,
+        "norm": 1004.697265625,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-wrong-clean-73-gate",
+        "case": 21,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "4ee89ebbac58dca7237368208950701e88417c688b41d0fc93687957d3b80c60",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "movement": [
+          0.5356462001800537,
+          0.31400373578071594
+        ],
+        "product": 70.94911193847656,
+        "norm": 1004.697265625,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "21-clean-pending-77-gate",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "5bf6ae66213d030a491d450c62c540777430f0818d875d5e8d1aae2a728be1be",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "movement": [
+          0.5048127174377441,
+          0.40675997734069824
+        ],
+        "product": 7.378824234008789,
+        "norm": 239.84048461914062,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "21-pending-clean-77-gate",
+        "case": 21,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "91b3f98ba28ae95ea3500fccce7c8a3a1a9b0473b85d69eaecf5a75600123e8f",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          1.8036799430847168,
+          2.4530887603759766
+        ],
+        "movement": [
+          -0.7258518934249878,
+          -0.35388728976249695
+        ],
+        "product": 8.562551498413086,
+        "norm": 239.84048461914062,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "21-clean-wrong-77-gate",
+        "case": 21,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "75b62e3c33a33ee233699fa9110ff7eaa6086a57868065e4d61fe2f2e18e6c44",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "movement": [
+          0.0981544703245163,
+          0.20038408041000366
+        ],
+        "product": 2.380465269088745,
+        "norm": 269.3486633300781,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "21-wrong-clean-77-gate",
+        "case": 21,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "91b3f98ba28ae95ea3500fccce7c8a3a1a9b0473b85d69eaecf5a75600123e8f",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          0.4096280336380005,
+          -0.2263169288635254
+        ],
+        "movement": [
+          -0.18500718474388123,
+          -0.6757193207740784
+        ],
+        "product": 6.48760986328125,
+        "norm": 269.3486633300781,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "22-clean-clean-77-state",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "97c18ad2edf728ff699c706fc77aef8b3768d8d9021a3f28a66f1f17ea2195a0",
+        "site": 77,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "22-clean-pending-73-state",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "976c1b89a39938bba7cc885be2c8264f6a45b6b2a7e94b2067d4a26aef0c2ebe",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "movement": [
+          1.4224863052368164,
+          1.2828255891799927
+        ],
+        "product": 1060.234375,
+        "norm": 1152.864990234375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-pending-clean-73-state",
+        "case": 22,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "bc816672bea15ede615df8b191248414b65c659f542438fa529f9b07914923de",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "movement": [
+          2.276499032974243,
+          2.280363082885742
+        ],
+        "product": 1108.6925048828125,
+        "norm": 1152.864990234375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-wrong-73-state",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "54693f6905c4629ab143088912fef838a6c4138e64da4e92e261d55edf4db1fc",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "movement": [
+          1.6668727397918701,
+          1.7259808778762817
+        ],
+        "product": 1172.1971435546875,
+        "norm": 1246.5111083984375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-wrong-clean-73-state",
+        "case": 22,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "bc816672bea15ede615df8b191248414b65c659f542438fa529f9b07914923de",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "movement": [
+          3.085996150970459,
+          2.853790521621704
+        ],
+        "product": 1201.5654296875,
+        "norm": 1246.5111083984375,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "22-clean-pending-77-state",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "d721dc84001dcfb76defe8882934a19632028b2a4ddeb69c9f7237e5658c1198",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "movement": [
+          0.709358274936676,
+          0.9864278435707092
+        ],
+        "product": 145.2019805908203,
+        "norm": 160.49093627929688,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-pending-clean-77-state",
+        "case": 22,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "97c18ad2edf728ff699c706fc77aef8b3768d8d9021a3f28a66f1f17ea2195a0",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "movement": [
+          -0.03817671537399292,
+          0.578730046749115
+        ],
+        "product": 153.21722412109375,
+        "norm": 160.49093627929688,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-wrong-77-state",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "43651fa74863682bdef0871795293a94d4ca3e92922af7cc643eb8593507aa17",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "movement": [
+          2.4084010124206543,
+          3.0016462802886963
+        ],
+        "product": 156.25672912597656,
+        "norm": 164.56552124023438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-wrong-clean-77-state",
+        "case": 22,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "97c18ad2edf728ff699c706fc77aef8b3768d8d9021a3f28a66f1f17ea2195a0",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "movement": [
+          2.1331090927124023,
+          3.391756534576416
+        ],
+        "product": 160.1553192138672,
+        "norm": 164.56552124023438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-clean-77-gate",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "21cfe5081a0d590d81a51a16890b4f3f6ada878b17e53ff85b8b4a4c8b805748",
+        "site": 77,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "22-clean-pending-73-gate",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "1cc48141a301803cc74a0ca651ba3b980b700a0416cb7ebacf0a9c4bc31eda2b",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "movement": [
+          -0.7978735566139221,
+          -0.7761243581771851
+        ],
+        "product": 44.172607421875,
+        "norm": 1152.864990234375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-pending-clean-73-gate",
+        "case": 22,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "3ad10f98c37d4a2a1da2767c287de333933299fee58627062fd2e09049a2d911",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "movement": [
+          0.2274610996246338,
+          0.1902199685573578
+        ],
+        "product": 92.630615234375,
+        "norm": 1152.864990234375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-wrong-73-gate",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "2215cc842521008c6dad6866e8c1611441bcd1b9b8d0aa53ded08ea239bac9c5",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "movement": [
+          -0.6996446847915649,
+          -0.873661458492279
+        ],
+        "product": 44.94573974609375,
+        "norm": 1246.5111083984375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-wrong-clean-73-gate",
+        "case": 22,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "3ad10f98c37d4a2a1da2767c287de333933299fee58627062fd2e09049a2d911",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "movement": [
+          0.18473049998283386,
+          0.10922171175479889
+        ],
+        "product": 74.31401824951172,
+        "norm": 1246.5111083984375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-pending-77-gate",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "cb63efbadf62749864f12a56ffd247cc53048dc30eb261b7ad8b37093e4f9c9c",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "movement": [
+          0.015438377857208252,
+          -0.2148524820804596
+        ],
+        "product": 7.27372932434082,
+        "norm": 160.49093627929688,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-pending-clean-77-gate",
+        "case": 22,
+        "app": "shelf",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "21cfe5081a0d590d81a51a16890b4f3f6ada878b17e53ff85b8b4a4c8b805748",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          10.574708938598633,
+          8.92514419555664
+        ],
+        "movement": [
+          0.003937713801860809,
+          -0.08082373440265656
+        ],
+        "product": 15.288959503173828,
+        "norm": 160.49093627929688,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-clean-wrong-77-gate",
+        "case": 22,
+        "app": "shelf",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "e3a0b47ef7d1bb7d9bd781946fd1e94ad4cfa364bdc58e7fb08bdf58a22b0a93",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "movement": [
+          -0.45519378781318665,
+          -0.5783518552780151
+        ],
+        "product": 4.4102020263671875,
+        "norm": 164.56552124023438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "22-wrong-clean-77-gate",
+        "case": 22,
+        "app": "shelf",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "21cfe5081a0d590d81a51a16890b4f3f6ada878b17e53ff85b8b4a4c8b805748",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          12.411367416381836,
+          10.824796676635742
+        ],
+        "movement": [
+          -0.2244105339050293,
+          -0.3204449415206909
+        ],
+        "product": 8.308792114257812,
+        "norm": 164.56552124023438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-clean-73-state",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "31314f3ea011f9a263f38236d01de56fe99b712213aedd8d3fe763d60f3d7f1d",
+        "site": 73,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "12-clean-pending-73-state",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "656812899c26062cfa491b3a9c95728c4df6e4be9f2c71aec9de712cb69a2bef",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "movement": [
+          1.449242353439331,
+          1.0005146265029907
+        ],
+        "product": 695.1764526367188,
+        "norm": 728.4430541992188,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-pending-clean-73-state",
+        "case": 12,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "31314f3ea011f9a263f38236d01de56fe99b712213aedd8d3fe763d60f3d7f1d",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "movement": [
+          1.2962851524353027,
+          1.2772881984710693
+        ],
+        "product": 692.1492919921875,
+        "norm": 728.4430541992188,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-wrong-73-state",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "e9cf05565252519eac34b906a7e5ea628dbb1448cf7b3f78ea6692c97d34da3f",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "movement": [
+          1.7585244178771973,
+          1.2522010803222656
+        ],
+        "product": 585.9443359375,
+        "norm": 614.1751708984375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-wrong-clean-73-state",
+        "case": 12,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "31314f3ea011f9a263f38236d01de56fe99b712213aedd8d3fe763d60f3d7f1d",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "movement": [
+          2.5642824172973633,
+          3.0286946296691895
+        ],
+        "product": 576.35009765625,
+        "norm": 614.1751708984375,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "12-clean-pending-77-state",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "cf463c39e36a46b564414f14be4f085f5f5477799eabf9062101f76a2631503a",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "movement": [
+          -0.12498480081558228,
+          -0.6858068704605103
+        ],
+        "product": 134.31512451171875,
+        "norm": 138.3202362060547,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "12-pending-clean-77-state",
+        "case": 12,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "ad5c902d620acfd027a8806ceee3126abf10a0b6858ab2d77c2b6b8443e4502a",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "movement": [
+          -0.8145230412483215,
+          -0.9434740543365479
+        ],
+        "product": 132.8705291748047,
+        "norm": 138.3202362060547,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-wrong-77-state",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "17a324372566196aba203a49c74b8acda65524f111f16c16647c3faf82af0dbb",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "movement": [
+          1.3903703689575195,
+          0.7563687562942505
+        ],
+        "product": 123.04103088378906,
+        "norm": 130.52191162109375,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "12-wrong-clean-77-state",
+        "case": 12,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "ad5c902d620acfd027a8806ceee3126abf10a0b6858ab2d77c2b6b8443e4502a",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "movement": [
+          1.270312786102295,
+          2.184042453765869
+        ],
+        "product": 119.96515655517578,
+        "norm": 130.52191162109375,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "12-clean-clean-73-gate",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "19bbab421eab9aad43e3fb9ad0c091be6a50f28186e0a73f46f938df5213b099",
+        "site": 73,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "12-clean-pending-73-gate",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "4f1dd179f645113250697c0c405fb2fbcb3af76fe9f8771011e2de668032b32f",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "movement": [
+          -0.0978783518075943,
+          -0.2575992941856384
+        ],
+        "product": 36.29372024536133,
+        "norm": 728.4430541992188,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-pending-clean-73-gate",
+        "case": 12,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "19bbab421eab9aad43e3fb9ad0c091be6a50f28186e0a73f46f938df5213b099",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "movement": [
+          -0.03159835562109947,
+          -0.1290583312511444
+        ],
+        "product": 33.266563415527344,
+        "norm": 728.4430541992188,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-wrong-73-gate",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "2f8ec676455e17e03481127726fcc2e6485fe142feb3cddcc12767c4b039837a",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "movement": [
+          0.008013293147087097,
+          -0.2644100785255432
+        ],
+        "product": 37.82512664794922,
+        "norm": 614.1751708984375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-wrong-clean-73-gate",
+        "case": 12,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "19bbab421eab9aad43e3fb9ad0c091be6a50f28186e0a73f46f938df5213b099",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "movement": [
+          0.6857190132141113,
+          0.2564411759376526
+        ],
+        "product": 28.23079490661621,
+        "norm": 614.1751708984375,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "12-clean-pending-77-gate",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "51e40fb3bc4e6c8397091f9b06fd34541c021bbf90f4be36b4424d5bc8653c55",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "movement": [
+          0.18968398869037628,
+          -0.05134611576795578
+        ],
+        "product": 5.449714183807373,
+        "norm": 138.3202362060547,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-pending-clean-77-gate",
+        "case": 12,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "39d0ee61e2521aaf4d866d9aaf3398041b4d55667fa894ef330a2d849c625a9a",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          0.15305516123771667,
+          0.4996408224105835
+        ],
+        "movement": [
+          0.2047031968832016,
+          0.03743904083967209
+        ],
+        "product": 4.005120277404785,
+        "norm": 138.3202362060547,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "12-clean-wrong-77-gate",
+        "case": 12,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "6de6d7b7b10704d8bbddcb6feac00d0a47c584881e5156de9f99ee118c0e2970",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "movement": [
+          0.33271104097366333,
+          -0.6325881481170654
+        ],
+        "product": 10.556758880615234,
+        "norm": 130.52191162109375,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "12-wrong-clean-77-gate",
+        "case": 12,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "39d0ee61e2521aaf4d866d9aaf3398041b4d55667fa894ef330a2d849c625a9a",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          4.701291084289551,
+          5.589189052581787
+        ],
+        "movement": [
+          0.8051002025604248,
+          0.3271869421005249
+        ],
+        "product": 7.480882167816162,
+        "norm": 130.52191162109375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-clean-77-state",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "126521c281b5250b2378186f167f83aace76f5a3a828f7f7db1cd4f645ce5818",
+        "site": 77,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "13-clean-pending-73-state",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "6319a3d59d669206db846e98201ca09e1402f1e28ddc5ff119bfcb2821a6b93b",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "movement": [
+          1.3399118185043335,
+          0.5334314107894897
+        ],
+        "product": 707.8988647460938,
+        "norm": 747.06396484375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-pending-clean-73-state",
+        "case": 13,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "c215d867edf4734cac090bf9067a0b2b1bb882f0f750ca163600e3ced76a6a4a",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "movement": [
+          2.0564489364624023,
+          1.4065971374511719
+        ],
+        "product": 712.5372924804688,
+        "norm": 747.06396484375,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "13-clean-wrong-73-state",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "55ba1a400b460d9c0f6f003da34e61839394486c3aac6da7e3acff686b18ef00",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "movement": [
+          2.186236619949341,
+          1.2566229104995728
+        ],
+        "product": 988.7460327148438,
+        "norm": 1014.1395874023438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-wrong-clean-73-state",
+        "case": 13,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "c215d867edf4734cac090bf9067a0b2b1bb882f0f750ca163600e3ced76a6a4a",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "movement": [
+          1.861903429031372,
+          2.090855598449707
+        ],
+        "product": 970.6245727539062,
+        "norm": 1014.1395874023438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-pending-77-state",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "3c36ae741775bc7117c8c47eca11dd5f78a550cd6f8d84482b230256439f5a80",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "movement": [
+          0.6616387367248535,
+          1.1352322101593018
+        ],
+        "product": 127.25032043457031,
+        "norm": 133.51748657226562,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-pending-clean-77-state",
+        "case": 13,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "126521c281b5250b2378186f167f83aace76f5a3a828f7f7db1cd4f645ce5818",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "movement": [
+          0.3848299980163574,
+          2.603984832763672
+        ],
+        "product": 126.49592590332031,
+        "norm": 133.51748657226562,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "13-clean-wrong-77-state",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "f745ee7c1576e6dfc8216fbef0c8723c995114a67bcc45d9419ba88dc66d24a5",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "movement": [
+          7.006129264831543,
+          4.860395431518555
+        ],
+        "product": 216.13815307617188,
+        "norm": 230.22528076171875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-wrong-clean-77-state",
+        "case": 13,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "126521c281b5250b2378186f167f83aace76f5a3a828f7f7db1cd4f645ce5818",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "movement": [
+          5.473465919494629,
+          5.837182998657227
+        ],
+        "product": 225.91461181640625,
+        "norm": 230.22528076171875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-clean-77-gate",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b02cb4e024f93fb2a89d24fcb970441759911c2470d4656f734a683745c90659",
+        "site": 77,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "13-clean-pending-73-gate",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "5471ffa83eaece9c4bb7dee2121121b6fea699d708d607864ed617cd42f8fc24",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "movement": [
+          -0.3690747320652008,
+          -0.6031553745269775
+        ],
+        "product": 34.52668762207031,
+        "norm": 747.06396484375,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-pending-clean-73-gate",
+        "case": 13,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "d5720bcbe948a469e33b488cfb1d627e655a155dea1f217ddee7994c0f6dfa05",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "movement": [
+          0.15167033672332764,
+          0.16753138601779938
+        ],
+        "product": 39.165130615234375,
+        "norm": 747.06396484375,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "13-clean-wrong-73-gate",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "d5caec9e7ff34ea2aaa1c1de1c33517b8bd485a2e03b2f920e162d6ca0d99794",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "movement": [
+          0.16165253520011902,
+          -0.40942490100860596
+        ],
+        "product": 43.515045166015625,
+        "norm": 1014.1395874023438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-wrong-clean-73-gate",
+        "case": 13,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "d5720bcbe948a469e33b488cfb1d627e655a155dea1f217ddee7994c0f6dfa05",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "movement": [
+          0.4815714955329895,
+          0.4324162006378174
+        ],
+        "product": 25.393512725830078,
+        "norm": 1014.1395874023438,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-pending-77-gate",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "2b799a8fcadd6081a6b339e435fc9a00bc144f6a124f44197c6a2f6a251977eb",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "movement": [
+          0.09010623395442963,
+          -0.1458803117275238
+        ],
+        "product": 7.0215630531311035,
+        "norm": 133.51748657226562,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-pending-clean-77-gate",
+        "case": 13,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b02cb4e024f93fb2a89d24fcb970441759911c2470d4656f734a683745c90659",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          8.73198413848877,
+          6.61832857131958
+        ],
+        "movement": [
+          -0.10236026346683502,
+          -0.3106707036495209
+        ],
+        "product": 6.267163276672363,
+        "norm": 133.51748657226562,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-clean-wrong-77-gate",
+        "case": 13,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "29e1835e7f56bac9bdc288685bfa3179520217ec40eff72691fc2c8d60975455",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "movement": [
+          0.30804288387298584,
+          0.052805930376052856
+        ],
+        "product": 4.310673713684082,
+        "norm": 230.22528076171875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "13-wrong-clean-77-gate",
+        "case": 13,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b02cb4e024f93fb2a89d24fcb970441759911c2470d4656f734a683745c90659",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          16.316524505615234,
+          12.076621055603027
+        ],
+        "movement": [
+          0.26097238063812256,
+          0.33594295382499695
+        ],
+        "product": 14.087140083312988,
+        "norm": 230.22528076171875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-clean-clean-73-state",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "ad3f56b4802bbb676bc637ab9d67ab0e4ffd885f0ac678c127d4210be4546560",
+        "site": 73,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "16-clean-pending-73-state",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "f5a2a3196a066e6a4172f089a7027fdb19a8ffcda4cf72c8c46fa206a0d6ec9e",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "movement": [
+          1.4905595779418945,
+          0.82101970911026
+        ],
+        "product": 667.1824951171875,
+        "norm": 696.1146850585938,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-pending-clean-73-state",
+        "case": 16,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "ad3f56b4802bbb676bc637ab9d67ab0e4ffd885f0ac678c127d4210be4546560",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "movement": [
+          1.9352507591247559,
+          1.5378427505493164
+        ],
+        "product": 666.4647827148438,
+        "norm": 696.1146850585938,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-clean-wrong-73-state",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "7697183023d65d3f189b798bf5e8bd8f49a7d4d0b678dd270872ef28eb51f92f",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "movement": [
+          3.0508346557617188,
+          2.432377815246582
+        ],
+        "product": 725.0222778320312,
+        "norm": 752.0347900390625,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-wrong-clean-73-state",
+        "case": 16,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "ad3f56b4802bbb676bc637ab9d67ab0e4ffd885f0ac678c127d4210be4546560",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "movement": [
+          4.488354206085205,
+          3.64066743850708
+        ],
+        "product": 718.27734375,
+        "norm": 752.0347900390625,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-clean-pending-77-state",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "8345ed73b1d32bb4243e0de2ac4669d5a1e3d659007c72c623b3c985f0bb1d82",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "movement": [
+          0.027554333209991455,
+          1.0209585428237915
+        ],
+        "product": 148.77633666992188,
+        "norm": 154.09149169921875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-pending-clean-77-state",
+        "case": 16,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "c65d57eddc6a0f90d8cc387b3d8427cf3e138d582255001aa6a47296d616f7b9",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "movement": [
+          0.037746310234069824,
+          1.8877389430999756
+        ],
+        "product": 143.0386505126953,
+        "norm": 154.09149169921875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-clean-wrong-77-state",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "6231640b4d3e20c49bf594a1b8083f9527780c1a738302af25e4a610aa044ec3",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "movement": [
+          2.6176748275756836,
+          2.4750232696533203
+        ],
+        "product": 148.70779418945312,
+        "norm": 151.48989868164062,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-wrong-clean-77-state",
+        "case": 16,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "c65d57eddc6a0f90d8cc387b3d8427cf3e138d582255001aa6a47296d616f7b9",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "movement": [
+          2.512050151824951,
+          3.3797197341918945
+        ],
+        "product": 149.2054901123047,
+        "norm": 151.48989868164062,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "16-clean-clean-73-gate",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "32776f671603e45f926b234921b4c86cdd4cd87841f463c428e4d042c08de99b",
+        "site": 73,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "16-clean-pending-73-gate",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "cce59f34f0455dedd49828a4b08e9323da52e4399bd8608e50d00ae103e0b289",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "movement": [
+          -0.7529265880584717,
+          -0.6160538196563721
+        ],
+        "product": 29.649885177612305,
+        "norm": 696.1146850585938,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-pending-clean-73-gate",
+        "case": 16,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "32776f671603e45f926b234921b4c86cdd4cd87841f463c428e4d042c08de99b",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "movement": [
+          -0.190259650349617,
+          -0.10347381979227066
+        ],
+        "product": 28.932201385498047,
+        "norm": 696.1146850585938,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-clean-wrong-73-gate",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "75424abc439ad721d9fa287448094e9999d38a31b1dcf32d8fb991fc62334a79",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "movement": [
+          -1.0400832891464233,
+          -1.0364301204681396
+        ],
+        "product": 33.75749588012695,
+        "norm": 752.0347900390625,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-wrong-clean-73-gate",
+        "case": 16,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "32776f671603e45f926b234921b4c86cdd4cd87841f463c428e4d042c08de99b",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "movement": [
+          -0.23072606325149536,
+          -0.18080167472362518
+        ],
+        "product": 27.012542724609375,
+        "norm": 752.0347900390625,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-clean-pending-77-gate",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "1a48c4fe32929fe797b5247f6a594277173474133dc901b97da2afaf82f9a8c1",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "movement": [
+          0.1656903177499771,
+          -0.0319063626229763
+        ],
+        "product": 11.052851676940918,
+        "norm": 154.09149169921875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-pending-clean-77-gate",
+        "case": 16,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "18dcb427625fcb44c7e82b45cdaf07e452681f23bd4212806547e8bc7fbe2434",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          7.538378715515137,
+          5.273301124572754
+        ],
+        "movement": [
+          -0.16652578115463257,
+          -0.29766714572906494
+        ],
+        "product": 5.31514835357666,
+        "norm": 154.09149169921875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-clean-wrong-77-gate",
+        "case": 16,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "c7a4cfa3800a6c91dbf7fe89bc2c0abceae6a4d402b1292b3e8cf2f924388fed",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "movement": [
+          0.02231096848845482,
+          0.15767958760261536
+        ],
+        "product": 2.2844181060791016,
+        "norm": 151.48989868164062,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "16-wrong-clean-77-gate",
+        "case": 16,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "18dcb427625fcb44c7e82b45cdaf07e452681f23bd4212806547e8bc7fbe2434",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          9.291043281555176,
+          6.28388786315918
+        ],
+        "movement": [
+          0.5392588376998901,
+          0.08422084152698517
+        ],
+        "product": 2.7821128368377686,
+        "norm": 151.48989868164062,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-clean-clean-77-state",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b1bb4c7ae29704eebe0e37ef1674899a5e8b6d1f838fcfc942d8de244a617d95",
+        "site": 77,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "23-clean-pending-73-state",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "6721c7970e5a437bf4335b1676682e14da459baa75ac6088feed75f21259c195",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "movement": [
+          0.9486600160598755,
+          0.9634569883346558
+        ],
+        "product": 571.8425903320312,
+        "norm": 617.8865966796875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-pending-clean-73-state",
+        "case": 23,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "c4e25b34340b6301d2b6e94fe793439f9ccfc0393c7805f8629f16733f1452fc",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "movement": [
+          1.285703420639038,
+          1.4180514812469482
+        ],
+        "product": 589.9739990234375,
+        "norm": 617.8865966796875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-clean-wrong-73-state",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "3b6aaf84a362383f4f67b175c972e88437bd1eb102e009fb2cf26faa78cd667c",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "movement": [
+          0.9454783201217651,
+          1.2455769777297974
+        ],
+        "product": 774.9470825195312,
+        "norm": 821.4334716796875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-wrong-clean-73-state",
+        "case": 23,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          73,
+          -1,
+          1
+        ],
+        "sha": "c4e25b34340b6301d2b6e94fe793439f9ccfc0393c7805f8629f16733f1452fc",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "movement": [
+          1.812667965888977,
+          1.5716500282287598
+        ],
+        "product": 783.1095581054688,
+        "norm": 821.4334716796875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-clean-pending-77-state",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "1a6dc11f3cf9103a0ef68f23b2a93b7d9a56caf5420096a16e9ab5806d77eaf9",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "movement": [
+          -0.29322350025177,
+          0.5312297940254211
+        ],
+        "product": 109.97207641601562,
+        "norm": 115.53787994384766,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-pending-clean-77-state",
+        "case": 23,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b1bb4c7ae29704eebe0e37ef1674899a5e8b6d1f838fcfc942d8de244a617d95",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "movement": [
+          -0.7615737915039062,
+          0.0491185188293457
+        ],
+        "product": 109.12387084960938,
+        "norm": 115.53787994384766,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-clean-wrong-77-state",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "636e6c2ea8e4893bc58a23b98fe91912d1ebe61de6008c4c2149656124c3031b",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "movement": [
+          -0.0293123722076416,
+          1.4945887327194214
+        ],
+        "product": 138.12030029296875,
+        "norm": 145.5842742919922,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-wrong-clean-77-state",
+        "case": 23,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "state",
+        "params": [
+          17,
+          77,
+          -1,
+          1
+        ],
+        "sha": "b1bb4c7ae29704eebe0e37ef1674899a5e8b6d1f838fcfc942d8de244a617d95",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "movement": [
+          -1.5803782939910889,
+          0.8230962753295898
+        ],
+        "product": 142.2415313720703,
+        "norm": 145.5842742919922,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-clean-clean-77-gate",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "d3db2757ff946697347d0dc222a7de69233c89d6bc68dd3597fe5e26649ace46",
+        "site": 77,
+        "state": "clean",
+        "orientation": 1,
+        "gap": [
+          0.0,
+          0.0
+        ],
+        "movement": [
+          0.0,
+          0.0
+        ],
+        "product": 0.0,
+        "norm": 0.0,
+        "switch": true,
+        "same": true
+      },
+      {
+        "tag": "23-clean-pending-73-gate",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "6f1fced0facbcccc4b7f640e598a667f3e583719cc099321119ad7c0bf005352",
+        "site": 73,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "movement": [
+          -0.5900655388832092,
+          -0.5240727066993713
+        ],
+        "product": 27.912643432617188,
+        "norm": 617.8865966796875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-pending-clean-73-gate",
+        "case": 23,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "0dc55aa3038f44ce7c8f331ba829bbbe8eb3a6d96c8136828399a982bc5c5c31",
+        "site": 73,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "movement": [
+          -0.3018709123134613,
+          -0.11042852699756622
+        ],
+        "product": 46.04408264160156,
+        "norm": 617.8865966796875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-clean-wrong-73-gate",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "1ac72405194ba5f8e3bc5d7df42abe9f31693f2de1666c977894681b54817f9f",
+        "site": 73,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "movement": [
+          -0.528712272644043,
+          -0.5639482736587524
+        ],
+        "product": 38.32389450073242,
+        "norm": 821.4334716796875,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-wrong-clean-73-gate",
+        "case": 23,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          73,
+          -1,
+          1
+        ],
+        "sha": "0dc55aa3038f44ce7c8f331ba829bbbe8eb3a6d96c8136828399a982bc5c5c31",
+        "site": 73,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "movement": [
+          0.34023067355155945,
+          -0.18289780616760254
+        ],
+        "product": 46.48637008666992,
+        "norm": 821.4334716796875,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-clean-pending-77-gate",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "pending",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "a08248a5e5ceee113b85a7409f187029ff5ffb6a08418c775821522f9fbe4318",
+        "site": 77,
+        "state": "pending",
+        "orientation": -1,
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "movement": [
+          -0.351277232170105,
+          -0.4177514314651489
+        ],
+        "product": 6.414013862609863,
+        "norm": 115.53787994384766,
+        "switch": true,
+        "same": false
+      },
+      {
+        "tag": "23-pending-clean-77-gate",
+        "case": 23,
+        "app": "wires",
+        "condition": "pending",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "d3db2757ff946697347d0dc222a7de69233c89d6bc68dd3597fe5e26649ace46",
+        "site": 77,
+        "state": "pending",
+        "orientation": 1,
+        "gap": [
+          5.443987846374512,
+          5.261533737182617
+        ],
+        "movement": [
+          -0.3895878195762634,
+          -0.8363997936248779
+        ],
+        "product": 5.565803050994873,
+        "norm": 115.53787994384766,
+        "switch": false,
+        "same": true
+      },
+      {
+        "tag": "23-clean-wrong-77-gate",
+        "case": 23,
+        "app": "wires",
+        "condition": "clean",
+        "donor": "wrong",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "f478bcc18ab00dee88e85148a5470034041893e10872f67a6a8fe79e736f4cd5",
+        "site": 77,
+        "state": "wrong",
+        "orientation": -1,
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "movement": [
+          0.5665827989578247,
+          0.04849809408187866
+        ],
+        "product": 3.3427541255950928,
+        "norm": 145.5842742919922,
+        "switch": false,
+        "same": false
+      },
+      {
+        "tag": "23-wrong-clean-77-gate",
+        "case": 23,
+        "app": "wires",
+        "condition": "wrong",
+        "donor": "clean",
+        "factor": "gate",
+        "params": [
+          18,
+          77,
+          -1,
+          1
+        ],
+        "sha": "d3db2757ff946697347d0dc222a7de69233c89d6bc68dd3597fe5e26649ace46",
+        "site": 77,
+        "state": "wrong",
+        "orientation": 1,
+        "gap": [
+          6.206993103027344,
+          7.290112495422363
+        ],
+        "movement": [
+          0.10616374015808105,
+          -0.786903977394104
+        ],
+        "product": 7.4639692306518555,
+        "norm": 145.5842742919922,
+        "switch": false,
+        "same": false
+      }
+    ],
+    "summary": [
+      {
+        "case": "pending",
+        "block": 36,
+        "component": "state",
+        "recovered": [
+          0.29127374482543883,
+          0.2951005763661184
+        ],
+        "ci": [
+          0.2171758074443338,
+          0.4507484156010361
+        ],
+        "branch": 0.9498706753344909,
+        "apps": {
+          "shelf": 0.3073236326168377,
+          "wires": 0.269855100995841
+        },
+        "positive": 8
+      },
+      {
+        "case": "pending",
+        "block": 36,
+        "component": "gate",
+        "recovered": [
+          -0.027808188620067606,
+          -0.03163870123304452
+        ],
+        "ci": [
+          -0.051154811497197014,
+          -1.2578754899154108e-05
+        ],
+        "branch": 0.05012935777674215,
+        "apps": {
+          "shelf": -0.011260093073302667,
+          "wires": -0.04989169282775782
+        },
+        "positive": 1
+      },
+      {
+        "case": "pending",
+        "block": 38,
+        "component": "state",
+        "recovered": [
+          0.07891050113943508,
+          0.2850345330684027
+        ],
+        "ci": [
+          -0.006730876465654112,
+          0.20450684763275875
+        ],
+        "branch": 0.9522058803115634,
+        "apps": {
+          "shelf": 0.1531626069371239,
+          "wires": -0.0201792512842921
+        },
+        "positive": 6
+      },
+      {
+        "case": "pending",
+        "block": 38,
+        "component": "gate",
+        "recovered": [
+          -0.007931047735341217,
+          -0.02825855745884918
+        ],
+        "ci": [
+          -0.027177768875571082,
+          0.009901116289774796
+        ],
+        "branch": 0.04779413712958948,
+        "apps": {
+          "shelf": -0.007713372185064176,
+          "wires": -0.008221536687188856
+        },
+        "positive": 3
+      },
+      {
+        "case": "wrong",
+        "block": 36,
+        "component": "state",
+        "recovered": [
+          0.2865398474305814,
+          0.2926797334508995
+        ],
+        "ci": [
+          0.1976795081520421,
+          0.4568586239519328
+        ],
+        "branch": 0.955598633112079,
+        "apps": {
+          "shelf": 0.331441113819679,
+          "wires": 0.25561887540041506
+        },
+        "positive": 8
+      },
+      {
+        "case": "wrong",
+        "block": 36,
+        "component": "gate",
+        "recovered": [
+          -0.010642569546494752,
+          -0.035057260263653495
+        ],
+        "ci": [
+          -0.0469090542563617,
+          0.03041066502542155
+        ],
+        "branch": 0.044401391838176894,
+        "apps": {
+          "shelf": -0.023664515494165348,
+          "wires": -0.0016750891432242543
+        },
+        "positive": 3
+      },
+      {
+        "case": "wrong",
+        "block": 38,
+        "component": "state",
+        "recovered": [
+          0.2178835155434754,
+          0.37641528502887295
+        ],
+        "ci": [
+          0.07422615747977342,
+          0.3154885814161842
+        ],
+        "branch": 0.957484205802905,
+        "apps": {
+          "shelf": 0.16324533278890918,
+          "wires": 0.25550975321109004
+        },
+        "positive": 6
+      },
+      {
+        "case": "wrong",
+        "block": 38,
+        "component": "gate",
+        "recovered": [
+          0.008270861867994295,
+          -0.02569143129865814
+        ],
+        "ci": [
+          -0.02561588304013225,
+          0.0477638651680213
+        ],
+        "branch": 0.042515837931026826,
+        "apps": {
+          "shelf": -0.0381991462230008,
+          "wires": 0.04027213791156165
+        },
+        "positive": 5
+      }
+    ]
+  }
+}

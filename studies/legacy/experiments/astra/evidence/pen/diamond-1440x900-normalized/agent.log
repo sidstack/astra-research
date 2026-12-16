@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[500,200],[750,450],[500,700],[250,450],[500,200]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The screenshot shows a large closed diamond-shaped outline drawn with a freehand pen. The shape has four straight sides with vertices aligned vertically and horizontally, consistent with a square resting on one corner and having horizontal and vertical diagonals. The proportions of the horizontal and vertical extents appear equal, forming a square.

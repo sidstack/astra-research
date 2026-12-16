@@ -1,0 +1,92 @@
+{
+  "dim": "900x1440",
+  "kind": "hex",
+  "unit": "normalized",
+  "initial": "f13e426ac82ca5d42d30be9130f14eb0a3234193c3470b8d42f90e70e486b55e",
+  "hit": false,
+  "reason": "vertices",
+  "seconds": 11.014,
+  "actions": 3,
+  "exit": 1,
+  "strokes": 2,
+  "vertices": [],
+  "usage": [
+    {
+      "prompt_tokens": 2400,
+      "completion_tokens": 71,
+      "total_tokens": 2471,
+      "prompt_tokens_details": {
+        "cached_tokens": 960
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2464,
+      "completion_tokens": 100,
+      "total_tokens": 2564,
+      "prompt_tokens_details": {
+        "cached_tokens": 960
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 1607,
+      "completion_tokens": 162,
+      "total_tokens": 1769,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2604,
+      "completion_tokens": 81,
+      "total_tokens": 2685,
+      "prompt_tokens_details": {
+        "cached_tokens": 960
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2668,
+      "completion_tokens": 55,
+      "total_tokens": 2723,
+      "prompt_tokens_details": {
+        "cached_tokens": 960
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 1671,
+      "completion_tokens": 128,
+      "total_tokens": 1799,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2780,
+      "completion_tokens": 19,
+      "total_tokens": 2799,
+      "prompt_tokens_details": {
+        "cached_tokens": 960
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  ]
+}

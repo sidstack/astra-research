@@ -1,0 +1,18 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"replace_line"}
+Executed replace_line
+Step 2 proposed {"action":"click","x":261,"y":449}
+Executed click
+Step 3 proposed {"action":"replace_line"}
+Executed replace_line
+Step 4 proposed {"action":"click","x":377,"y":386}
+Executed click
+Step 5 proposed {"action":"replace_line"}
+Executed replace_line
+Step 6 proposed {"action":"click","x":691,"y":626}
+Executed click
+Step 7 proposed {"action":"click","x":691,"y":626}
+Step 8 proposed {"action":"click","x":691,"y":626}
+Executed click
+Step 9 proposed {"action":"done"}
+Project field displays 'Juniper'. Quiet mode checkbox is checked. Status label displays 'Saved Juniper · Quiet'.

@@ -1,0 +1,14 @@
+[
+  {
+    "node": "atlas",
+    "image": "sha256:a474cc5c9c00fb7c2f01477ea411af348cab18ee8d54135f3f18010e39d9d777",
+    "id": "docker.io/library/python@sha256:b47659d21a60135f52f162f9a9234784dcef99bdbaf6cd57c8486bfd0eddb29d",
+    "ready": true
+  },
+  {
+    "node": "atlas",
+    "image": "localhost/atlas/radiance:2.6.0-333ed169",
+    "id": "sha256:5d5b23f55a31677fe8cba8f26a7fe79fe6ab0cf11bc70af7c9e1bb517fceb083",
+    "ready": true
+  }
+]

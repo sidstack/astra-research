@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[389,361],[612,361],[612,639],[389,639],[389,361]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+A closed axis-aligned rectangle is drawn in one continuous freehand stroke with four straight segments. The width spans approximately 200 pixels and the height spans approximately 400 pixels, yielding a proportion that is exactly twice as tall as it is wide.

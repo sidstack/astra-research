@@ -1,0 +1,5 @@
+The screenshot shows a blue quadrilateral in Google Chrome Sketchbook with the Pen selected. The shape has horizontal parallel bases. Visually, the top base is approximately 250 pixels wide, the bottom base is approximately 750 pixels wide (ratio 3:1), and the vertical height is approximately 250 pixels (equal to the top base length). The sides appear symmetric, forming an isosceles trapezoid. The drawing is large and neat.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[375,250],[625,250],[875,500],[125,500],[375,250]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

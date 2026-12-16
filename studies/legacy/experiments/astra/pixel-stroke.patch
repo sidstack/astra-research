@@ -1,0 +1,126 @@
+--- a/src/agent.rs
++++ b/src/agent.rs
+@@ -26,6 +26,8 @@
+     max_steps: usize,
+     settle_ms: u64,
+     click_grounding: Option<ClickGrounding>,
++    #[serde(default)]
++    stroke_pixels: bool,
+ }
+ #[derive(Clone, Copy, Deserialize, PartialEq)]
+ #[serde(rename_all = "lowercase")]
+@@ -229,6 +231,27 @@
+     "points":{"type":"array","minItems":2,"maxItems":32,"items":{"type":"array","minItems":2,"maxItems":2,"items":point}},
+     "amount":{"type":"integer","minimum":-10,"maximum":10},"key":{"type":"string"},"text":{"type":"string"}},"required":["action"],"additionalProperties":false})
+ }
++// Only freehand vertices use the optional pixel contract. Do not fit, close,
++// smooth or clip a stroke here. Preserve the proposal for the next model turn.
++fn stroke_to_normalized(points: &Value, size: (i32, i32)) -> Result<Value> {
++    let mut converted = Vec::new();
++    let pairs = points.as_array().context("Missing stroke points")?;
++    ensure!((2..=32).contains(&pairs.len()), "Invalid stroke length");
++    for pair in pairs {
++        let p: [i64; 2] = serde_json::from_value(pair.clone())?;
++        let mut xy = [0; 2];
++        for (i, extent) in [size.0, size.1].into_iter().enumerate() {
++            let max = i64::from(extent) - 1;
++            ensure!(
++                max > 0 && (0..=max).contains(&p[i]),
++                "Off-screen pixel coordinate"
++            );
++            xy[i] = (1000 * p[i] + max / 2) / max;
++        }
++        converted.push(xy);
++    }
++    Ok(json!(converted))
++}
+ fn take_click_target(action: &mut Value) -> Option<String> {
+     let name = action.as_object_mut()?.remove("target")?;
+     let text = name.as_str()?.trim();
+@@ -411,6 +434,9 @@
+         if cfg.tools.iter().any(|s| s == "arc") {
+             system += " Only with an active freehand pen or brush, arc(x,y) traces a complete circular stroke around center x,y with optional radius in thousandths of the shorter screen dimension (default 100). Optional start and sweep are clockwise degrees. stroke(points) holds the mouse down through a list of [x,y] pairs for arbitrary paths. Both move to the start before pressing and release at the end. Drag is a single straight segment. Inspect the result before drawing again.";
+         }
++        if cfg.stroke_pixels && cfg.tools.iter().any(|t| t == "stroke") {
++            system += " Exception: stroke(points) vertices use physical screen pixels [x,y] from the top left. Use identical units on both axes. Other tools still use normalized coordinates.";
++        }
+         let client = reqwest::Client::builder()
+             .no_proxy()
+             .redirect(reqwest::redirect::Policy::none())
+@@ -653,6 +679,15 @@
+             if cfg.click_grounding.is_some() {
+                 prompt.push_str("\nEvery response must include target. For click, double_click and right_click on a visible control, set target to the concise descriptive name of that control and give x and y. For blank space, canvas positions and all other actions use an empty target string.");
+             }
++            if cfg.stroke_pixels && tools.iter().any(|t| t == "stroke") {
++                schema["properties"]["points"]["items"]["items"]["maximum"] =
++                    json!(view.size.0.max(view.size.1) - 1);
++                prompt.push_str(&format!(
++                    "\nFor stroke only, use pixels from [0,0] through [{},{}].",
++                    view.size.0 - 1,
++                    view.size.1 - 1
++                ));
++            }
+             let mut action = self
+                 .profile
+                 .inference
+@@ -664,6 +699,24 @@
+                     schema.clone(),
+                 )
+                 .await?;
++            let mut pixels = None;
++            if cfg.stroke_pixels && action["action"] == "stroke" {
++                match stroke_to_normalized(&action["points"], view.size) {
++                    Ok(points) => {
++                        pixels = Some(action.clone());
++                        action["points"] = points;
++                    }
++                    Err(err) => {
++                        if history.len() == 8 {
++                            history.pop_front();
++                        }
++                        history.push_back(
++                            json!({"rejected":action,"error":err.to_string(),"executed":false}),
++                        );
++                        continue;
++                    }
++                }
++            }
+             if let Some(mode) = cfg.click_grounding
+                 && let Some(target) = take_click_target(&mut action)
+                 && mode == ClickGrounding::Strelka
+@@ -815,13 +868,14 @@
+                 history.pop_front();
+             }
+             inconclusive = 0;
++            let recorded = pixels.unwrap_or_else(|| action.clone());
+             actions.push(if matches!(kind, "type" | "replace_line") {
+                 json!({"action":kind})
+             } else {
+-                action.clone()
++                recorded.clone()
+             });
+-            previous = Some(action.clone());
+-            history.push_back(action);
++            previous = Some(action);
++            history.push_back(recorded);
+         }
+         anyhow::bail!("Step limit reached")
+     }
+@@ -830,6 +884,17 @@
+ mod tests {
+     use super::*;
+     #[test]
++    fn stroke_pixel_axes_and_bounds() {
++        let p = json!([[0, 0], [800, 300], [1600, 600]]);
++        assert_eq!(
++            stroke_to_normalized(&p, (1601, 601)).unwrap(),
++            json!([[0, 0], [500, 500], [1000, 1000]])
++        );
++        assert!(stroke_to_normalized(&p, (1600, 601)).is_err());
++        assert!(stroke_to_normalized(&p, (1601, 600)).is_err());
++        assert!(stroke_to_normalized(&json!([[-1, 3], [2, 3]]), (4, 4)).is_err());
++    }
++    #[test]
+     fn retry_requires_explicit_failure_and_unmet_goal() {
+         let mut r = json!({"state":"mismatch","missing":["save"]});
+         assert!(!retry_allowed(&r));

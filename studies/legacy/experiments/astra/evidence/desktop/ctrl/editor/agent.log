@@ -1,0 +1,25 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":109,"y":312}
+Executed click
+Step 2 proposed {"action":"click","x":60,"y":332}
+Executed click
+Step 3 proposed {"action":"click","x":95,"y":333}
+Executed click
+Step 4 proposed {"action":"click","x":78,"y":333}
+Executed click
+Step 5 proposed {"action":"click","x":119,"y":332}
+Executed click
+Step 6 proposed {"action":"double_click","x":144,"y":333}
+Executed double_click
+Step 7 proposed {"action":"double_click","x":211,"y":333}
+Executed double_click
+Step 8 proposed {"action":"type"}
+Executed type
+Step 9 proposed {"action":"double_click","x":199,"y":333}
+Executed double_click
+Step 10 proposed {"action":"replace_line"}
+Executed replace_line
+Step 11 proposed {"action":"press","key":"ctrl+s"}
+Executed press
+Step 12 proposed {"action":"done"}
+The configuration file shows [west] section with retries = 6 and [east] section with retries = 2, enabled = true. The header displays 'Saved'.

@@ -1,0 +1,92 @@
+{
+  "dim": "900x1440",
+  "kind": "diamond",
+  "unit": "pixels",
+  "initial": "f13e426ac82ca5d42d30be9130f14eb0a3234193c3470b8d42f90e70e486b55e",
+  "hit": false,
+  "reason": "vertices",
+  "seconds": 10.063,
+  "actions": 3,
+  "exit": 1,
+  "strokes": 2,
+  "vertices": [],
+  "usage": [
+    {
+      "prompt_tokens": 2460,
+      "completion_tokens": 63,
+      "total_tokens": 2523,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2509,
+      "completion_tokens": 68,
+      "total_tokens": 2577,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 1595,
+      "completion_tokens": 98,
+      "total_tokens": 1693,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2595,
+      "completion_tokens": 66,
+      "total_tokens": 2661,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2643,
+      "completion_tokens": 70,
+      "total_tokens": 2713,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 1643,
+      "completion_tokens": 116,
+      "total_tokens": 1759,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2769,
+      "completion_tokens": 19,
+      "total_tokens": 2788,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  ]
+}

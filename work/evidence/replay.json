@@ -1,0 +1,150 @@
+{
+  "stock": {
+    "desktop": {
+      "layouts": 24,
+      "turns": 140,
+      "success": 2,
+      "saved": 16,
+      "done": 2,
+      "invalid": 88,
+      "first": 10
+    },
+    "guards": 96
+  },
+  "roundtrip": {
+    "desktop": {
+      "layouts": 24,
+      "turns": 140,
+      "success": 2,
+      "saved": 16,
+      "done": 2,
+      "invalid": 88,
+      "first": 10
+    },
+    "guards": 96
+  },
+  "refbase": {
+    "desktop": {
+      "layouts": 24,
+      "turns": 142,
+      "success": 2,
+      "saved": 23,
+      "done": 2,
+      "invalid": 76,
+      "first": 6
+    },
+    "guards": 96
+  },
+  "top-patch_high": {
+    "desktop": {
+      "layouts": 24,
+      "turns": 144,
+      "success": 1,
+      "saved": 15,
+      "done": 1,
+      "invalid": 95,
+      "first": 8
+    },
+    "guards": 96
+  },
+  "top-gain_low": {
+    "desktop": {
+      "layouts": 24,
+      "turns": 140,
+      "success": 2,
+      "saved": 13,
+      "done": 2,
+      "invalid": 101,
+      "first": 6
+    },
+    "guards": 96
+  },
+  "top-swap_early": {
+    "desktop": {
+      "layouts": 24,
+      "turns": 144,
+      "success": 0,
+      "saved": 20,
+      "done": 0,
+      "invalid": 83,
+      "first": 5
+    },
+    "guards": 96
+  },
+  "supp-amp": {
+    "desktop": {
+      "layouts": 24,
+      "turns": 140,
+      "success": 2,
+      "saved": 14,
+      "done": 2,
+      "invalid": 89,
+      "first": 9
+    },
+    "guards": 96,
+    "replication": {
+      "rows": 48,
+      "correct": 0
+    }
+  },
+  "supp-bound": {
+    "desktop": {
+      "layouts": 24,
+      "turns": 139,
+      "success": 3,
+      "saved": 17,
+      "done": 3,
+      "invalid": 84,
+      "first": 11
+    },
+    "guards": 96,
+    "replication": {
+      "rows": 48,
+      "correct": 1
+    }
+  },
+  "supp-sham": {
+    "desktop": {
+      "layouts": 24,
+      "turns": 138,
+      "success": 3,
+      "saved": 17,
+      "done": 3,
+      "invalid": 86,
+      "first": 11
+    },
+    "guards": 96,
+    "replication": {
+      "rows": 48,
+      "correct": 1
+    }
+  },
+  "supp-address": {
+    "desktop": {
+      "layouts": 24,
+      "turns": 144,
+      "success": 0,
+      "saved": 15,
+      "done": 0,
+      "invalid": 95,
+      "first": 6
+    },
+    "guards": 96,
+    "replication": {
+      "rows": 48,
+      "correct": 0
+    }
+  },
+  "supp-pi": {
+    "replication": {
+      "rows": 48,
+      "correct": 1
+    }
+  },
+  "supp-noop": {
+    "replication": {
+      "rows": 48,
+      "correct": 1
+    }
+  }
+}

@@ -1,0 +1,5 @@
+The screenshot displays an L-shaped drawing in Sketchbook with 'Pen selected' visible in the header. The drawing consists of a vertical stroke and a horizontal stroke forming a right angle at the bottom left corner. The vertical and horizontal arms are equally long and meet neatly, matching the requirement for a capital L shape.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[293,209],[293,847],[659,847]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

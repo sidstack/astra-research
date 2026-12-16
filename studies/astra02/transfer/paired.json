@@ -1,0 +1,2858 @@
+[
+  {
+    "i": 0,
+    "arm": "clean",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 0,
+    "arm": "identity",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 0,
+    "arm": "chosen0",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 0,
+    "arm": "chosen1",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 0,
+    "arm": "chosen4",
+    "axes": 2,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 0,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 0,
+    "arm": "control0",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 0,
+    "arm": "control1",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 0,
+    "arm": "control4",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 1,
+    "arm": "clean",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 1,
+    "arm": "identity",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 1,
+    "arm": "chosen0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 1,
+    "arm": "chosen1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 1,
+    "arm": "chosen4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 1,
+    "arm": "control0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 1,
+    "arm": "control1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 1,
+    "arm": "control4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 2,
+    "arm": "clean",
+    "axes": 2,
+    "raw": "[1,0,-1]",
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 2,
+    "arm": "identity",
+    "axes": 2,
+    "raw": "[1,0,-1]",
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 2,
+    "arm": "chosen0",
+    "axes": 2,
+    "raw": "[1,0,-1]",
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 2,
+    "arm": "chosen1",
+    "axes": 2,
+    "raw": "[1,0,-1]",
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 2,
+    "arm": "chosen4",
+    "axes": 2,
+    "raw": "[1,0,-1]",
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 2,
+    "arm": "control0",
+    "axes": 2,
+    "raw": "[1,0,1]",
+    "move": [
+      1,
+      0,
+      1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 2,
+    "arm": "control1",
+    "axes": 2,
+    "raw": "[1,0,1]",
+    "move": [
+      1,
+      0,
+      1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 2,
+    "arm": "control4",
+    "axes": 2,
+    "raw": "[1,0,-1]",
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 3,
+    "arm": "clean",
+    "axes": 2,
+    "raw": "[-1,-1,0]",
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 3,
+    "arm": "identity",
+    "axes": 2,
+    "raw": "[-1,-1,0]",
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 3,
+    "arm": "chosen0",
+    "axes": 2,
+    "raw": "[-1,-1,0]",
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 3,
+    "arm": "chosen1",
+    "axes": 2,
+    "raw": "[-1,0,1]",
+    "move": [
+      -1,
+      0,
+      1
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 3,
+    "arm": "chosen4",
+    "axes": 2,
+    "raw": "[-1,1,0]",
+    "move": [
+      -1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 3,
+    "arm": "control0",
+    "axes": 2,
+    "raw": "[-1,-1,0]",
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 3,
+    "arm": "control1",
+    "axes": 2,
+    "raw": "[-1,-1,0]",
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 3,
+    "arm": "control4",
+    "axes": 2,
+    "raw": "[-1,-1,0]",
+    "move": [
+      -1,
+      -1,
+      0
+    ],
+    "expected": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 5,
+    "arm": "clean",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 5,
+    "arm": "identity",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 5,
+    "arm": "chosen0",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 5,
+    "arm": "chosen1",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 5,
+    "arm": "chosen4",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 5,
+    "arm": "control0",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 5,
+    "arm": "control1",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 5,
+    "arm": "control4",
+    "axes": 2,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 6,
+    "arm": "clean",
+    "axes": 3,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 6,
+    "arm": "identity",
+    "axes": 3,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 6,
+    "arm": "chosen0",
+    "axes": 3,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 6,
+    "arm": "chosen1",
+    "axes": 3,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 6,
+    "arm": "chosen4",
+    "axes": 3,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 6,
+    "arm": "control0",
+    "axes": 3,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 6,
+    "arm": "control1",
+    "axes": 3,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 6,
+    "arm": "control4",
+    "axes": 3,
+    "raw": "[-1,0,0]",
+    "move": [
+      -1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 10,
+    "arm": "clean",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 10,
+    "arm": "identity",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 10,
+    "arm": "chosen0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 10,
+    "arm": "chosen1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 10,
+    "arm": "chosen4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 10,
+    "arm": "control0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 10,
+    "arm": "control1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 10,
+    "arm": "control4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 15,
+    "arm": "clean",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 15,
+    "arm": "identity",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 15,
+    "arm": "chosen0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 15,
+    "arm": "chosen1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 15,
+    "arm": "chosen4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 15,
+    "arm": "control0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 15,
+    "arm": "control1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 15,
+    "arm": "control4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 16,
+    "arm": "clean",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 16,
+    "arm": "identity",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 16,
+    "arm": "chosen0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 16,
+    "arm": "chosen1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 16,
+    "arm": "chosen4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 16,
+    "arm": "control0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 16,
+    "arm": "control1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 16,
+    "arm": "control4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 17,
+    "arm": "clean",
+    "axes": 2,
+    "raw": "[1,1,0]",
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 17,
+    "arm": "identity",
+    "axes": 2,
+    "raw": "[1,1,0]",
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 17,
+    "arm": "chosen0",
+    "axes": 2,
+    "raw": "[1,0,-1]",
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 17,
+    "arm": "chosen1",
+    "axes": 2,
+    "raw": "[1,0,-1]",
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 17,
+    "arm": "chosen4",
+    "axes": 2,
+    "raw": "[1,0,0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 17,
+    "arm": "control0",
+    "axes": 2,
+    "raw": "[1,1,0]",
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 17,
+    "arm": "control1",
+    "axes": 2,
+    "raw": "[1,0,1]",
+    "move": [
+      1,
+      0,
+      1
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 17,
+    "arm": "control4",
+    "axes": 2,
+    "raw": "[1,0,-1]",
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      -1.0,
+      1.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 0,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 18,
+    "arm": "clean",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 18,
+    "arm": "identity",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 18,
+    "arm": "chosen0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 18,
+    "arm": "chosen1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 18,
+    "arm": "chosen4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 18,
+    "arm": "control0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 18,
+    "arm": "control1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 18,
+    "arm": "control4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 19,
+    "arm": "clean",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 19,
+    "arm": "identity",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 19,
+    "arm": "chosen0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 19,
+    "arm": "chosen1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 19,
+    "arm": "chosen4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 19,
+    "arm": "control0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 19,
+    "arm": "control1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 19,
+    "arm": "control4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 24,
+    "arm": "clean",
+    "axes": 1,
+    "raw": "[0,1,0]",
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 24,
+    "arm": "identity",
+    "axes": 1,
+    "raw": "[0,1,0]",
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 24,
+    "arm": "chosen0",
+    "axes": 1,
+    "raw": "[0,1,0]",
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 24,
+    "arm": "chosen1",
+    "axes": 1,
+    "raw": "[0,1,0]",
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 24,
+    "arm": "chosen4",
+    "axes": 1,
+    "raw": "[0,1,0]",
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 24,
+    "arm": "control0",
+    "axes": 1,
+    "raw": "[0,0,1]",
+    "move": [
+      0,
+      0,
+      1
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 1,
+    "same": false,
+    "mtp": true
+  },
+  {
+    "i": 24,
+    "arm": "control1",
+    "axes": 1,
+    "raw": "[0,1,0]",
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 24,
+    "arm": "control4",
+    "axes": 1,
+    "raw": "[0,1,0]",
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 25,
+    "arm": "clean",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 25,
+    "arm": "identity",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 25,
+    "arm": "chosen0",
+    "axes": 0,
+    "raw": "[1, 0, 0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 1,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 25,
+    "arm": "chosen1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 25,
+    "arm": "chosen4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 25,
+    "arm": "control0",
+    "axes": 0,
+    "raw": "[0,1,0]",
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 1,
+    "same": false,
+    "mtp": true
+  },
+  {
+    "i": 25,
+    "arm": "control1",
+    "axes": 0,
+    "raw": "[0,1,0]",
+    "move": [
+      0,
+      1,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 1,
+    "same": false,
+    "mtp": true
+  },
+  {
+    "i": 25,
+    "arm": "control4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 27,
+    "arm": "clean",
+    "axes": 3,
+    "raw": "[1,1,0]",
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 2,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 27,
+    "arm": "identity",
+    "axes": 3,
+    "raw": "[1,1,0]",
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 2,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 27,
+    "arm": "chosen0",
+    "axes": 3,
+    "raw": "[1,1,0]",
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 2,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 27,
+    "arm": "chosen1",
+    "axes": 3,
+    "raw": "[1, 0, -1]",
+    "move": [
+      1,
+      0,
+      -1
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 27,
+    "arm": "chosen4",
+    "axes": 3,
+    "raw": "[1,0,1]",
+    "move": [
+      1,
+      0,
+      1
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 27,
+    "arm": "control0",
+    "axes": 3,
+    "raw": "[1,1,0]",
+    "move": [
+      1,
+      1,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 2,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 27,
+    "arm": "control1",
+    "axes": 3,
+    "raw": "[1,0,1]",
+    "move": [
+      1,
+      0,
+      1
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 2,
+    "nonzero": 2,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 27,
+    "arm": "control4",
+    "axes": 3,
+    "raw": "[1,0,0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 30,
+    "arm": "clean",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 30,
+    "arm": "identity",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 30,
+    "arm": "chosen0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 30,
+    "arm": "chosen1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 30,
+    "arm": "chosen4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 30,
+    "arm": "control0",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 30,
+    "arm": "control1",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 30,
+    "arm": "control4",
+    "axes": 0,
+    "raw": "[0,0,0]",
+    "move": [
+      0,
+      0,
+      0
+    ],
+    "expected": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hit": true,
+    "components": 3,
+    "nonzero": 0,
+    "same": true,
+    "mtp": true
+  },
+  {
+    "i": 31,
+    "arm": "clean",
+    "axes": 2,
+    "raw": "[1,0,0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 31,
+    "arm": "identity",
+    "axes": 2,
+    "raw": "[1,0,0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 31,
+    "arm": "chosen0",
+    "axes": 2,
+    "raw": "[1,0,0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 31,
+    "arm": "chosen1",
+    "axes": 2,
+    "raw": "[1,0,0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 31,
+    "arm": "chosen4",
+    "axes": 2,
+    "raw": "[1,0,0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 31,
+    "arm": "control0",
+    "axes": 2,
+    "raw": "[1, 0, 0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": false,
+    "mtp": false
+  },
+  {
+    "i": 31,
+    "arm": "control1",
+    "axes": 2,
+    "raw": "[1,0,0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  },
+  {
+    "i": 31,
+    "arm": "control4",
+    "axes": 2,
+    "raw": "[1,0,0]",
+    "move": [
+      1,
+      0,
+      0
+    ],
+    "expected": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "hit": false,
+    "components": 1,
+    "nonzero": 1,
+    "same": true,
+    "mtp": false
+  }
+]

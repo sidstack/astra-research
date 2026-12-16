@@ -1,0 +1,17 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":112,"y":509}
+Executed click
+Step 2 proposed {"action":"scroll","amount":-3}
+Executed scroll
+Step 3 proposed {"action":"click","x":113,"y":692}
+Executed click
+Step 4 proposed {"action":"click","x":112,"y":692}
+Step 5 proposed {"action":"scroll","amount":3,"x":490,"y":500}
+Executed scroll
+Step 6 proposed {"action":"done"}
+Step 7 proposed {"action":"scroll","amount":-3}
+Executed scroll
+Step 8 proposed {"action":"click","x":121,"y":900}
+Executed click
+Step 9 proposed {"action":"done"}
+The screenshot displays a page with the heading 'Selection saved'. Beneath this, a list item explicitly reads 'Maple, Olive'. This visually confirms that the selection 'Maple' and 'Olive' was applied and saved as requested.

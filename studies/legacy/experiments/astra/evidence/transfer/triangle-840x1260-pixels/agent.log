@@ -1,0 +1,5 @@
+The screenshot shows a blue right isosceles triangle drawn with the pen tool in Sketchbook. The triangle has a horizontal base, a vertical left side, and the right angle is located at the bottom-left vertex. The shape is continuous and large relative to the canvas.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[119,834],[834,834],[119,357],[119,834]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

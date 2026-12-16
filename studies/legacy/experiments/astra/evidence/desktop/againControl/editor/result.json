@@ -1,0 +1,206 @@
+{
+  "task": "editor",
+  "success": false,
+  "exit": 1,
+  "seconds": 8.37,
+  "actions": 10,
+  "proposals": 12,
+  "repeats": 0,
+  "inference_ms": 4715,
+  "claims_success": false,
+  "save_attempts": 0,
+  "requests": [
+    {
+      "start": 0.024193196994019672,
+      "ms": 382.2,
+      "usage": {
+        "prompt_tokens": 2124,
+        "completion_tokens": 22,
+        "total_tokens": 2146,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"click\", \"x\": 49, \"y\": 343}"
+    },
+    {
+      "start": 0.7656244309910107,
+      "ms": 368.7,
+      "usage": {
+        "prompt_tokens": 2138,
+        "completion_tokens": 22,
+        "total_tokens": 2160,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"click\", \"x\": 86, \"y\": 335}"
+    },
+    {
+      "start": 1.492736234999029,
+      "ms": 389.8,
+      "usage": {
+        "prompt_tokens": 2154,
+        "completion_tokens": 23,
+        "total_tokens": 2177,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"click\", \"x\": 178, \"y\": 334}"
+    },
+    {
+      "start": 2.244392799999332,
+      "ms": 375.9,
+      "usage": {
+        "prompt_tokens": 2170,
+        "completion_tokens": 23,
+        "total_tokens": 2193,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"click\", \"x\": 128, \"y\": 345}"
+    },
+    {
+      "start": 2.9785674449813087,
+      "ms": 436.2,
+      "usage": {
+        "prompt_tokens": 2186,
+        "completion_tokens": 34,
+        "total_tokens": 2220,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"replace_line\", \"text\": \"retries = 6\", \"x\": 500, \"y\": 500}"
+    },
+    {
+      "start": 3.440854791988386,
+      "ms": 378.1,
+      "usage": {
+        "prompt_tokens": 2225,
+        "completion_tokens": 22,
+        "total_tokens": 2247,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"click\", \"x\": 68, \"y\": 335}"
+    },
+    {
+      "start": 4.175468814006308,
+      "ms": 390.6,
+      "usage": {
+        "prompt_tokens": 2239,
+        "completion_tokens": 23,
+        "total_tokens": 2262,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"click\", \"x\": 141, \"y\": 334}"
+    },
+    {
+      "start": 4.929153592995135,
+      "ms": 423.4,
+      "usage": {
+        "prompt_tokens": 2256,
+        "completion_tokens": 33,
+        "total_tokens": 2289,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"replace_line\", \"text\": \"retries = 6\", \"x\": 67, \"y\": 337}"
+    },
+    {
+      "start": 5.378287236992037,
+      "ms": 386.1,
+      "usage": {
+        "prompt_tokens": 2294,
+        "completion_tokens": 22,
+        "total_tokens": 2316,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"click\", \"x\": 86, \"y\": 335}"
+    },
+    {
+      "start": 6.120273618987994,
+      "ms": 394.6,
+      "usage": {
+        "prompt_tokens": 2294,
+        "completion_tokens": 22,
+        "total_tokens": 2316,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"drag\", \"x\": 72, \"y\": 336}"
+    },
+    {
+      "start": 6.877681936981389,
+      "ms": 394.7,
+      "usage": {
+        "prompt_tokens": 2293,
+        "completion_tokens": 23,
+        "total_tokens": 2316,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"drag\", \"x\": 124, \"y\": 337}"
+    },
+    {
+      "start": 7.636283169995295,
+      "ms": 394.6,
+      "usage": {
+        "prompt_tokens": 2294,
+        "completion_tokens": 22,
+        "total_tokens": 2316,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"drag\", \"x\": 98, \"y\": 336}"
+    }
+  ]
+}

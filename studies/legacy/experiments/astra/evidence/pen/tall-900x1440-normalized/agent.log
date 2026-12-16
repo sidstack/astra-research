@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[375,278],[625,278],[625,778],[375,778],[375,278]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The image displays a large closed rectangle drawn in a single blue outline. The rectangle is axis-aligned with four straight segments. Based on the coordinates [[375,278],[625,278],[625,778],[375,778],[375,278]], the width is 250 pixels and the height is 500 pixels, which is exactly twice as tall as it is wide.

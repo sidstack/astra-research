@@ -1,0 +1,119 @@
+{
+  "arm": "early",
+  "sha256": "7a23553781ff2912e1b0afe48143324b79d5ef81c3424657155a8c17853d4ee4",
+  "seconds": 39.9,
+  "planes": [
+    {
+      "name": "blk.3.attn_k.weight",
+      "offset": 23907213312,
+      "bytes": 1048576,
+      "before": "647b3e023fe0c7e3575ad8568f6401f7caaaf8ca0c8c9ede6ebb53f89b7e111f",
+      "after": "8243649bb6530cd937d285a1991dcd7b99ec2fe17ef42d86b0162bd44e92b679"
+    },
+    {
+      "name": "blk.3.attn_k.weight",
+      "offset": 23908261888,
+      "bytes": 16384,
+      "before": "39048bb602b5179d2b480941776c6b3f05f6150cac47e3b4640fe1c39075f341",
+      "after": "f0a52dd767293c4811e3dda079db9b7bed246213bd42d6ec97b935caf935db5c"
+    },
+    {
+      "name": "blk.3.attn_output.weight",
+      "offset": 23908282368,
+      "bytes": 8388608,
+      "before": "cb467b59940193c45c3fe070903a4b1ac3bc5e0a89fa7fe4b7eb136bedb395ca",
+      "after": "94c5f6baef8f232e987c840a1a66c66498a8e2011db5c5c700303aac1f322ac5"
+    },
+    {
+      "name": "blk.3.attn_output.weight",
+      "offset": 23916670976,
+      "bytes": 131072,
+      "before": "61f738610585bb19d0d36be147451d6a75920c7afaffea4901f9bfcaec167877",
+      "after": "8169c0e86aec3b04b90455c97483c5ac16016cf1c9c0841e8264e16213e01134"
+    },
+    {
+      "name": "blk.3.attn_qg.weight",
+      "offset": 23916806144,
+      "bytes": 10485760,
+      "before": "3e6f6178b9602ce7e52b75addef75d03227f441b41910c542c338f24a1fe6ca3",
+      "after": "11ee86bb1d55e72a62556396d177b38cad0efc995e7f8f05b725a5b69530c72f"
+    },
+    {
+      "name": "blk.3.attn_qg.weight",
+      "offset": 23927291904,
+      "bytes": 32768,
+      "before": "37c85087f0ab71b0aae3213fd807c9ceefa54fa9cc0fb7928787b1ae6a4eb807",
+      "after": "3d700143839212b29bd28771c1c33841fa37022913145b598abf91797f60d960"
+    },
+    {
+      "name": "blk.3.attn_v.weight",
+      "offset": 23927394304,
+      "bytes": 1048576,
+      "before": "781d53ceb5a6ca4a8ab315ab5fcbc4b2a0b9ab42ae0fb8937ca366f3343e15bf",
+      "after": "8b3853e553e68083cf36c52fcda6a350dd03ac6d758391269e2f1fac79a12977"
+    },
+    {
+      "name": "blk.3.attn_v.weight",
+      "offset": 23928442880,
+      "bytes": 16384,
+      "before": "6970cafef2e66e9ec54ad78d101deeaa831c198ffabc3ab30823a76ee5fa85e5",
+      "after": "bbf910c3efdf903188ed0e3193c1c98dfd1ee35eadae912dfa38433715bc83e2"
+    },
+    {
+      "name": "blk.7.attn_k.weight",
+      "offset": 25788002304,
+      "bytes": 1048576,
+      "before": "25ad7c4b0228e7f61b95d9ee6f4699720827219247cd9cb402349a93a788392d",
+      "after": "7071ae32b1ffa6a881b1edd714c03e5cb34d0e1378bff3bc7955a866cdab1d97"
+    },
+    {
+      "name": "blk.7.attn_k.weight",
+      "offset": 25789050880,
+      "bytes": 16384,
+      "before": "e6b243bd5900d000905bf0a9b08782c681256b77cc86cecae63d1c6374e0e3bf",
+      "after": "d8b30a5a7f7faa1e33288df29edecd01a6efce5781111047931fa9d1eee56293"
+    },
+    {
+      "name": "blk.7.attn_output.weight",
+      "offset": 25789071360,
+      "bytes": 8388608,
+      "before": "a51816ed7c927113a8d3833736778a6e7154d0155d52e411631c804687fe53c8",
+      "after": "2c276676a4f3c7a3657a79b97dd838c2aab7999f5e1853ef412e2ce6c02f3cff"
+    },
+    {
+      "name": "blk.7.attn_output.weight",
+      "offset": 25797459968,
+      "bytes": 131072,
+      "before": "909607b334bbfec07838d771d6ea03c45216f9690a15f97fec5bf5d269a2143f",
+      "after": "e4adc198368ad9782d24a54e043cf498c851f95048612e519e17935617587b1a"
+    },
+    {
+      "name": "blk.7.attn_qg.weight",
+      "offset": 25797595136,
+      "bytes": 10485760,
+      "before": "d44169a9a599afc1ad0257dc5e574e1b1aba4c0fc07d7b078e3a70b76b4b1d64",
+      "after": "c29afc7e7d94f08ea2793890b4456a9ca861a68ccb5000384527a84f5aebbe8f"
+    },
+    {
+      "name": "blk.7.attn_qg.weight",
+      "offset": 25808080896,
+      "bytes": 32768,
+      "before": "a5d2eeb90021b1382305d23793c25a18ef065ec80e43b35446ae5044dce74641",
+      "after": "c6dbd5c0e39d7fc6044339658f82e28311bf24d3a675ea59a4ce020770e9c7ce"
+    },
+    {
+      "name": "blk.7.attn_v.weight",
+      "offset": 25808183296,
+      "bytes": 1048576,
+      "before": "82b3ec2cbc2809c016f7147774e0fd5907b3dce7455bc1161471a4ab0035c46f",
+      "after": "943f543c806768c1bdb1136024e58acb893464d5bea531101265fe5b4472877e"
+    },
+    {
+      "name": "blk.7.attn_v.weight",
+      "offset": 25809231872,
+      "bytes": 16384,
+      "before": "c6614abafba2360213e8b981d09ab191fb93f81541defd0195694122a69f5844",
+      "after": "e816af61ea2be8b899f12f5b566a1ac57c2de07d1fb379635ae033761be013d1"
+    }
+  ]
+}

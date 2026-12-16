@@ -1,0 +1,12 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":112,"y":507}
+Executed click
+Step 2 proposed {"action":"click","x":112,"y":507}
+Step 3 proposed {"action":"scroll","amount":-3,"x":500,"y":500}
+Executed scroll
+Step 4 proposed {"action":"click","x":112,"y":691}
+Executed click
+Step 5 proposed {"action":"click","x":120,"y":899}
+Executed click
+Step 6 proposed {"action":"done"}
+The page displays the heading 'Selection saved' and the text 'Maple, Olive', confirming only Maple and Olive were selected and saved.

@@ -1,0 +1,3 @@
+# Localizing spatial binding in the vision stack
+
+Mechanistic follow-up only on the frozen development images. No model selection or new export. Repeat the same cyclic movements before grid position addition, immediately afterward and inside the vision blocks. Verify identity and that the patch transform actually ran. Both axes on each of the 52 inputs, layers −1 (before learned addition), 0, 9, 18 and 27, where indices count completed vision blocks. Compare post-merge shifts against layer 27. Include fixed text and icon subsets, marking deterministic direction confounding. When supply of GPU time is tight prioritize all layers in order per item. One camera per task, no additional query hints. Endpoints as in axis/PLAN.md. All accesses through isolated engine.

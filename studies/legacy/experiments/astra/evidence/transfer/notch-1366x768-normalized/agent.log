@@ -1,0 +1,5 @@
+The canvas displays a blue outline drawn with the active pen tool. The shape forms a large L geometry, consistent with a square where the upper right quadrant has been removed. The figure appears to be drawn in a single continuous stroke with clean, straight lines, occupying a significant portion of the white drawing area.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[230,185],[230,810],[760,810],[760,495],[510,495],[510,185],[230,185]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

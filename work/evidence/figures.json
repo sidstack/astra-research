@@ -1,0 +1,800 @@
+[
+  {
+    "name": "action-readback",
+    "section": "01   Decisions and controls",
+    "sha256": "3c93b34ed3fcce3bea0888d015eef4c3ae2a09b0798e60a80f5ffe2cdb5df929",
+    "metrics": true
+  },
+  {
+    "name": "anatomy",
+    "section": "01   Decisions and controls",
+    "sha256": "4394510be3f1345d260b7a859cebf2c10cac7cc7a3b39164b50ca8282bcb16be",
+    "metrics": true
+  },
+  {
+    "name": "boundary",
+    "section": "01   Decisions and controls",
+    "sha256": "0cecec710cf46f33fe9d756ddbffe8060884246aa8f71c752ae02b53c139bd6f",
+    "metrics": true
+  },
+  {
+    "name": "checkpoint-composition",
+    "section": "01   Decisions and controls",
+    "sha256": "6d75666a3316c33eb3dd03e403074edf644bce1080d013e88d1b1dabfdc6ce22",
+    "metrics": true
+  },
+  {
+    "name": "collateral",
+    "section": "01   Decisions and controls",
+    "sha256": "b60a9f6f5d3c873852fb15ae9844d4e8342354e7bb880bb5c4ea7bb1e449d410",
+    "metrics": true
+  },
+  {
+    "name": "dev-gates",
+    "section": "01   Decisions and controls",
+    "sha256": "76cbafdcf96d4ecebb16514dafac124a6d38aa9b6c6e727527398036ad5dec01",
+    "metrics": true
+  },
+  {
+    "name": "interfaces",
+    "section": "01   Decisions and controls",
+    "sha256": "05a355edbc6136d27a56ed38462edb134ead8c27d3e27e804109cd1133316de7",
+    "metrics": true
+  },
+  {
+    "name": "live-address",
+    "section": "01   Decisions and controls",
+    "sha256": "dc6afb8f7dbc1596f680ca02ccd65c49140dd8bb024816167b3a01d3fde85922",
+    "metrics": true
+  },
+  {
+    "name": "live-writes",
+    "section": "01   Decisions and controls",
+    "sha256": "a21ab260a4e23e57763d26672bcc15791c9fb054bfec9a756c96da04e3eb8bd5",
+    "metrics": true
+  },
+  {
+    "name": "pi-first-score",
+    "section": "01   Decisions and controls",
+    "sha256": "131c4802eaa4ad9a777a30457145a8beae5d8f29ad38257c31b24900da85cce2",
+    "metrics": true
+  },
+  {
+    "name": "reasoning-budget",
+    "section": "01   Decisions and controls",
+    "sha256": "867a233d29ec79b258feceb429497414a5169470fc53f37e17776c3b7f1cf3f0",
+    "metrics": true
+  },
+  {
+    "name": "screen",
+    "section": "01   Decisions and controls",
+    "sha256": "be774c7fd7023ca5eed309f476c0d11ecc38f2b12d67bf0dba30aafc55821bcb",
+    "metrics": true
+  },
+  {
+    "name": "state-errors",
+    "section": "01   Decisions and controls",
+    "sha256": "809d151e3f1a0e1fbcbc3b1788f4576d67569c9bf5d571ece81e5d6d98576a8f",
+    "metrics": true
+  },
+  {
+    "name": "study-decision",
+    "section": "01   Decisions and controls",
+    "sha256": "d9f11760e65363bd9ac17dd03e835debcceb7ad140e87b11e5cdcdb5f567727a",
+    "metrics": true
+  },
+  {
+    "name": "supplemental-episodes",
+    "section": "01   Decisions and controls",
+    "sha256": "1b5c5f19de0d9ff903bd1bc592301408aa74743e37e2008066ad8c92d0d11408",
+    "metrics": true
+  },
+  {
+    "name": "supplemental-gates",
+    "section": "01   Decisions and controls",
+    "sha256": "60b545d74d6087a9c183884530781441e9e93bd943069441ba11a98a4c71cb6d",
+    "metrics": true
+  },
+  {
+    "name": "trajectory-stages",
+    "section": "01   Decisions and controls",
+    "sha256": "b9d5d57f501462aef9018acbe1f7dd797830742a01d86c3741b7bea4ff82b2c1",
+    "metrics": true
+  },
+  {
+    "name": "weight-realization",
+    "section": "01   Decisions and controls",
+    "sha256": "e5d62a2ea5dc3ecf9ae79750e87763b09c3da326c80fc5bf215605305286bd5c",
+    "metrics": true
+  },
+  {
+    "name": "binding",
+    "section": "02   Control identity and persistence",
+    "sha256": "fa0ef94df3976a18a1f762c513abf0b511cd20999c2cefbe6c16c4f46d8874c7",
+    "metrics": true
+  },
+  {
+    "name": "binding-regions",
+    "section": "02   Control identity and persistence",
+    "sha256": "50f3f6f73c153638f3643724570183f57379c8f243fcdaeee665b97e098b7bdf",
+    "metrics": true
+  },
+  {
+    "name": "comparator",
+    "section": "02   Control identity and persistence",
+    "sha256": "b9ba4a7d14f36c8588b0ff0fe5769276dc96d4eb4bb2e9f820b7602fb7bbad1b",
+    "metrics": true
+  },
+  {
+    "name": "factor-attention",
+    "section": "02   Control identity and persistence",
+    "sha256": "a91b971f8babdbccc0124851681042438665ac23eeecdf2e71635a8ded3c7c47",
+    "metrics": true
+  },
+  {
+    "name": "factor-transfer",
+    "section": "02   Control identity and persistence",
+    "sha256": "d1a74c73ef6916cd600d5d7d67d8a5fdaae38e0f3aa6e848d2f9b515dd5be5bc",
+    "metrics": true
+  },
+  {
+    "name": "field-roles",
+    "section": "02   Control identity and persistence",
+    "sha256": "d1e3c0eab54ce2d7224fe759013c8c5794f39a2be1c02bd5cbbe271382e41415",
+    "metrics": true
+  },
+  {
+    "name": "ground-decoding",
+    "section": "02   Control identity and persistence",
+    "sha256": "1a882746dee6c7c2eea18eaec4f7860fc3a2d368cfdcc7a3b05dec72768d214c",
+    "metrics": true
+  },
+  {
+    "name": "key-binding",
+    "section": "02   Control identity and persistence",
+    "sha256": "17cb5b8a64de001e78f90cf3e6d30acde5172605fa4623f6284ea72cf48be220",
+    "metrics": true
+  },
+  {
+    "name": "key-exchange",
+    "section": "02   Control identity and persistence",
+    "sha256": "a884da12f58a73df84649bf6482a702d1bf6f1c2b62bd905bccf4c630c8626f3",
+    "metrics": true
+  },
+  {
+    "name": "key-pressure",
+    "section": "02   Control identity and persistence",
+    "sha256": "3a3aab4227fb39fcc5f3c859ba80065a5a12aed623a02747b09aaa15cbdec8b1",
+    "metrics": true
+  },
+  {
+    "name": "local-match",
+    "section": "02   Control identity and persistence",
+    "sha256": "22987e41b9d37611a146c73988fd3b4d0ce76d58e40e8ffec54757754e558ba9",
+    "metrics": true
+  },
+  {
+    "name": "match-causal",
+    "section": "02   Control identity and persistence",
+    "sha256": "a8b398cc5f9218d4d095a9a1f83d947dd038170a6f5432f24d657d07c27c57ec",
+    "metrics": true
+  },
+  {
+    "name": "match-map",
+    "section": "02   Control identity and persistence",
+    "sha256": "e11f275b247f735580cdf78fe63674989a0a947bbc838675190c67687d99c71a",
+    "metrics": true
+  },
+  {
+    "name": "match-receiver",
+    "section": "02   Control identity and persistence",
+    "sha256": "83da38f94af4efe97b83a108218496d2ea040ab26e8b53ee36496f6b60737d59",
+    "metrics": true
+  },
+  {
+    "name": "match-transport",
+    "section": "02   Control identity and persistence",
+    "sha256": "f84df985b54f90b40aacb7f0d358b5f6188c20483f39e48d90467bfe4001a182",
+    "metrics": true
+  },
+  {
+    "name": "raster-atlas",
+    "section": "02   Control identity and persistence",
+    "sha256": "912e470fa5976c123b2ebcdaf44738a2888ba94532f6ebf4bbc5917c60444f0f",
+    "metrics": true
+  },
+  {
+    "name": "raster-path",
+    "section": "02   Control identity and persistence",
+    "sha256": "453fcefdb7455678ec1af95234c1b904567f9fad0be2e25a7540d9793eb1d96a",
+    "metrics": true
+  },
+  {
+    "name": "replication-design",
+    "section": "02   Control identity and persistence",
+    "sha256": "293ab0909732ca35869428f32d7c46287807bacc7b88163a5111088c43592485",
+    "metrics": true
+  },
+  {
+    "name": "replication-map",
+    "section": "02   Control identity and persistence",
+    "sha256": "d4d93b41046e7a702b0d97248d2c9a0f51d096e4ce08d013e0d462ba0c98c279",
+    "metrics": true
+  },
+  {
+    "name": "role-maps",
+    "section": "02   Control identity and persistence",
+    "sha256": "a99250949c7256d8c455c7b068c2fe8b799420d75879bb8bbd5d47eae2253d0d",
+    "metrics": true
+  },
+  {
+    "name": "routing",
+    "section": "02   Control identity and persistence",
+    "sha256": "128f4af09ccdd8ea361bce0bd681e050a01a6c914d90fd1e51521d1fefc05d22",
+    "metrics": true
+  },
+  {
+    "name": "shared-value",
+    "section": "02   Control identity and persistence",
+    "sha256": "beafb61f6187ef7360d64d209de295cfc228f3f14b10e5a670341b9fbe33aa2e",
+    "metrics": true
+  },
+  {
+    "name": "softmax-logic",
+    "section": "02   Control identity and persistence",
+    "sha256": "66b01d194a8655a71dfc438987514ba2ce7f929da883b0a07b93e35c2edc1fd5",
+    "metrics": true
+  },
+  {
+    "name": "spatial-emergence",
+    "section": "02   Control identity and persistence",
+    "sha256": "6705c2af2290cd4def4f5c88850785b2e62a92ac0ae4437e8481bf4d33d81e4c",
+    "metrics": true
+  },
+  {
+    "name": "state-causality",
+    "section": "02   Control identity and persistence",
+    "sha256": "8bf1320317cdb6517e364faceada0f6d45b314a865b37b45226a5893cd06c062",
+    "metrics": true
+  },
+  {
+    "name": "state-fields",
+    "section": "02   Control identity and persistence",
+    "sha256": "3c983b3d0e67279056fc10bebce833248eb9de712a3f7df307f141bc2deb6ad2",
+    "metrics": true
+  },
+  {
+    "name": "state-gate",
+    "section": "02   Control identity and persistence",
+    "sha256": "536f06fb303cc2a6dc74037b1dcdc84170b2575ef18f3666881a521177298a7f",
+    "metrics": true
+  },
+  {
+    "name": "state-readout",
+    "section": "02   Control identity and persistence",
+    "sha256": "2c4c45384d69be1a6325a82698a36bce66f748a07378d8ae462e9ed01e3f21cd",
+    "metrics": true
+  },
+  {
+    "name": "state-transfer",
+    "section": "02   Control identity and persistence",
+    "sha256": "4b70116494936635adc64cffeac7d7696e8baed01e31e9bb42b497766f2fd17d",
+    "metrics": true
+  },
+  {
+    "name": "status-exchange",
+    "section": "02   Control identity and persistence",
+    "sha256": "b4d88e8ab76f80bdce732614f04a6416e7edad42f48f1901afff9defba06f000",
+    "metrics": true
+  },
+  {
+    "name": "status-path",
+    "section": "02   Control identity and persistence",
+    "sha256": "aedc352be0fd48ccd4bbc3628feb0f293a84a564139f5fed3b8ff903b5b2b4fa",
+    "metrics": true
+  },
+  {
+    "name": "status-sources",
+    "section": "02   Control identity and persistence",
+    "sha256": "f63502381b593c0f368ba9b4a6a2d40234ffee81b701424c0c3bf1eea27729d2",
+    "metrics": true
+  },
+  {
+    "name": "status-use",
+    "section": "02   Control identity and persistence",
+    "sha256": "0b7fdec78cd182d823bb99d9247c96bccff99b6c3a5bd03b5517135092f8dbc6",
+    "metrics": true
+  },
+  {
+    "name": "target-map",
+    "section": "02   Control identity and persistence",
+    "sha256": "b8e75a2ab7287e2bdd7929f7e0b667aaf96cb360d9c37694e03f2e273c565dfe",
+    "metrics": true
+  },
+  {
+    "name": "target-scales",
+    "section": "02   Control identity and persistence",
+    "sha256": "452490fb9e8b57d2ad4ed1f554c045955edb5f6fae3ec70950e72ce22ae252ff",
+    "metrics": true
+  },
+  {
+    "name": "value-origin",
+    "section": "02   Control identity and persistence",
+    "sha256": "8ef8ffa745c0ea6a201dfe1455703139206a95df70fd6b249e9b3f9b5994034e",
+    "metrics": true
+  },
+  {
+    "name": "value-receivers",
+    "section": "02   Control identity and persistence",
+    "sha256": "58681034480da902db4dbf7bad01234f575c7c275c2962afcee62b686e7e98f2",
+    "metrics": true
+  },
+  {
+    "name": "value-split",
+    "section": "02   Control identity and persistence",
+    "sha256": "d4b56c78e4ea7f1b8bb7c804116aee7c14fe117088f990e86782e8b0577aef1a",
+    "metrics": true
+  },
+  {
+    "name": "causal",
+    "section": "03   Causal routes",
+    "sha256": "753286e0e55138d9919cdc2a636fcb448246c9b3a54f13c12de854565a488e91",
+    "metrics": true
+  },
+  {
+    "name": "direct-transport",
+    "section": "03   Causal routes",
+    "sha256": "8b3b167257cad2d664acc50bc858df67aa4c720e85342f3300784168fc3e7ccd",
+    "metrics": true
+  },
+  {
+    "name": "downstream-heads",
+    "section": "03   Causal routes",
+    "sha256": "c0cace749cf15f8fea9d8bdac93e8e1eeb8d6822e2c33b4e5fa0222beced1b92",
+    "metrics": true
+  },
+  {
+    "name": "head-geometry",
+    "section": "03   Causal routes",
+    "sha256": "7dbb07a3358dcd357e15fe8ee0be197f65039d0605b6bbe8292daa54d79f5fce",
+    "metrics": true
+  },
+  {
+    "name": "head-mediation",
+    "section": "03   Causal routes",
+    "sha256": "743c9c93ea47b3c437d84704fec9d67532ccc249ebb66b0d447e0b9945040956",
+    "metrics": true
+  },
+  {
+    "name": "last-self",
+    "section": "03   Causal routes",
+    "sha256": "2cc577f10341b81d9437f2a111a81bf8ff08bac4f737544a1da87528c4f5222e",
+    "metrics": true
+  },
+  {
+    "name": "late-attention",
+    "section": "03   Causal routes",
+    "sha256": "d293eccd0447690c61b2ae75996f18abeaf9f447b2277b36298c788456bf334b",
+    "metrics": true
+  },
+  {
+    "name": "late-routes",
+    "section": "03   Causal routes",
+    "sha256": "9eb83daf770291b67b54c570d1ac1351be22512cb3185e07345d7bb19125b4a4",
+    "metrics": true
+  },
+  {
+    "name": "memory-inputs",
+    "section": "03   Causal routes",
+    "sha256": "214530572e7cc64f1f4af1524ace3debcb7cd2eb346aee453219a0c7951f0211",
+    "metrics": true
+  },
+  {
+    "name": "memory-retention",
+    "section": "03   Causal routes",
+    "sha256": "1d7e848d477eb0f0f0cd06ddba4060099627947497b5bfd7e0c85c625ac544de",
+    "metrics": true
+  },
+  {
+    "name": "opposite-writes",
+    "section": "03   Causal routes",
+    "sha256": "3bac9deadac4c8ea22a3a1120e4c8c26d1398d735d4965d9da4fcc4ac201547e",
+    "metrics": true
+  },
+  {
+    "name": "prefix-source",
+    "section": "03   Causal routes",
+    "sha256": "a0eac963bb41c8873aace30ca420a94ff50179b07870ed09b8648a9b19be2188",
+    "metrics": true
+  },
+  {
+    "name": "query-account",
+    "section": "03   Causal routes",
+    "sha256": "a021560eb90a9a65b96bedbbb142b647abce0a6042e5476b67c4366a60ee14ec",
+    "metrics": true
+  },
+  {
+    "name": "query-effects",
+    "section": "03   Causal routes",
+    "sha256": "910ae81f569e4fe27159b701a379241f34c8680fd85fb45e32c9f3fe075cab9e",
+    "metrics": true
+  },
+  {
+    "name": "query-path",
+    "section": "03   Causal routes",
+    "sha256": "c700a95d8760cf3859185df869c7f9fd8d872afc62e5c4e02658b2fd3ee05317",
+    "metrics": true
+  },
+  {
+    "name": "recurrent-parts",
+    "section": "03   Causal routes",
+    "sha256": "b2b4ccbf2ecad0904a8bdf860ea6f4523b5b009e6f29ebb30068468aa653d04c",
+    "metrics": true
+  },
+  {
+    "name": "sender-receiver",
+    "section": "03   Causal routes",
+    "sha256": "8d30ba9b7288bc464ce51c6519045bda24132128b3e9ec491eee28185120258b",
+    "metrics": true
+  },
+  {
+    "name": "single-recurrent-head",
+    "section": "03   Causal routes",
+    "sha256": "6a01f285fa33a205fa9b3329f64fdaab400e4f517248de0be6dbe92729d06fe3",
+    "metrics": true
+  },
+  {
+    "name": "write-accounting",
+    "section": "03   Causal routes",
+    "sha256": "7d73a339af3d5f700a068e0e441e29403f90cc7126826d4a4543ab021b8ec6a2",
+    "metrics": true
+  },
+  {
+    "name": "action-path",
+    "section": "04   Choice of action and spelling",
+    "sha256": "9df6d40e9cf5e332ffdc8d56d5ddaeb8ef01ca3307f01ac95a914a85b9c36b1c",
+    "metrics": true
+  },
+  {
+    "name": "command-controls",
+    "section": "04   Choice of action and spelling",
+    "sha256": "a0c835ab43629bcb398ded38465ec2605dd267b60d1b5c4aedb25ef2ca15fcae",
+    "metrics": true
+  },
+  {
+    "name": "command-edits",
+    "section": "04   Choice of action and spelling",
+    "sha256": "e6e45e21ab9ddcee13d644f0e30adf8d7cf99d6d93e6545be129330ba4718b2d",
+    "metrics": true
+  },
+  {
+    "name": "command-ffn",
+    "section": "04   Choice of action and spelling",
+    "sha256": "a8637ba463e397abfedd209315b08fd51f90a70ab230ad4023ca3a5bdc2176e1",
+    "metrics": true
+  },
+  {
+    "name": "command-linear",
+    "section": "04   Choice of action and spelling",
+    "sha256": "30cdd67071f1c46f893b473a84eed1dadaa250ee2af467445212225808478d24",
+    "metrics": true
+  },
+  {
+    "name": "command-replay",
+    "section": "04   Choice of action and spelling",
+    "sha256": "67ae684e915c7b96d56b88fad9415de7001de099f1e4b961dd8ab125de5760ca",
+    "metrics": true
+  },
+  {
+    "name": "command-response",
+    "section": "04   Choice of action and spelling",
+    "sha256": "7f84c11224468646a9f66a24a78040af80e0eb6e6f62362d80bc5a70c487fe47",
+    "metrics": true
+  },
+  {
+    "name": "command-routing",
+    "section": "04   Choice of action and spelling",
+    "sha256": "8f6e4aea7c1212a40e73a6b7410ea742d51612cd60cb602c8b4fe80cd4f5cd2c",
+    "metrics": true
+  },
+  {
+    "name": "command-threshold",
+    "section": "04   Choice of action and spelling",
+    "sha256": "2340443daff346190abdd9676db7e12c0cdd475cd696fbb9f15aca680f448c1b",
+    "metrics": true
+  },
+  {
+    "name": "command-trajectory",
+    "section": "04   Choice of action and spelling",
+    "sha256": "9bb4fe3b2aeca56074bae1f9130c128702b9c4487e9974cbee8dc2661c55ece6",
+    "metrics": true
+  },
+  {
+    "name": "ffn-content",
+    "section": "04   Choice of action and spelling",
+    "sha256": "4ca552099cdf4fa8401d89d05ecf8179a68d5381bb0ce24e88b9086b5a346283",
+    "metrics": true
+  },
+  {
+    "name": "lexical-swaps",
+    "section": "04   Choice of action and spelling",
+    "sha256": "d32cadae868e67e0c208d78be1860aab833f42be68e3560aaa0864aaef708847",
+    "metrics": true
+  },
+  {
+    "name": "word-operations",
+    "section": "04   Choice of action and spelling",
+    "sha256": "97eb03e2c6c129e219405f4d6e962a36b9bba8bc3510ec25cb489b36cc7fe47c",
+    "metrics": true
+  },
+  {
+    "name": "word-reads",
+    "section": "04   Choice of action and spelling",
+    "sha256": "e2653f08b94492ffdee6af3bf494e0ff9de678af8765a5ee55eb94bfb7f628ac",
+    "metrics": true
+  },
+  {
+    "name": "wording-plane",
+    "section": "04   Choice of action and spelling",
+    "sha256": "fb4bc124f73b943a63156fdb2a92b763abdfce1e06d5457b256bf12e8613eaa4",
+    "metrics": true
+  },
+  {
+    "name": "wording-response",
+    "section": "04   Choice of action and spelling",
+    "sha256": "0c97a1e15361e7be095cd9e114fd3b29a854f4f9a476e8be356b5405798b746a",
+    "metrics": true
+  },
+  {
+    "name": "angle-attention",
+    "section": "05   Direction and motion",
+    "sha256": "bdf3e811596e8f29910eae1800932a190ab646906084046a26aa0e4d8ce0ecc0",
+    "metrics": true
+  },
+  {
+    "name": "angle-causal",
+    "section": "05   Direction and motion",
+    "sha256": "bcf6be49458e19084fcf5fe82f1349e871af612803df1219bb42e064b9fb7669",
+    "metrics": true
+  },
+  {
+    "name": "angle-transfer",
+    "section": "05   Direction and motion",
+    "sha256": "a65775c6b3946b936033fb432251d2a1e427d2cfb48dfaa0c02b5ddb62a2d22f",
+    "metrics": true
+  },
+  {
+    "name": "arrow-sources",
+    "section": "05   Direction and motion",
+    "sha256": "728bff210bed484312568cc448411b3c58eb483b1d6d08e683a9b5355c015a8c",
+    "metrics": true
+  },
+  {
+    "name": "axis-writes",
+    "section": "05   Direction and motion",
+    "sha256": "b000e888ff370049c913b92c8dc1da4e7378a9c151efd1cc29fad67839cd92bd",
+    "metrics": true
+  },
+  {
+    "name": "cross-task-roles",
+    "section": "05   Direction and motion",
+    "sha256": "e349711728c9e6fef80241dcd497ec8a80181d9d080c94907f14f0a5cc5cf3a9",
+    "metrics": true
+  },
+  {
+    "name": "direction-axes",
+    "section": "05   Direction and motion",
+    "sha256": "f3bf4939f70805ecc0b75cbb2dc0991394a9cb31a4e7d246fb39fd7eb60fa6d5",
+    "metrics": true
+  },
+  {
+    "name": "mark-coordinate",
+    "section": "05   Direction and motion",
+    "sha256": "686ec6bce3d66ee64a087efe937ec64fe3172b9543c2bbf89617d388b6c986b8",
+    "metrics": true
+  },
+  {
+    "name": "marker-receivers",
+    "section": "05   Direction and motion",
+    "sha256": "a6e8261ded03c7e2c774504a9f343e297d3fbf225a455aef9341296e91b6f22d",
+    "metrics": true
+  },
+  {
+    "name": "motion-boards",
+    "section": "05   Direction and motion",
+    "sha256": "b65844bbcde550aab4aaf725303f1d9f5fae3185b9518233f61f09323c6979cc",
+    "metrics": true
+  },
+  {
+    "name": "motion-map",
+    "section": "05   Direction and motion",
+    "sha256": "604f33b89d68db4c157dea43acfb32435bcde5acdba59d0c544df234baeae531",
+    "metrics": true
+  },
+  {
+    "name": "moving-mark",
+    "section": "05   Direction and motion",
+    "sha256": "edb9118d1e731ba50c16b2ef37cd9807f17619d677386eae2291d4bf6faeabbe",
+    "metrics": true
+  },
+  {
+    "name": "signed-gate",
+    "section": "05   Direction and motion",
+    "sha256": "d21ae4c06edffafba0c312cfad656fe8c9a893bf00e7727ad09b09d38a721c5a",
+    "metrics": true
+  },
+  {
+    "name": "spatial-erasure",
+    "section": "05   Direction and motion",
+    "sha256": "79ff6149bd5eefe76c881e07134755cf1063b1c2ed863832fb3a6680185d6bf5",
+    "metrics": true
+  },
+  {
+    "name": "turn-table",
+    "section": "05   Direction and motion",
+    "sha256": "c1617b4f71879a8b1b8fcf113709c7a8b302a3f0b0c91d2093e1bd33362dc2bc",
+    "metrics": true
+  },
+  {
+    "name": "broadcast",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "17c602e4e8a11273638e0e71ed4d1fe1f087cb783edf025d61e1083a360a899c",
+    "metrics": true
+  },
+  {
+    "name": "choice-one",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "1aa00d860de95017d110f687f102794710ee63911807bbd67a06ac02b1f7b77d",
+    "metrics": true
+  },
+  {
+    "name": "conditional-queries",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "9c7053752b2525b511e9fd62d5e78024bcfb4484a8d7a9aa978d57fe7742b0c4",
+    "metrics": true
+  },
+  {
+    "name": "depth-rules",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "513d675f5156be9c02a2dd4bc54df91349e56233a310ac0151d4dea3484ff66b",
+    "metrics": true
+  },
+  {
+    "name": "digit-balance",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "18ed00a351d3cd9d51428104e0baf4b7d949106bf45aaaff5832126205224279",
+    "metrics": true
+  },
+  {
+    "name": "digit-channel",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "f78354cbdf7c7e00a843ee6145421ac7635a86f4113ed61b3760661407848dcd",
+    "metrics": true
+  },
+  {
+    "name": "digit-maps",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "800f4138db4c81db323c32646a04e10714549899040b7d0a893ccc356d15a24d",
+    "metrics": true
+  },
+  {
+    "name": "rule-responses",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "2cbe6b0f2284ae21097136a434ed7d14ed44da60cc6dd9b21e129542a88fb628",
+    "metrics": true
+  },
+  {
+    "name": "spatial-phase",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "06be22ad0ca8f56ec448ba9ad2e080b054994765602f405703541bb305736e6c",
+    "metrics": true
+  },
+  {
+    "name": "verification-boards",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "a73561e4c95cade6edb40ea8223169ee2787851c4183eafbfb8f527699dd2ecb",
+    "metrics": true
+  },
+  {
+    "name": "verification-path",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "b8cde8c6c1d0339604c3fdae449f9653775a7086d9f383661e0b6a068eab3f90",
+    "metrics": true
+  },
+  {
+    "name": "verify-map",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "10064468a3e4020a720ca7bfff7924c586f8d96dffa17d300d17826a30f5fd25",
+    "metrics": true
+  },
+  {
+    "name": "vision-scale",
+    "section": "06   Printed answers and spatial rules",
+    "sha256": "dfba1b137110c0cc4f8c1be96af15e7c9a1f66edede37ff06049e4a92172d52b",
+    "metrics": true
+  },
+  {
+    "name": "attention-att-compass-0",
+    "section": "07   Visual and layer controls",
+    "sha256": "0f6fb4b9ef9237de94c4010af392dd2176b12c393f9fa96cfdeb7ce837e4d96e",
+    "metrics": true
+  },
+  {
+    "name": "attention-att-compass-40",
+    "section": "07   Visual and layer controls",
+    "sha256": "da3e03142b116e7fb9a1d766b789a3ac42a569c807152a46f35b9ab870b25a7e",
+    "metrics": true
+  },
+  {
+    "name": "attention-qcheck-0",
+    "section": "07   Visual and layer controls",
+    "sha256": "0e948d3d51480c56bc7cc387e82cb1bbf8be646d1061e175a9d3257eb1a72fdd",
+    "metrics": true
+  },
+  {
+    "name": "attention-summary",
+    "section": "07   Visual and layer controls",
+    "sha256": "aa813d0bedcef621d4ebec196694640249ce21d4299df033276a680f7c734205",
+    "metrics": true
+  },
+  {
+    "name": "attention-terms",
+    "section": "07   Visual and layer controls",
+    "sha256": "c9e1681cdaba92b3f82edf78b1ee35cad34a25da7787f92ad8988677c0e87994",
+    "metrics": true
+  },
+  {
+    "name": "bridge-contact",
+    "section": "07   Visual and layer controls",
+    "sha256": "0f2d0f92b5e0b0df26f2e63ee1f19d497c77fe687ce5ea35208aa1ca9ee2da18",
+    "metrics": false
+  },
+  {
+    "name": "checkpoint-flow",
+    "section": "07   Visual and layer controls",
+    "sha256": "5498e8ddd5953cf2a90fb68767d2a68413d68fbd976621ff78d1a69f53a6f97a",
+    "metrics": true
+  },
+  {
+    "name": "contact",
+    "section": "07   Visual and layer controls",
+    "sha256": "40e075af70f98c23741937dd43e75cc5e1307737904f59b3847a4db5315fd8b8",
+    "metrics": true
+  },
+  {
+    "name": "flow-flow-b",
+    "section": "07   Visual and layer controls",
+    "sha256": "a7eba110bf8e20feecb351cb7f9c6c102273ef81d12ffbe8c38d1e18f5623ef6",
+    "metrics": true
+  },
+  {
+    "name": "flow-flow-c",
+    "section": "07   Visual and layer controls",
+    "sha256": "db96e54eb1ac14fd40ef80c17ddb8a3728736841bbf115e13a8142dda360e40d",
+    "metrics": true
+  },
+  {
+    "name": "gate-check",
+    "section": "07   Visual and layer controls",
+    "sha256": "7d5a0999d70336835a645e820728db2850b61064258d606741f5ca582649fafb",
+    "metrics": true
+  },
+  {
+    "name": "merger-response",
+    "section": "07   Visual and layer controls",
+    "sha256": "2ce09bfbb75f7fe3548b535d3bea7ed8de3a57a309d226a997d9c1f5b1ad2aa2",
+    "metrics": true
+  },
+  {
+    "name": "patterns",
+    "section": "07   Visual and layer controls",
+    "sha256": "acebb2846f237f28928a693725428e2657b60bfb979c3b5fd656c620f12343f8",
+    "metrics": true
+  },
+  {
+    "name": "separation",
+    "section": "07   Visual and layer controls",
+    "sha256": "24e751c0ba511ab6bcc5f5ecb4693f0690e6c069f86f41641e5a2b7298c16391",
+    "metrics": true
+  }
+]

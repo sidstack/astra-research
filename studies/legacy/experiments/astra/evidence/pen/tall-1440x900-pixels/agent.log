@@ -1,0 +1,9 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[327,167],[674,167],[674,834],[327,834],[327,167]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+Step 4 proposed {"action":"stroke","points":[[327,111],[674,111],[674,945],[327,945],[327,111]]}
+No persistent freehand trail. Stroke stopped. Inspect any partial marks and check the selected tool.
+Step 5 proposed {"action":"stroke","points":[[306,67],[584,67],[584,957],[306,957],[306,67]]}
+Executed stroke
+Error: Step limit reached

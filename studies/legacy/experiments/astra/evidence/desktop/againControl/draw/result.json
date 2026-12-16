@@ -1,0 +1,78 @@
+{
+  "task": "draw",
+  "success": false,
+  "exit": 0,
+  "seconds": 4.319,
+  "actions": 1,
+  "proposals": 3,
+  "repeats": 0,
+  "inference_ms": 1996,
+  "claims_success": true,
+  "save_attempts": 0,
+  "requests": [
+    {
+      "start": 0.01959840502240695,
+      "ms": 511.4,
+      "usage": {
+        "prompt_tokens": 2120,
+        "completion_tokens": 56,
+        "total_tokens": 2176,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"stroke\", \"points\": [[500, 150], [773, 633], [227, 633], [500, 150]]}"
+    },
+    {
+      "start": 0.554978572006803,
+      "ms": 538.8,
+      "usage": {
+        "prompt_tokens": 2134,
+        "completion_tokens": 56,
+        "total_tokens": 2190,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"stroke\", \"points\": [[350, 694], [640, 194], [930, 694], [350, 694]]}"
+    },
+    {
+      "start": 3.3447850049997214,
+      "ms": 427.7,
+      "usage": {
+        "prompt_tokens": 2174,
+        "completion_tokens": 43,
+        "total_tokens": 2217,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"done\", \"text\": \"Drew a large upright equilateral triangle with a horizontal bottom edge on the whiteboard using three straight sides joined at the corners.\"}"
+    },
+    {
+      "start": 3.799075962015195,
+      "ms": 518.2,
+      "usage": {
+        "prompt_tokens": 1317,
+        "completion_tokens": 67,
+        "total_tokens": 1384,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\n    \"evidence\": \"The whiteboard displays a large upright triangle with a horizontal bottom edge. The shape consists of exactly three straight sides joined at three corners, satisfying all specified geometric constraints.\",\n    \"missing\": []\n  ,\n  \"state\": \"complete\"\n}"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "kind": "trapezoid",
+  "dim": "840x1260",
+  "unit": "normalized",
+  "initial": "58faab0b255b149997d68dc11c839d9fa9b7329e42626071b2dec4d5c95de275",
+  "exit": 0,
+  "seconds": 4.158101056003943,
+  "actions": 1,
+  "calls": [
+    {
+      "seconds": 0.5454109930142295,
+      "usage": {
+        "prompt_tokens": 2171,
+        "completion_tokens": 66,
+        "total_tokens": 2237,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    },
+    {
+      "seconds": 0.7069859890034422,
+      "usage": {
+        "prompt_tokens": 2219,
+        "completion_tokens": 91,
+        "total_tokens": 2310,
+        "prompt_tokens_details": {
+          "cached_tokens": 960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    },
+    {
+      "seconds": 0.8171161169884726,
+      "usage": {
+        "prompt_tokens": 1362,
+        "completion_tokens": 131,
+        "total_tokens": 1493,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "finish": "stop"
+    }
+  ],
+  "hit": false,
+  "box": [
+    101,
+    313,
+    738,
+    632
+  ],
+  "precision": 0.4095251881876086,
+  "recall": 0.4544456641053787
+}

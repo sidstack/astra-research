@@ -1,0 +1,19 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":376,"y":448}
+Executed click
+Step 2 proposed {"action":"replace_line"}
+Executed replace_line
+Step 3 proposed {"action":"replace_line"}
+Executed replace_line
+Step 4 proposed {"action":"click","x":376,"y":385}
+Executed click
+Step 5 proposed {"action":"replace_line"}
+Executed replace_line
+Step 6 proposed {"action":"click","x":259,"y":451}
+Executed click
+Step 7 proposed {"action":"click","x":692,"y":626}
+Executed click
+Step 8 proposed {"action":"click","x":692,"y":626}
+Step 9 proposed {"action":"click","x":692,"y":626}
+Step 10 proposed {"action":"click","x":691,"y":626}
+Unable to confirm completion. The Project field contains 'Juniper' and the Quiet mode checkbox is checked. The save action resulted in an error message stating 'Save failed. No changes applied. Try again.' with a 'Save settings' button available to retry.

@@ -1,0 +1,5 @@
+The drawn shape in the sketchbook forms a capital 'W' composed of four connected diagonal segments. The two bottom valleys of the letter are positioned at the same vertical height, creating a level baseline for the shape. The stroke is large, neat, and appears to be drawn as a single continuous line using the active pen tool.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[317,222],[443,755],[500,516],[558,755],[684,222]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

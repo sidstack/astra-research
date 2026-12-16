@@ -1,0 +1,751 @@
+{
+  "sha256": "c1617b4f71879a8b1b8fcf113709c7a8b302a3f0b0c91d2093e1bd33362dc2bc",
+  "metrics": {
+    "layouts": [
+      {
+        "cases": [
+          {
+            "i": 13,
+            "f": "rotate",
+            "group": "rotate-0-1",
+            "seed": 18121,
+            "key": "62b3a1270840441606c074ffdc6a43dce1564850888b8c87d8a4d2c1034c695b",
+            "label": 2,
+            "labels": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "slot": 0,
+            "source": 0,
+            "destination": 1,
+            "sign": 1,
+            "directions": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "alternatives": [
+              2,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "i": 63,
+            "f": "rotate",
+            "group": "rotate-0-1",
+            "seed": 18121,
+            "key": "7471c9bfda08bc5f619d2ea405daf0be00e7c4864da22a4b561336d7ab2c9472",
+            "label": 1,
+            "labels": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "slot": 3,
+            "source": 1,
+            "destination": 2,
+            "sign": 1,
+            "directions": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "alternatives": [
+              1,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "i": 70,
+            "f": "rotate",
+            "group": "rotate-0-1",
+            "seed": 18121,
+            "key": "59c1a612292374c8c177c471407a9c42f6e918dcc8877335d85d6e652a27bb11",
+            "label": 0,
+            "labels": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "slot": 1,
+            "source": 2,
+            "destination": 3,
+            "sign": 1,
+            "directions": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "alternatives": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "i": 87,
+            "f": "rotate",
+            "group": "rotate-0-1",
+            "seed": 18121,
+            "key": "0331c784821e659ceed42758b979ad50415aff3dda912bdc343bf28cb1da1058",
+            "label": 3,
+            "labels": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "slot": 2,
+            "source": 3,
+            "destination": 0,
+            "sign": 1,
+            "directions": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "alternatives": [
+              3,
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "predicted": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "truth": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "digit": [
+              3,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "predicted": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "truth": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "digit": [
+              2,
+              3,
+              2,
+              3
+            ]
+          },
+          {
+            "predicted": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "truth": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "digit": [
+              2,
+              1,
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "cases": [
+          {
+            "i": 71,
+            "f": "rotate",
+            "group": "rotate-1-1",
+            "seed": 18122,
+            "key": "9ea27e5dc34cc739fe250b0801c07e084d51bb9376b0a1c3887c655f02cd23ac",
+            "label": 2,
+            "labels": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "slot": 0,
+            "source": 0,
+            "destination": 1,
+            "sign": 1,
+            "directions": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "alternatives": [
+              2,
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "i": 77,
+            "f": "rotate",
+            "group": "rotate-1-1",
+            "seed": 18122,
+            "key": "45da0e7abf44a2ad48cd2f5d8d0580fd3d46716d0d18112731bf3d4c3c653a01",
+            "label": 3,
+            "labels": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "slot": 2,
+            "source": 1,
+            "destination": 2,
+            "sign": 1,
+            "directions": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "alternatives": [
+              3,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "i": 76,
+            "f": "rotate",
+            "group": "rotate-1-1",
+            "seed": 18122,
+            "key": "7e772c41d9b7afe6020bf09064ce560e03dbd73c49cadafed106abfe8a268bbc",
+            "label": 1,
+            "labels": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "slot": 3,
+            "source": 2,
+            "destination": 3,
+            "sign": 1,
+            "directions": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "alternatives": [
+              1,
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "i": 92,
+            "f": "rotate",
+            "group": "rotate-1-1",
+            "seed": 18122,
+            "key": "270a024b6c4d83d95072b76bec9faf2b0d996c9e2d36fb8929a1198816366c5f",
+            "label": 0,
+            "labels": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "slot": 1,
+            "source": 3,
+            "destination": 0,
+            "sign": 1,
+            "directions": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "alternatives": [
+              0,
+              1,
+              3,
+              2
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "predicted": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "truth": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "digit": [
+              0,
+              2,
+              3,
+              1
+            ]
+          },
+          {
+            "predicted": [
+              0,
+              3,
+              1,
+              3
+            ],
+            "truth": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "digit": [
+              0,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "predicted": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "truth": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "digit": [
+              2,
+              3,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "cases": [
+          {
+            "i": 15,
+            "f": "rotate",
+            "group": "rotate-2-1",
+            "seed": 18123,
+            "key": "109c727b45217a0fb88a6b12f991278ce8ae7bfe546b0f91b3e25e7614c82946",
+            "label": 2,
+            "labels": [
+              0,
+              3,
+              2,
+              1
+            ],
+            "slot": 2,
+            "source": 0,
+            "destination": 1,
+            "sign": 1,
+            "directions": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "alternatives": [
+              2,
+              1,
+              3,
+              0
+            ]
+          },
+          {
+            "i": 36,
+            "f": "rotate",
+            "group": "rotate-2-1",
+            "seed": 18123,
+            "key": "e3ed956c2615db64c5e8a9306df450f20200375731a274a5560c9beddc78dd77",
+            "label": 0,
+            "labels": [
+              0,
+              3,
+              2,
+              1
+            ],
+            "slot": 0,
+            "source": 1,
+            "destination": 2,
+            "sign": 1,
+            "directions": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "alternatives": [
+              0,
+              2,
+              1,
+              3
+            ]
+          },
+          {
+            "i": 64,
+            "f": "rotate",
+            "group": "rotate-2-1",
+            "seed": 18123,
+            "key": "c01eb5451b18d1ac80632c70cf538bb688253a34611efc9644c009776612ff6d",
+            "label": 3,
+            "labels": [
+              0,
+              3,
+              2,
+              1
+            ],
+            "slot": 1,
+            "source": 2,
+            "destination": 3,
+            "sign": 1,
+            "directions": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "alternatives": [
+              3,
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "i": 39,
+            "f": "rotate",
+            "group": "rotate-2-1",
+            "seed": 18123,
+            "key": "10151385755d5f6d6a894b1e11f2983a1f08a8b2e540e0d5c86c9b6d4d97378e",
+            "label": 1,
+            "labels": [
+              0,
+              3,
+              2,
+              1
+            ],
+            "slot": 3,
+            "source": 3,
+            "destination": 0,
+            "sign": 1,
+            "directions": [
+              2,
+              3,
+              1,
+              0
+            ],
+            "alternatives": [
+              1,
+              3,
+              0,
+              2
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "predicted": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "truth": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "digit": [
+              1,
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "predicted": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "truth": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "digit": [
+              2,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "predicted": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "truth": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "digit": [
+              2,
+              0,
+              3,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "cases": [
+          {
+            "i": 28,
+            "f": "rotate",
+            "group": "rotate-3-1",
+            "seed": 18124,
+            "key": "f54d0cadacb7e82140fea18f4e4cc480676f72b28282d4f43a429fd43870ba90",
+            "label": 3,
+            "labels": [
+              1,
+              2,
+              0,
+              3
+            ],
+            "slot": 3,
+            "source": 0,
+            "destination": 3,
+            "sign": -1,
+            "directions": [
+              2,
+              0,
+              1,
+              3
+            ],
+            "alternatives": [
+              3,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "i": 67,
+            "f": "rotate",
+            "group": "rotate-3-1",
+            "seed": 18124,
+            "key": "74f1cc0c6f77340704208fe8c4dae378d76f72e4e8f71367d376bfe83e4be6f7",
+            "label": 2,
+            "labels": [
+              1,
+              2,
+              0,
+              3
+            ],
+            "slot": 1,
+            "source": 1,
+            "destination": 0,
+            "sign": -1,
+            "directions": [
+              2,
+              0,
+              1,
+              3
+            ],
+            "alternatives": [
+              2,
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "i": 52,
+            "f": "rotate",
+            "group": "rotate-3-1",
+            "seed": 18124,
+            "key": "ba87ab726a788302e0b1e1dd185043ef5ea736b711019668f24aaf1d1b20e4ad",
+            "label": 0,
+            "labels": [
+              1,
+              2,
+              0,
+              3
+            ],
+            "slot": 2,
+            "source": 2,
+            "destination": 1,
+            "sign": -1,
+            "directions": [
+              2,
+              0,
+              1,
+              3
+            ],
+            "alternatives": [
+              0,
+              1,
+              3,
+              2
+            ]
+          },
+          {
+            "i": 74,
+            "f": "rotate",
+            "group": "rotate-3-1",
+            "seed": 18124,
+            "key": "f2ab8ff7f531559d608ad9fcd3f6f08753569885d83bfebd75158ad4e9c4ac08",
+            "label": 1,
+            "labels": [
+              1,
+              2,
+              0,
+              3
+            ],
+            "slot": 0,
+            "source": 3,
+            "destination": 2,
+            "sign": -1,
+            "directions": [
+              2,
+              0,
+              1,
+              3
+            ],
+            "alternatives": [
+              1,
+              3,
+              2,
+              0
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "predicted": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "truth": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "digit": [
+              2,
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "predicted": [
+              3,
+              2,
+              3,
+              2
+            ],
+            "truth": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "digit": [
+              3,
+              1,
+              3,
+              1
+            ]
+          },
+          {
+            "predicted": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "truth": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "digit": [
+              3,
+              2,
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

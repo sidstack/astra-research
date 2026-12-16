@@ -1,0 +1,5 @@
+The drawing shows a blue outline of a square with the upper right quarter removed, forming a shape similar to a thick L. The lines are straight and meet at right angles, indicating a neat and large outline. The shape is drawn in one continuous stroke with the active pen in Sketchbook.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[256,156],[696,156],[696,443],[476,443],[476,756],[256,756],[256,156]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

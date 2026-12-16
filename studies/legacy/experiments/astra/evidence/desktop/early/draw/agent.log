@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[300,780],[640,193],[980,780],[300,780]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+A large upright triangle is drawn on the whiteboard with a horizontal bottom edge. The shape consists of exactly three straight sides joined at the corners. The bottom edge is horizontal. The left and right sides slant upwards and meet at a top vertex. The base spans approximately 680 pixels while the height is approximately 587 pixels, which is close to an equilateral triangle.

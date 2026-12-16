@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[500,207],[357,707],[107,993],[893,993],[643,707],[500,207]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+Error: Step limit reached

@@ -1,0 +1,2001 @@
+{
+  "0": {
+    "cam": [
+      {
+        "i": 1,
+        "j": 0,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 0,
+        "j": 1,
+        "answer": " blue",
+        "hit": false,
+        "ctrl": " blue",
+        "shared": "red"
+      },
+      {
+        "i": 2,
+        "j": 0,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 4,
+        "j": 3,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 3,
+        "j": 4,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 5,
+        "j": 3,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 3,
+        "j": 5,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 7,
+        "j": 6,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 6,
+        "j": 7,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 8,
+        "j": 6,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 6,
+        "j": 8,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 10,
+        "j": 9,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 9,
+        "j": 10,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 11,
+        "j": 9,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 9,
+        "j": 11,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": " blue"
+      },
+      {
+        "i": 13,
+        "j": 12,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 12,
+        "j": 13,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 14,
+        "j": 12,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 12,
+        "j": 14,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 16,
+        "j": 15,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 15,
+        "j": 16,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 17,
+        "j": 15,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 15,
+        "j": 17,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 19,
+        "j": 18,
+        "answer": " blue",
+        "hit": false,
+        "ctrl": " blue",
+        "shared": "red"
+      },
+      {
+        "i": 18,
+        "j": 19,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 20,
+        "j": 18,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 18,
+        "j": 20,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": " blue"
+      },
+      {
+        "i": 22,
+        "j": 21,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 21,
+        "j": 22,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 23,
+        "j": 21,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 21,
+        "j": 23,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      }
+    ],
+    "alt": [
+      {
+        "i": 1,
+        "j": 0,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 0,
+        "j": 1,
+        "answer": " blue",
+        "hit": false,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 2,
+        "j": 0,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 4,
+        "j": 3,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 3,
+        "j": 4,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 5,
+        "j": 3,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 3,
+        "j": 5,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 7,
+        "j": 6,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 6,
+        "j": 7,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 8,
+        "j": 6,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 6,
+        "j": 8,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 10,
+        "j": 9,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": "red"
+      },
+      {
+        "i": 9,
+        "j": 10,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 11,
+        "j": 9,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 9,
+        "j": 11,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 13,
+        "j": 12,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 12,
+        "j": 13,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 14,
+        "j": 12,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 12,
+        "j": 14,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 16,
+        "j": 15,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 15,
+        "j": 16,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 17,
+        "j": 15,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 15,
+        "j": 17,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 19,
+        "j": 18,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 18,
+        "j": 19,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 20,
+        "j": 18,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 18,
+        "j": 20,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 22,
+        "j": 21,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 21,
+        "j": 22,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 23,
+        "j": 21,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 21,
+        "j": 23,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 25,
+        "j": 24,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 24,
+        "j": 25,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 26,
+        "j": 24,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 24,
+        "j": 26,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 28,
+        "j": 27,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 27,
+        "j": 28,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 29,
+        "j": 27,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 27,
+        "j": 29,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 31,
+        "j": 30,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 30,
+        "j": 31,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 32,
+        "j": 30,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 30,
+        "j": 32,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 34,
+        "j": 33,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 33,
+        "j": 34,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 35,
+        "j": 33,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 33,
+        "j": 35,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      }
+    ],
+    "drawing": [
+      true,
+      false
+    ],
+    "text": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true
+    ],
+    "ground": {
+      "hits": 35,
+      "ctrl": [],
+      "shared": [
+        25,
+        44,
+        45,
+        50
+      ]
+    }
+  },
+  "1": {
+    "cam": [
+      {
+        "i": 1,
+        "j": 0,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 0,
+        "j": 1,
+        "answer": "red",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": "red"
+      },
+      {
+        "i": 2,
+        "j": 0,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 4,
+        "j": 3,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 3,
+        "j": 4,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 5,
+        "j": 3,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 3,
+        "j": 5,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 7,
+        "j": 6,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 6,
+        "j": 7,
+        "answer": "red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 8,
+        "j": 6,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 6,
+        "j": 8,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 10,
+        "j": 9,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 9,
+        "j": 10,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 11,
+        "j": 9,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 9,
+        "j": 11,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": " blue"
+      },
+      {
+        "i": 13,
+        "j": 12,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 12,
+        "j": 13,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 14,
+        "j": 12,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 12,
+        "j": 14,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 16,
+        "j": 15,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 15,
+        "j": 16,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 17,
+        "j": 15,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 15,
+        "j": 17,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 19,
+        "j": 18,
+        "answer": "red",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": "red"
+      },
+      {
+        "i": 18,
+        "j": 19,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 20,
+        "j": 18,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 18,
+        "j": 20,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": " blue"
+      },
+      {
+        "i": 22,
+        "j": 21,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 21,
+        "j": 22,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 23,
+        "j": 21,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 21,
+        "j": 23,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      }
+    ],
+    "alt": [
+      {
+        "i": 1,
+        "j": 0,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 0,
+        "j": 1,
+        "answer": " blue",
+        "hit": false,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 2,
+        "j": 0,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 4,
+        "j": 3,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 3,
+        "j": 4,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 5,
+        "j": 3,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 3,
+        "j": 5,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 7,
+        "j": 6,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 6,
+        "j": 7,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 8,
+        "j": 6,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 6,
+        "j": 8,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 10,
+        "j": 9,
+        "answer": "red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": "red"
+      },
+      {
+        "i": 9,
+        "j": 10,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 11,
+        "j": 9,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 9,
+        "j": 11,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 13,
+        "j": 12,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 12,
+        "j": 13,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 14,
+        "j": 12,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 12,
+        "j": 14,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 16,
+        "j": 15,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 15,
+        "j": 16,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 17,
+        "j": 15,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 15,
+        "j": 17,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 19,
+        "j": 18,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 18,
+        "j": 19,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 20,
+        "j": 18,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 18,
+        "j": 20,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 22,
+        "j": 21,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 21,
+        "j": 22,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 23,
+        "j": 21,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 21,
+        "j": 23,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 25,
+        "j": 24,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 24,
+        "j": 25,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 26,
+        "j": 24,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 24,
+        "j": 26,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 28,
+        "j": 27,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 27,
+        "j": 28,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 29,
+        "j": 27,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 27,
+        "j": 29,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 31,
+        "j": 30,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 30,
+        "j": 31,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 32,
+        "j": 30,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 30,
+        "j": 32,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 34,
+        "j": 33,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 33,
+        "j": 34,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 35,
+        "j": 33,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 33,
+        "j": 35,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      }
+    ],
+    "drawing": [
+      true,
+      true
+    ],
+    "text": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "ground": {
+      "hits": 35,
+      "ctrl": [
+        0,
+        25,
+        44,
+        48,
+        50
+      ],
+      "shared": [
+        0,
+        45,
+        48
+      ]
+    }
+  },
+  "2": {
+    "cam": [
+      {
+        "i": 1,
+        "j": 0,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 0,
+        "j": 1,
+        "answer": " blue",
+        "hit": false,
+        "ctrl": " blue",
+        "shared": "red"
+      },
+      {
+        "i": 2,
+        "j": 0,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 4,
+        "j": 3,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 3,
+        "j": 4,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 5,
+        "j": 3,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 3,
+        "j": 5,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 7,
+        "j": 6,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 6,
+        "j": 7,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 8,
+        "j": 6,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 6,
+        "j": 8,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 10,
+        "j": 9,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 9,
+        "j": 10,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 11,
+        "j": 9,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 9,
+        "j": 11,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": " blue"
+      },
+      {
+        "i": 13,
+        "j": 12,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 12,
+        "j": 13,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 14,
+        "j": 12,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 12,
+        "j": 14,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 16,
+        "j": 15,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 15,
+        "j": 16,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 17,
+        "j": 15,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 15,
+        "j": 17,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 19,
+        "j": 18,
+        "answer": " blue",
+        "hit": false,
+        "ctrl": " blue",
+        "shared": "red"
+      },
+      {
+        "i": 18,
+        "j": 19,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 20,
+        "j": 18,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 18,
+        "j": 20,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": " blue"
+      },
+      {
+        "i": 22,
+        "j": 21,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 21,
+        "j": 22,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 23,
+        "j": 21,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 21,
+        "j": 23,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      }
+    ],
+    "alt": [
+      {
+        "i": 1,
+        "j": 0,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 0,
+        "j": 1,
+        "answer": " blue",
+        "hit": false,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 2,
+        "j": 0,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 4,
+        "j": 3,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 3,
+        "j": 4,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 5,
+        "j": 3,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 3,
+        "j": 5,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 7,
+        "j": 6,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 6,
+        "j": 7,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 8,
+        "j": 6,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 6,
+        "j": 8,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 10,
+        "j": 9,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": "red"
+      },
+      {
+        "i": 9,
+        "j": 10,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 11,
+        "j": 9,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 9,
+        "j": 11,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 13,
+        "j": 12,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 12,
+        "j": 13,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 14,
+        "j": 12,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 12,
+        "j": 14,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 16,
+        "j": 15,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 15,
+        "j": 16,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 17,
+        "j": 15,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 15,
+        "j": 17,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 19,
+        "j": 18,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 18,
+        "j": 19,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 20,
+        "j": 18,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 18,
+        "j": 20,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 22,
+        "j": 21,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 21,
+        "j": 22,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 23,
+        "j": 21,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 21,
+        "j": 23,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 25,
+        "j": 24,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 24,
+        "j": 25,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 26,
+        "j": 24,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 24,
+        "j": 26,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 28,
+        "j": 27,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 27,
+        "j": 28,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 29,
+        "j": 27,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 27,
+        "j": 29,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 31,
+        "j": 30,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 30,
+        "j": 31,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 32,
+        "j": 30,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 30,
+        "j": 32,
+        "answer": "blue",
+        "hit": true,
+        "ctrl": "blue",
+        "shared": "blue"
+      },
+      {
+        "i": 34,
+        "j": 33,
+        "answer": " red",
+        "hit": true,
+        "ctrl": " red",
+        "shared": " red"
+      },
+      {
+        "i": 33,
+        "j": 34,
+        "answer": "red",
+        "hit": true,
+        "ctrl": "red",
+        "shared": "red"
+      },
+      {
+        "i": 35,
+        "j": 33,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      },
+      {
+        "i": 33,
+        "j": 35,
+        "answer": " blue",
+        "hit": true,
+        "ctrl": " blue",
+        "shared": " blue"
+      }
+    ],
+    "drawing": [
+      true,
+      false
+    ],
+    "text": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ]
+  }
+}

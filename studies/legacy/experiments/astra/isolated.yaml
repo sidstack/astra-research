@@ -1,0 +1,13 @@
+server: {host: 127.0.0.1, port: 18105}
+memory: {gpu-headroom-mib: 768}
+models:
+  qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k:
+    model: /models/Qwen4-35B-A3B-iq4r-v4-pi-fc5d7b65.rad
+    tp: 1
+    kv-cache-dtype: i8
+    max-num-seqs: 4
+    max-model-len: 524288
+    num-speculative-tokens: 2
+    prefix-cache-mib: 11008
+    checkpoint-slots: 96
+    ngram-placement: auto

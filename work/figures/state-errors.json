@@ -1,0 +1,1419 @@
+{
+  "sha256": "809d151e3f1a0e1fbcbc3b1788f4576d67569c9bf5d571ece81e5d6d98576a8f",
+  "metrics": {
+    "states": [
+      {
+        "raw": [
+          {
+            "layout": 0,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              2,
+              3
+            ],
+            "distinct": 3,
+            "selection": {
+              "forward": 2,
+              "cross": 1
+            },
+            "saved": {
+              "fixed": 1,
+              "cross": 0,
+              "forward": 1
+            }
+          },
+          {
+            "layout": 1,
+            "app": "studio",
+            "choices": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "forward": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 2,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "forward": 2,
+              "cross": 2
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 3,
+            "app": "studio",
+            "choices": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 4,
+            "app": "stamp",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 5,
+            "app": "studio",
+            "choices": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 6,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 1,
+              "cross": 1,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 1,
+              "cross": 1,
+              "backward": 1
+            }
+          },
+          {
+            "layout": 7,
+            "app": "studio",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 8,
+            "app": "stamp",
+            "choices": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "distinct": 3,
+            "selection": {
+              "forward": 2,
+              "cross": 1
+            },
+            "saved": {
+              "forward": 1,
+              "cross": 0,
+              "fixed": 1
+            }
+          },
+          {
+            "layout": 9,
+            "app": "studio",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 10,
+            "app": "stamp",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 11,
+            "app": "studio",
+            "choices": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          }
+        ],
+        "constant": 7,
+        "confusion": [
+          [
+            3,
+            4,
+            4,
+            1,
+            0
+          ],
+          [
+            2,
+            5,
+            4,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            8,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            8,
+            2,
+            0
+          ]
+        ],
+        "selection": {
+          "forward": 9,
+          "cross": 5,
+          "fixed": 15
+        },
+        "saved": {
+          "fixed": 21,
+          "forward": 2,
+          "cross": 1,
+          "backward": 1
+        }
+      },
+      {
+        "raw": [
+          {
+            "layout": 0,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "forward": 2,
+              "cross": 2
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 1,
+            "app": "studio",
+            "choices": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "forward": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 2,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "forward": 2,
+              "cross": 2
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 3,
+            "app": "studio",
+            "choices": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 4,
+            "app": "stamp",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 5,
+            "app": "studio",
+            "choices": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 6,
+            "app": "stamp",
+            "choices": [
+              3,
+              1,
+              1,
+              2
+            ],
+            "distinct": 3,
+            "selection": {
+              "backward": 1,
+              "cross": 1,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 1,
+              "cross": 2,
+              "backward": 1
+            }
+          },
+          {
+            "layout": 7,
+            "app": "studio",
+            "choices": [
+              2,
+              0,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 1,
+              "cross": 0,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 1
+            }
+          },
+          {
+            "layout": 8,
+            "app": "stamp",
+            "choices": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "distinct": 3,
+            "selection": {
+              "forward": 2,
+              "cross": 1
+            },
+            "saved": {
+              "forward": 1,
+              "cross": 0,
+              "fixed": 1
+            }
+          },
+          {
+            "layout": 9,
+            "app": "studio",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 10,
+            "app": "stamp",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 11,
+            "app": "studio",
+            "choices": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          }
+        ],
+        "constant": 6,
+        "confusion": [
+          [
+            3,
+            3,
+            4,
+            2,
+            0
+          ],
+          [
+            3,
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            8,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            9,
+            1,
+            0
+          ]
+        ],
+        "selection": {
+          "forward": 10,
+          "cross": 6,
+          "fixed": 13,
+          "backward": 1
+        },
+        "saved": {
+          "fixed": 22,
+          "cross": 3,
+          "backward": 1,
+          "forward": 1
+        }
+      },
+      {
+        "raw": [
+          {
+            "layout": 0,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              2,
+              3
+            ],
+            "distinct": 3,
+            "selection": {
+              "forward": 2,
+              "cross": 1
+            },
+            "saved": {
+              "fixed": 1,
+              "cross": 0,
+              "forward": 1
+            }
+          },
+          {
+            "layout": 1,
+            "app": "studio",
+            "choices": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "forward": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 2,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "forward": 2,
+              "cross": 2
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 3,
+            "app": "studio",
+            "choices": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 4,
+            "app": "stamp",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 5,
+            "app": "studio",
+            "choices": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 6,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 1,
+              "cross": 1,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 1,
+              "cross": 1,
+              "backward": 1
+            }
+          },
+          {
+            "layout": 7,
+            "app": "studio",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 8,
+            "app": "stamp",
+            "choices": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "distinct": 3,
+            "selection": {
+              "forward": 2,
+              "cross": 1
+            },
+            "saved": {
+              "forward": 1,
+              "cross": 0,
+              "fixed": 1
+            }
+          },
+          {
+            "layout": 9,
+            "app": "studio",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 10,
+            "app": "stamp",
+            "choices": [
+              2,
+              0,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 1,
+              "cross": 0,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 1
+            }
+          },
+          {
+            "layout": 11,
+            "app": "studio",
+            "choices": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          }
+        ],
+        "constant": 6,
+        "confusion": [
+          [
+            3,
+            4,
+            4,
+            1,
+            0
+          ],
+          [
+            3,
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            8,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            8,
+            2,
+            0
+          ]
+        ],
+        "selection": {
+          "forward": 10,
+          "cross": 5,
+          "fixed": 14
+        },
+        "saved": {
+          "fixed": 21,
+          "forward": 2,
+          "cross": 2,
+          "backward": 1
+        }
+      },
+      {
+        "raw": [
+          {
+            "layout": 0,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              2,
+              3
+            ],
+            "distinct": 3,
+            "selection": {
+              "forward": 2,
+              "cross": 1
+            },
+            "saved": {
+              "fixed": 1,
+              "cross": 0,
+              "forward": 1
+            }
+          },
+          {
+            "layout": 1,
+            "app": "studio",
+            "choices": [
+              2,
+              0,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 1,
+              "cross": 0,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 1
+            }
+          },
+          {
+            "layout": 2,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "forward": 2,
+              "cross": 2
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 3,
+            "app": "studio",
+            "choices": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 4,
+            "app": "stamp",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 5,
+            "app": "studio",
+            "choices": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 6,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 1,
+              "cross": 1,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 1,
+              "cross": 1,
+              "backward": 1
+            }
+          },
+          {
+            "layout": 7,
+            "app": "studio",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 8,
+            "app": "stamp",
+            "choices": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "distinct": 3,
+            "selection": {
+              "forward": 2,
+              "cross": 1
+            },
+            "saved": {
+              "forward": 1,
+              "cross": 0,
+              "fixed": 1
+            }
+          },
+          {
+            "layout": 9,
+            "app": "studio",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 10,
+            "app": "stamp",
+            "choices": [
+              2,
+              0,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 1,
+              "cross": 0,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 1
+            }
+          },
+          {
+            "layout": 11,
+            "app": "studio",
+            "choices": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          }
+        ],
+        "constant": 6,
+        "confusion": [
+          [
+            2,
+            4,
+            5,
+            1,
+            0
+          ],
+          [
+            3,
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            8,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            8,
+            2,
+            0
+          ]
+        ],
+        "selection": {
+          "forward": 9,
+          "cross": 5,
+          "fixed": 15
+        },
+        "saved": {
+          "fixed": 21,
+          "forward": 2,
+          "cross": 3,
+          "backward": 1
+        }
+      },
+      {
+        "raw": [
+          {
+            "layout": 0,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "forward": 2,
+              "cross": 2
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 1,
+            "app": "studio",
+            "choices": [
+              2,
+              0,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 1,
+              "cross": 0,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 1
+            }
+          },
+          {
+            "layout": 2,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "forward": 2,
+              "cross": 2
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 3,
+            "app": "studio",
+            "choices": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 2,
+              "cross": 1
+            },
+            "saved": {
+              "forward": 1,
+              "cross": 0,
+              "fixed": 1
+            }
+          },
+          {
+            "layout": 4,
+            "app": "stamp",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 5,
+            "app": "studio",
+            "choices": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 6,
+            "app": "stamp",
+            "choices": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 1,
+              "cross": 1,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 1,
+              "cross": 1,
+              "backward": 1
+            }
+          },
+          {
+            "layout": 7,
+            "app": "studio",
+            "choices": [
+              2,
+              0,
+              2,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "fixed": 1,
+              "cross": 0,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 1
+            }
+          },
+          {
+            "layout": 8,
+            "app": "stamp",
+            "choices": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "distinct": 3,
+            "selection": {
+              "forward": 2,
+              "cross": 1
+            },
+            "saved": {
+              "forward": 1,
+              "cross": 0,
+              "fixed": 1
+            }
+          },
+          {
+            "layout": 9,
+            "app": "studio",
+            "choices": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          },
+          {
+            "layout": 10,
+            "app": "stamp",
+            "choices": [
+              2,
+              0,
+              0,
+              2
+            ],
+            "distinct": 2,
+            "selection": {
+              "backward": 1,
+              "cross": 0,
+              "forward": 1
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 2
+            }
+          },
+          {
+            "layout": 11,
+            "app": "studio",
+            "choices": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "distinct": 1,
+            "selection": {
+              "fixed": 2,
+              "cross": 0
+            },
+            "saved": {
+              "fixed": 2,
+              "cross": 0
+            }
+          }
+        ],
+        "constant": 4,
+        "confusion": [
+          [
+            3,
+            3,
+            5,
+            1,
+            0
+          ],
+          [
+            4,
+            5,
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            7,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            9,
+            1,
+            0
+          ]
+        ],
+        "selection": {
+          "forward": 10,
+          "cross": 7,
+          "fixed": 13,
+          "backward": 1
+        },
+        "saved": {
+          "fixed": 21,
+          "cross": 5,
+          "forward": 2,
+          "backward": 1
+        }
+      }
+    ],
+    "labels": [
+      "Pi",
+      "Amplify",
+      "Bound",
+      "Orthogonal",
+      "Address"
+    ],
+    "legend": [
+      "Right P",
+      "Right S",
+      "Wrong P",
+      "Wrong S"
+    ],
+    "source": "48d932a269bdb3f827a37843aadf9bf8b169f5647e5dcb51976edce306796cf8"
+  }
+}

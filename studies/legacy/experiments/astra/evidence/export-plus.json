@@ -1,0 +1,14 @@
+{
+  "arm": "plus",
+  "sha256": "29d0d944c1c2728a62465eb78841674e2d1f58bebe40ff0649d5edb5f749e535",
+  "seconds": 94.27,
+  "planes": [
+    {
+      "name": "v.pos.weight",
+      "offset": 22490689536,
+      "bytes": 5308416,
+      "before": "b2057140084c50a033ae75d3bcfef80cf6a681044fc10314bb9233244e9437e6",
+      "after": "ab315135f12ea75a91bf5716a031c07f2eadce58f8f95bbe08593496287cd63c"
+    }
+  ]
+}

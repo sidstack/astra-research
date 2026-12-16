@@ -1,0 +1,5 @@
+The screenshot shows a large, neat, blue right angle resembling a capital L drawn with a single continuous stroke. The vertical and horizontal arms are equally long (approximately 650 pixels each) and meet at a sharp right angle. The active application is Google Chrome with the 'Pen selected' tool in Sketchbook.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[200,150],[200,800],[700,800]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

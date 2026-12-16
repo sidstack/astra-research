@@ -1,0 +1,9 @@
+{
+  "task": "chrome",
+  "success": false,
+  "exit": 1,
+  "seconds": 8.81,
+  "actions": 11,
+  "claims_success": false,
+  "submitted": []
+}

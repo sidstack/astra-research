@@ -1,0 +1,129 @@
+--- a/src/agent.rs
++++ b/src/agent.rs
+@@ -338,6 +338,16 @@
+             "Invalid {field}"
+         );
+     }
++    if kind == "type" {
++        ensure!(
++            a["text"]
++                .as_str()
++                .unwrap()
++                .chars()
++                .all(|ch| { !ch.is_control() || matches!(ch, '\n' | '\t') }),
++            "Use press for control keys. Type accepts literal text, newlines and tabs."
++        );
++    }
+     if kind == "replace_line" {
+         ensure!(
+             !a["text"].as_str().unwrap().chars().any(char::is_control),
+@@ -346,6 +356,11 @@
+     }
+     Ok(kind)
+ }
++fn retry_allowed(review: &Value) -> bool {
++    review["state"] == "explicit_failure"
++        && review["missing"].as_array().is_some_and(|m| !m.is_empty())
++}
++
+ // Permit explicit double_click, but do not turn a repeated proposal into a second click.
+ fn repeated_click(last: Option<&Value>, next: &Value, screen: (i32, i32)) -> bool {
+     let Some(prev) = last else {
+@@ -566,6 +581,7 @@
+         let cfg = &self.profile.agent;
+         let mut history = std::collections::VecDeque::new();
+         let mut previous = None;
++        let mut retry_used = false;
+         let mut inconclusive = 0;
+         let mut actions = Vec::new();
+         let tools: Vec<_> = cfg
+@@ -706,8 +722,17 @@
+                         json!({"type":"array","items":{"type":"string"},"maxItems":5});
+                     review_schema["required"] = json!(["state", "evidence", "missing", "names"]);
+                 }
++                let retry_check = if repeated && !retry_used {
++                    review_schema["properties"]["state"]["enum"]
++                        .as_array_mut()
++                        .unwrap()
++                        .push(json!("explicit_failure"));
++                    " Use state explicit_failure only when the application explicitly reports that the previous action failed without taking effect and offers a retry. Quote the message in evidence, and list the unmet requirement. A pending operation or uncertain outcome must be unclear."
++                } else {
++                    ""
++                };
+                 let review=self.profile.inference.decide(&self.client,
+-                    "Verify the requested end state on this screenshot. Match each requested change to the visible value in its destination. If the destination shows the wrong value use mismatch. List only unmet requirements in missing, otherwise return an empty list. Executed inputs show attempts only. Check the affected object, scope and final applied state. A preview, selected command, open dialog or value in an unrelated field does not prove the change. For unclear results identify which visible check is still needed. Give a concise answer containing only directly visible evidence. Read exact values, names and statuses. State complete only when all required facts are supported. Use unclear for unseen, truncated or ambiguous facts. For a mismatch describe what is missing. Never suggest resubmitting. If the schema requests names, list up to five distinctive names or technical terms useful for future speech recognition, spelled exactly as in your evidence. Omit uncertain terms, identifiers and secrets.",
++                    &format!("Verify the requested end state on this screenshot. Match each requested change to the visible value in its destination. If the destination shows the wrong value use mismatch. List only unmet requirements in missing, otherwise return an empty list. Executed inputs show attempts only. Check the affected object, scope and final applied state. A preview, selected command, open dialog or value in an unrelated field does not prove the change. For unclear results identify which visible check is still needed. Give a concise answer containing only directly visible evidence. Read exact values, names and statuses. State complete only when all required facts are supported. Use unclear for unseen, truncated or ambiguous facts. For a mismatch describe what is missing. Never suggest resubmitting. If the schema requests names, list up to five distinctive names or technical terms useful for future speech recognition, spelled exactly as in your evidence. Omit uncertain terms, identifiers and secrets.{retry_check}"),
+                     &review_task,&[fresh.png],review_schema).await?;
+                 let evidence = review["evidence"]
+                     .as_str()
+@@ -726,16 +751,30 @@
+                 if !port.current(fresh.view, names).await? {
+                     continue;
+                 }
++                // A failed operation may be proposed afresh after independent visual review.
++                // Never replay a proposal automatically, or unlock on unclear feedback.
++                if repeated && !retry_used && retry_allowed(&review) {
++                    retry_used = true;
++                    previous = None;
++                    if history.len() == 8 {
++                        history.pop_front();
++                    }
++                    history.push_back(json!({"executed":false,"visual_check":evidence,"missing":missing,
++                        "feedback":"The application explicitly reported failure and offered a retry. Inspect the current state and choose the next action."}));
++                    continue;
++                }
+                 inconclusive += 1;
+                 match review["state"].as_str() {
+                     Some("complete") if complete => return Ok(evidence.to_owned()),
+                     Some("unclear") if inconclusive >= 2 => {
+                         return Ok(format!("Unable to verify visually. {evidence}"));
+                     }
+-                    Some("complete" | "mismatch" | "unclear") if inconclusive >= 3 => {
++                    Some("complete" | "mismatch" | "unclear" | "explicit_failure")
++                        if inconclusive >= 3 =>
++                    {
+                         return Ok(format!("Unable to confirm completion. {evidence}"));
+                     }
+-                    Some("complete" | "mismatch" | "unclear") => {}
++                    Some("complete" | "mismatch" | "unclear" | "explicit_failure") => {}
+                     _ => anyhow::bail!("Invalid visual review"),
+                 }
+                 if history.len() == 8 {
+@@ -790,6 +829,21 @@
+ #[cfg(test)]
+ mod tests {
+     use super::*;
++    #[test]
++    fn retry_requires_explicit_failure_and_unmet_goal() {
++        let mut r = json!({"state":"mismatch","missing":["save"]});
++        assert!(!retry_allowed(&r));
++        r["state"] = json!("explicit_failure");
++        assert!(retry_allowed(&r));
++        for state in ["unclear", "complete"] {
++            r["state"] = json!(state);
++            assert!(!retry_allowed(&r));
++        }
++        r["state"] = json!("explicit_failure");
++        r["missing"] = json!([]);
++        assert!(!retry_allowed(&r));
++    }
++
+     #[test]
+     fn shortcut_and_scroll_validation() {
+         let tools = vec!["press".to_string(), "scroll".to_string()];
+@@ -810,6 +864,15 @@
+             )
+             .is_err()
+         );
++    }
++
++    #[test]
++    fn reject_untypable_controls_before_sending_a_partial_prefix() {
++        let tools = ["type".to_owned()];
++        for text in ["hello\u{8}", "a\r", "\u{1b}", "a\0b"] {
++            assert!(validate(&json!({"action":"type","text":text}), &tools).is_err());
++        }
++        assert!(validate(&json!({"action":"type","text":"a\nb\tc"}), &tools).is_ok());
+     }
+ 
+     #[test]

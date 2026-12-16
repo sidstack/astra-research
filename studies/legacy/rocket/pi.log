@@ -1,0 +1,152 @@
+pi-text plan
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 128, 'completion_tokens': 252, 'total_tokens': 380, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+pi-text replay
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":475,"y":125}
+Executed click
+Step 2 proposed {"action":"shape_drag","radius":100,"x":500,"y":540}
+Executed shape_drag
+Step 3 proposed {"action":"done"}
+End of scripted inputs
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":550,"y":125}
+Executed click
+Step 2 proposed {"action":"stroke","points":[[500,540],[438,500],[438,580],[500,540]]}
+Executed stroke
+Step 3 proposed {"action":"stroke","points":[[500,540],[562,500],[562,580],[500,540]]}
+Executed stroke
+Step 4 proposed {"action":"stroke","points":[[500,440],[488,400],[500,340],[512,400],[500,440]]}
+Executed stroke
+Step 5 proposed {"action":"stroke","points":[[488,640],[500,700],[512,640]]}
+Executed stroke
+Step 6 proposed {"action":"stroke","points":[[480,640],[475,680],[490,640]]}
+Executed stroke
+Step 7 proposed {"action":"stroke","points":[[520,640],[525,680],[510,640]]}
+Executed stroke
+Step 8 proposed {"action":"stroke","points":[[500,640],[500,720]]}
+Executed stroke
+Step 9 proposed {"action":"done"}
+End of scripted inputs
+pi-text agent
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":475,"y":125}
+Executed click
+Step 2 proposed {"action":"shape_drag","radius":100,"x":500,"y":540}
+Executed shape_drag
+Step 3 proposed {"action":"done"}
+End of scripted inputs
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2642, 'completion_tokens': 23, 'total_tokens': 2665, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 1 proposed {"action":"click","x":702,"y":644}
+Executed click
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2659, 'completion_tokens': 31, 'total_tokens': 2690, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 2 proposed {"action":"click","x":551,"y":125}
+Executed click
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2674, 'completion_tokens': 97, 'total_tokens': 2771, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 3 proposed {"action":"stroke","points":[[495,277],[475,310],[520,310],[495,277]]}
+Executed stroke
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2714, 'completion_tokens': 40, 'total_tokens': 2754, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 4 proposed {"action":"stroke","points":[[495,310],[495,437]]}
+Executed stroke
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2738, 'completion_tokens': 57, 'total_tokens': 2795, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 5 proposed {"action":"stroke","points":[[495,437],[470,520],[520,520],[495,437]]}
+Executed stroke
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2778, 'completion_tokens': 59, 'total_tokens': 2837, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 6 proposed {"action":"stroke","points":[[483,457],[441,508]]}
+Executed stroke
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2802, 'completion_tokens': 59, 'total_tokens': 2861, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 7 proposed {"action":"stroke","points":[[647,283],[647,310]]}
+Executed stroke
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2827, 'completion_tokens': 45, 'total_tokens': 2872, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 8 proposed {"action":"stroke","points":[[472,488],[464,514]]}
+Executed stroke
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2850, 'completion_tokens': 55, 'total_tokens': 2905, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 9 proposed {"action":"done"}
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 1976, 'completion_tokens': 88, 'total_tokens': 2064, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+A drawing on the Excalidraw canvas depicts a large circular base with a central cylindrical body extending upwards, topped by a triangular nose cone and a separate chevron symbol. The vertical strokes on the left side of the circular base serve as rocket fins, and the mark on the right represents an exhaust plume.
+pi-ref plan
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 604, 'completion_tokens': 438, 'total_tokens': 1042, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+pi-ref replay
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":475,"y":125}
+Executed click
+Step 2 proposed {"action":"shape_drag","radius":100,"x":500,"y":540}
+Executed shape_drag
+Step 3 proposed {"action":"done"}
+End of scripted inputs
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":550,"y":125}
+Executed click
+Step 2 proposed {"action":"stroke","points":[[500,290],[450,330],[410,400],[400,480],[400,560],[410,640],[430,690],[450,700],[550,700],[570,690],[590,640],[600,560],[600,480],[590,400],[550,330],[500,290]]}
+Executed stroke
+Step 3 proposed {"action":"stroke","points":[[400,580],[370,620],[360,660],[370,690],[400,690],[420,680]]}
+Executed stroke
+Step 4 proposed {"action":"stroke","points":[[600,580],[630,620],[640,660],[630,690],[600,690],[580,680]]}
+Executed stroke
+Step 5 proposed {"action":"stroke","points":[[470,700],[470,760],[500,820],[530,760],[530,700]]}
+Executed stroke
+Step 6 proposed {"action":"done"}
+End of scripted inputs
+pi-ref agent
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"click","x":475,"y":125}
+Executed click
+Step 2 proposed {"action":"shape_drag","radius":100,"x":500,"y":540}
+Executed shape_drag
+Step 3 proposed {"action":"done"}
+End of scripted inputs
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3131, 'completion_tokens': 24, 'total_tokens': 3155, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 1 proposed {"action":"drag","x":711,"y":122}
+Executed drag
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3148, 'completion_tokens': 52, 'total_tokens': 3200, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 2 proposed {"action":"done"}
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2273, 'completion_tokens': 94, 'total_tokens': 2367, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3232, 'completion_tokens': 28, 'total_tokens': 3260, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 3 proposed {"action":"drag","x":500,"y":300}
+Executed drag
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3247, 'completion_tokens': 268, 'total_tokens': 3515, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 4 proposed {"action":"stroke","points":[[446,442],[438,380],[438,319],[447,266],[470,213],[500,170],[530,213],[554,266],[562,319],[562,380],[554,442],[500,445],[446,442]]}
+No persistent freehand trail. Stroke stopped. Inspect any partial marks and check the selected tool.
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3402, 'completion_tokens': 177, 'total_tokens': 3579, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 5 proposed {"action":"stroke","points":[[446,440],[445,380],[450,300],[465,230],[490,170],[500,160],[510,170],[535,230],[550,300],[555,380],[554,440],[500,445],[446,440]]}
+No persistent freehand trail. Stroke stopped. Inspect any partial marks and check the selected tool.
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3557, 'completion_tokens': 28, 'total_tokens': 3585, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 6 proposed {"action":"click","x":550,"y":124}
+Executed click
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3573, 'completion_tokens': 211, 'total_tokens': 3784, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 7 proposed {"action":"stroke","points":[[450,328],[400,378],[370,490],[440,490],[450,460],[550,460],[560,490],[630,490],[600,378],[550,328]]}
+Executed stroke
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3661, 'completion_tokens': 30, 'total_tokens': 3691, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 8 proposed {"action":"click","x":88,"y":962}
+Executed click
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3676, 'completion_tokens': 31, 'total_tokens': 3707, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 9 proposed {"action":"click","x":618,"y":211}
+Executed click
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3676, 'completion_tokens': 382, 'total_tokens': 4058, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 10 proposed {"action":"stroke","points":[[460,400],[460,372],[452,356],[440,348],[435,328],[440,308],[460,287],[485,273],[500,268],[515,273],[540,287],[560,308],[565,328],[560,348],[548,356],[540,372],[540,400],[500,405],[460,400]]}
+Executed stroke
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3752, 'completion_tokens': 31, 'total_tokens': 3783, 'prompt_tokens_details': {'cached_tokens': 1408}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 11 proposed {"action":"click","x":500,"y":319}
+Executed click
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3752, 'completion_tokens': 67, 'total_tokens': 3819, 'prompt_tokens_details': {'cached_tokens': 1408}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 12 proposed {"action":"done"}
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 2600, 'completion_tokens': 88, 'total_tokens': 2688, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3687, 'completion_tokens': 126, 'total_tokens': 3813, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 13 proposed {"action":"stroke","points":[[500,290],[492,296],[486,308],[486,320],[492,332],[500,338],[508,332],[514,320],[514,308],[508,296],[500,290]]}
+Executed stroke
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3628, 'completion_tokens': 28, 'total_tokens': 3656, 'prompt_tokens_details': {'cached_tokens': 896}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 14 proposed {"action":"drag","x":121,"y":962}
+Executed drag
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3628, 'completion_tokens': 31, 'total_tokens': 3659, 'prompt_tokens_details': {'cached_tokens': 1408}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 15 proposed {"action":"drag","x":121,"y":962}
+Executed drag
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3556, 'completion_tokens': 31, 'total_tokens': 3587, 'prompt_tokens_details': {'cached_tokens': 1408}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 16 proposed {"action":"click","x":517,"y":124}
+Executed click
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k stop {'prompt_tokens': 3557, 'completion_tokens': 496, 'total_tokens': 4053, 'prompt_tokens_details': {'cached_tokens': 1408}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Step 17 proposed {"action":"stroke","points":[[260,440],[260,380],[265,340],[280,300],[305,260],[330,230],[360,205],[390,185],[410,175],[430,168],[450,165],[470,168],[490,175],[510,185],[540,205],[570,230],[595,260],[620,300],[635,340],[640,380],[640,440],[550,450],[450,455],[350,450],[260,440]]}
+No persistent freehand trail. Stroke stopped. Inspect any partial marks and check the selected tool.
+qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k length {'prompt_tokens': 3792, 'completion_tokens': 512, 'total_tokens': 4304, 'prompt_tokens_details': {'cached_tokens': 1408}, 'completion_tokens_details': {'reasoning_tokens': 0}}
+Error: Planner reached the token limit before returning a complete decision
+FAILED pi-ref agent CalledProcessError(1, ['target/release/opendive', '--config', PosixPath('/tmp/tmp7f_tya1e/run.toml'), 'run', '--delay', '0', '--task', 'turn it into a rocket Replicate the rocket drawing in the reference image, ignoring the surrounding UI.'], None, None)

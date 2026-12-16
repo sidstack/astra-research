@@ -1,0 +1,5 @@
+The screenshot displays a capital 'W' drawn in blue ink within the Sketchbook application. The shape is composed of four straight segments, with both valleys positioned at the same vertical level. The status bar confirms that the 'Pen' tool is selected.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[179,199],[334,635],[501,318],[667,635],[822,199]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

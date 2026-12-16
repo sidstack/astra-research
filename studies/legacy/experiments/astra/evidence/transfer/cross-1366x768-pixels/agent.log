@@ -1,0 +1,5 @@
+The screenshot shows a symmetric plus sign drawn with the active pen in Google Sketchbook. The shape is composed of five equal squares and is drawn as a single continuous blue stroke. The drawing is large, neat, and symmetric, fulfilling all requirements specified in the task.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[390,138],[390,435],[223,435],[223,733],[390,733],[390,1000],[610,1000],[610,733],[777,733],[777,435],[610,435],[610,138],[390,138]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

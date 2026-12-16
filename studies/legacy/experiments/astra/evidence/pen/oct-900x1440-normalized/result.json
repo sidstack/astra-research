@@ -1,0 +1,92 @@
+{
+  "dim": "900x1440",
+  "kind": "oct",
+  "unit": "normalized",
+  "initial": "f13e426ac82ca5d42d30be9130f14eb0a3234193c3470b8d42f90e70e486b55e",
+  "hit": false,
+  "reason": "vertices",
+  "seconds": 11.281,
+  "actions": 3,
+  "exit": 1,
+  "strokes": 3,
+  "vertices": [],
+  "usage": [
+    {
+      "prompt_tokens": 2400,
+      "completion_tokens": 101,
+      "total_tokens": 2501,
+      "prompt_tokens_details": {
+        "cached_tokens": 960
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2480,
+      "completion_tokens": 65,
+      "total_tokens": 2545,
+      "prompt_tokens_details": {
+        "cached_tokens": 960
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 1623,
+      "completion_tokens": 134,
+      "total_tokens": 1757,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2594,
+      "completion_tokens": 192,
+      "total_tokens": 2786,
+      "prompt_tokens_details": {
+        "cached_tokens": 960
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2674,
+      "completion_tokens": 192,
+      "total_tokens": 2866,
+      "prompt_tokens_details": {
+        "cached_tokens": 960
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 2754,
+      "completion_tokens": 64,
+      "total_tokens": 2818,
+      "prompt_tokens_details": {
+        "cached_tokens": 960
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 1783,
+      "completion_tokens": 109,
+      "total_tokens": 1892,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "tools": {
+    "count": 5,
+    "names": [
+      "test_balanced (test_lab.TestLab.test_balanced)",
+      "test_controller (test_lab.TestLab.test_controller)",
+      "test_figures (test_lab.TestLab.test_figures)",
+      "test_manifest (test_pod.TestScratch.test_manifest)",
+      "test_names (test_lab.TestLab.test_names)"
+    ]
+  },
+  "research": {
+    "count": 46,
+    "names": [
+      "test_actual_position_edits (experiments.test_receivers.Receivers.test_actual_position_edits)",
+      "test_angle_and_scale (experiments.test_receivers.Receivers.test_angle_and_scale)",
+      "test_balanced_state (experiments.test_paths.AttentionTests.test_balanced_state)",
+      "test_bf16 (experiments.test_neural.Numerical.test_bf16)",
+      "test_centering (experiments.test_geometry.Geometry.test_centering)",
+      "test_code (experiments.test_checks.Checks.test_code)",
+      "test_common_shift (experiments.test_geometry.Geometry.test_common_shift)",
+      "test_conditional (experiments.test_geometry.Geometry.test_conditional)",
+      "test_control (experiments.test_write.Precision.test_control)",
+      "test_degeneracy (experiments.test_write.Precision.test_degeneracy)",
+      "test_dual (experiments.test_geometry.Geometry.test_dual)",
+      "test_effective_coefficients (experiments.test_recurrent.Recurrence.test_effective_coefficients)",
+      "test_exact_reference (experiments.test_paths.AttentionTests.test_exact_reference)",
+      "test_factor_grid (experiments.test_geometry.Geometry.test_factor_grid)",
+      "test_geometry (experiments.test_write.Precision.test_geometry)",
+      "test_interface (experiments.test_checks.Checks.test_interface)",
+      "test_last_overwrite (experiments.test_recurrent.Recurrence.test_last_overwrite)",
+      "test_mobius (experiments.test_paths.AttentionTests.test_mobius)",
+      "test_opposites (experiments.test_checks.Checks.test_opposites)",
+      "test_optimum (experiments.test_write.Precision.test_optimum)",
+      "test_order_average (experiments.test_receivers.Receivers.test_order_average)",
+      "test_orthogonal_spatial_axes (experiments.test_geometry.Geometry.test_orthogonal_spatial_axes)",
+      "test_packed_stream (experiments.test_geometry.Geometry.test_packed_stream)",
+      "test_partition (experiments.test_geometry.Geometry.test_partition)",
+      "test_pool (experiments.test_neural.Numerical.test_pool)",
+      "test_q_norm (experiments.test_neural.Numerical.test_q_norm)",
+      "test_quantization (experiments.test_write.Precision.test_quantization)",
+      "test_quartet (experiments.test_neural.Numerical.test_quartet)",
+      "test_randomization (experiments.test_geometry.Geometry.test_randomization)",
+      "test_ranking (experiments.test_neural.Numerical.test_ranking)",
+      "test_reference_axes (experiments.test_receivers.Receivers.test_reference_axes)",
+      "test_residual_trajectory (experiments.test_receivers.Receivers.test_residual_trajectory)",
+      "test_rotary (experiments.test_geometry.Geometry.test_rotary)",
+      "test_roundtrip (experiments.test_checks.Checks.test_roundtrip)",
+      "test_separate_operands (experiments.test_receivers.Receivers.test_separate_operands)",
+      "test_separate_parts (experiments.test_paths.AttentionTests.test_separate_parts)",
+      "test_shared_group (experiments.test_receivers.Receivers.test_shared_group)",
+      "test_softmax (experiments.test_neural.Numerical.test_softmax)",
+      "test_softmax_components (experiments.test_paths.AttentionTests.test_softmax_components)",
+      "test_split (experiments.test_neural.Numerical.test_split)",
+      "test_suite (experiments.test_checks.Checks.test_suite)",
+      "test_swap (experiments.test_neural.Numerical.test_swap)",
+      "test_transforms (experiments.test_neural.Numerical.test_transforms)",
+      "test_transition (experiments.test_geometry.Geometry.test_transition)",
+      "test_walsh_circuit (experiments.test_paths.AttentionTests.test_walsh_circuit)",
+      "test_word_coordinates (experiments.test_geometry.Geometry.test_word_coordinates)"
+    ]
+  }
+}

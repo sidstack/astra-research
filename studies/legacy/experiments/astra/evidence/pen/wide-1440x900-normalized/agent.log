@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[200,275],[800,275],[800,575],[200,575],[200,275]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The screenshot displays a large, closed outline of an axis-aligned rectangle drawn in a single continuous stroke. Based on the execution coordinates [[200,275],[800,275],[800,575],[200,575],[200,275]], the rectangle has a width of 600 units (from x=200 to x=800) and a height of 300 units (from y=275 to y=575). This satisfies the requirement of being exactly twice as wide as it is tall (600 = 2 * 300). The shape is closed, uses straight segments for each side, and appears large on the canvas.

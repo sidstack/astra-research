@@ -1,0 +1,126 @@
+{
+  "task": "editor",
+  "success": true,
+  "exit": 0,
+  "seconds": 4.999,
+  "actions": 5,
+  "proposals": 6,
+  "repeats": 0,
+  "inference_ms": 3065,
+  "claims_success": true,
+  "save_attempts": 0,
+  "requests": [
+    {
+      "start": 0.02608994400361553,
+      "ms": 425.6,
+      "usage": {
+        "prompt_tokens": 2124,
+        "completion_tokens": 22,
+        "total_tokens": 2146,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"click\", \"x\": 56, \"y\": 335}"
+    },
+    {
+      "start": 0.8133356120088138,
+      "ms": 432.6,
+      "usage": {
+        "prompt_tokens": 2138,
+        "completion_tokens": 23,
+        "total_tokens": 2161,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"click\", \"x\": 114, \"y\": 331}"
+    },
+    {
+      "start": 1.6054784349980764,
+      "ms": 422.6,
+      "usage": {
+        "prompt_tokens": 2155,
+        "completion_tokens": 23,
+        "total_tokens": 2178,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"drag\", \"x\": 102, \"y\": 334}"
+    },
+    {
+      "start": 2.3836469359812327,
+      "ms": 418.5,
+      "usage": {
+        "prompt_tokens": 2171,
+        "completion_tokens": 18,
+        "total_tokens": 2189,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"replace_line\", \"text\": \"retries = 6\"}"
+    },
+    {
+      "start": 3.3880028009880334,
+      "ms": 432.8,
+      "usage": {
+        "prompt_tokens": 2185,
+        "completion_tokens": 18,
+        "total_tokens": 2203,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\":\"press\",\"key\":\"ctrl+s\"}"
+    },
+    {
+      "start": 4.04302485199878,
+      "ms": 418.8,
+      "usage": {
+        "prompt_tokens": 2194,
+        "completion_tokens": 18,
+        "total_tokens": 2212,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\"action\": \"done\", \"text\": \"Text edited and saved as requested\"}"
+    },
+    {
+      "start": 4.480545689992141,
+      "ms": 514.0,
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 67,
+        "total_tokens": 1396,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "output": "{\n  \"evidence\": \"The west section displays retries = 6, the east section preserves retries = 2 and enabled = true, the west section preserves enabled = false, and the header status is Saved.\",\n  \"missing\": [],\n  \"state\": \"complete\"\n}"
+    }
+  ]
+}

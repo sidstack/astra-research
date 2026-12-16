@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[350,194],[650,194],[650,806],[350,806],[350,194]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The image displays a closed, blue, axis-aligned rectangle drawn with four straight segments. The shape's height, measured from y=194 to y=806, is 612 pixels. Its width, measured from x=350 to x=650, is 300 pixels. The height is exactly twice the width (612 / 300 ≈ 2.04), satisfying the proportion requirement.

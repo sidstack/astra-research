@@ -1,0 +1,5 @@
+A blue right-pointing chevron is drawn on the canvas in Google Chrome Sketchbook using the pen tool. The shape consists of two equal diagonal segments drawn in a continuous stroke, oriented horizontally to the right.
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[232,282],[590,500],[232,719]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

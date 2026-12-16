@@ -1,0 +1,5 @@
+Sketchbook shows a blue pen silhouette consisting of a square base topped by a peaked roof drawn in a single continuous stroke. The shape is large, centered, and free of interior lines. Roof slope angles are visually consistent with 45 degrees given the square dimensions (height 432, peak rise 216).
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[284,378],[284,757],[716,757],[716,378],[500,162],[284,378]]}
+Executed stroke
+Step 2 proposed {"action":"done"}

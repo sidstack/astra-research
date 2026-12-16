@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Pi control",
+    "metrics": {
+      "hits / 52": 35,
+      "desktop / 5": 3,
+      "views / 5": 3,
+      "actions": 29,
+      "desktop s": 31.9,
+      "point p95 ms": 1375.59,
+      "VRAM GiB": 30.968
+    }
+  },
+  {
+    "name": "Position +8%",
+    "metrics": {
+      "hits / 52": 33,
+      "desktop / 5": 3,
+      "views / 5": 3,
+      "actions": 27,
+      "desktop s": 32.8,
+      "point p95 ms": 1361.73,
+      "VRAM GiB": 30.982
+    }
+  },
+  {
+    "name": "Position \u22128%",
+    "metrics": {
+      "hits / 52": 34,
+      "desktop / 5": 3,
+      "views / 5": 4,
+      "actions": 31,
+      "desktop s": 38.3,
+      "point p95 ms": 1376.59,
+      "VRAM GiB": 30.97
+    }
+  },
+  {
+    "name": "Base blocks 3 + 7",
+    "metrics": {
+      "hits / 52": 35,
+      "desktop / 5": 1,
+      "views / 5": 3,
+      "actions": 30,
+      "desktop s": 35.0,
+      "point p95 ms": 1351.87,
+      "VRAM GiB": 30.983
+    }
+  }
+]

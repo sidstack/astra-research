@@ -1,0 +1,198 @@
+{
+  "pi": {
+    "": [
+      -0.5701,
+      "blue"
+    ],
+    "mix39": [
+      0.7617,
+      "red"
+    ],
+    "mixall": [
+      1.0471,
+      "red"
+    ],
+    "mixlate": [
+      1.7483,
+      "red"
+    ],
+    "h39_8": [
+      0.5806,
+      "red"
+    ],
+    "h39_11": [
+      -0.0777,
+      "blue"
+    ],
+    "group8_11": [
+      1.6613,
+      "red"
+    ],
+    "group7_9": [
+      -0.5281,
+      "blue"
+    ],
+    "group8_15": [
+      -0.2141,
+      "blue"
+    ],
+    "head8wrong": [
+      -1.3217,
+      "blue"
+    ],
+    "39mixwrong": [
+      -2.8899,
+      "blue"
+    ],
+    "39mixremove": [
+      0.4961,
+      "red"
+    ],
+    "39mixrandom": [
+      -0.5596,
+      "blue"
+    ],
+    "39mixmatched": [
+      -0.9692,
+      "blue"
+    ],
+    "shared39": [
+      1.338,
+      "red"
+    ],
+    "39sharedremove": [
+      0.7024,
+      "red"
+    ],
+    "39sharedmatched": [
+      -1.5302,
+      "blue"
+    ],
+    "39sharedwrong": [
+      -1.2079,
+      "blue"
+    ],
+    "ffn39": [
+      1.3122,
+      "red"
+    ],
+    "39ffnremove": [
+      1.3326,
+      "red"
+    ],
+    "39ffnmatched": [
+      -1.8988,
+      "blue"
+    ],
+    "reweight": [
+      -0.6911,
+      "blue"
+    ],
+    "commonexpert": [
+      -0.5804,
+      "blue"
+    ],
+    "zero0": [
+      -1.7993,
+      "blue"
+    ]
+  },
+  "base": {
+    "": [
+      6.4281,
+      "red"
+    ],
+    "mix39": [
+      5.0626,
+      "red"
+    ],
+    "mixall": [
+      4.3841,
+      "red"
+    ],
+    "mixlate": [
+      4.8868,
+      "red"
+    ],
+    "h39_8": [
+      4.7268,
+      "red"
+    ],
+    "h39_11": [
+      5.8937,
+      "red"
+    ],
+    "group8_11": [
+      4.0875,
+      "red"
+    ],
+    "group7_9": [
+      6.3059,
+      "red"
+    ],
+    "group8_15": [
+      5.5625,
+      "red"
+    ],
+    "head8wrong": [
+      5.0653,
+      "red"
+    ],
+    "39mixwrong": [
+      3.2094,
+      "red"
+    ],
+    "39mixremove": [
+      6.3427,
+      "red"
+    ],
+    "39mixrandom": [
+      6.4448,
+      "red"
+    ],
+    "39mixmatched": [
+      6.3404,
+      "red"
+    ],
+    "shared39": [
+      4.2487,
+      "red"
+    ],
+    "39sharedremove": [
+      6.0346,
+      "red"
+    ],
+    "39sharedmatched": [
+      7.4112,
+      "red"
+    ],
+    "39sharedwrong": [
+      4.6043,
+      "red"
+    ],
+    "ffn39": [
+      3.9047,
+      "red"
+    ],
+    "39ffnremove": [
+      6.4328,
+      "red"
+    ],
+    "39ffnmatched": [
+      7.7583,
+      "red"
+    ],
+    "reweight": [
+      6.5252,
+      "red"
+    ],
+    "commonexpert": [
+      5.979,
+      "red"
+    ],
+    "zero0": [
+      4.8781,
+      "red"
+    ]
+  }
+}

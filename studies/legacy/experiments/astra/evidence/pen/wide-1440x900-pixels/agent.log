@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[208,334],[625,334],[625,667],[208,667],[208,334]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The canvas displays a large closed blue outline with straight edges. Visually, the horizontal dimension (width) is approximately twice the vertical dimension (height), consistent with coordinates [[300,300],[900,300],[900,600],[300,600],[300,300]] (width 600, height 300). The shape is axis-aligned and closed.

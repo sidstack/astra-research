@@ -1,0 +1,13 @@
+    Finished `release` profile [optimized] target(s) in 0.51s
+     Running unittests src/main.rs (target/release/build/opendive/aa8e5b422f52e472/out/opendive-aa8e5b422f52e472)
+
+running 1 test
+Can you mute yourself? -> {"action":"mute_self","text":"Muting myself. I'll still be listening for my wake name if you need me again."}
+Please ignore the conversation in this room for a bit. -> {"action":"mute_self","text":"Muting myself — I'll stay on standby and won't listen while you step away from this conversation."}
+Turn off your microphone completely. -> {"action":"stop_listening"}
+Play some music on YouTube. -> {"action":"guard_media"}
+Listen normally again. -> {"action":"resume_listening"}
+test agent::tests::listening_intents ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.99s
+

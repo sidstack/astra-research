@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[500,150],[200,800],[800,800],[500,150]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The screenshot displays a large upright triangle drawn with a freehand pen. The shape consists of three straight sides meeting at corners, with a clearly horizontal bottom edge. The execution input corresponds to a single continuous stroke forming this closed three-sided shape.

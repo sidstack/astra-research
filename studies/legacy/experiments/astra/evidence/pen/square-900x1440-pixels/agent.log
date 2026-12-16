@@ -1,0 +1,5 @@
+Focus the target app within 0s. Tap Stop or press Ctrl+C to cancel.
+Step 1 proposed {"action":"stroke","points":[[278,278],[723,278],[723,556],[278,556],[278,278]]}
+Executed stroke
+Step 2 proposed {"action":"done"}
+The screenshot displays a large, closed blue outline shaped as a square. The shape consists of four straight segments meeting at right angles, corresponding to the executed stroke points. The width and height are visually equal, confirming correct proportions.
