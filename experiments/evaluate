@@ -1,0 +1,28 @@
+#!/bin/bash
+# Isolated endpoint only. Pass named jobs explicitly, in order.
+set -euo pipefail
+source bin/control
+pod=$1; tag=$2; shift 2
+[[ "$pod" =~ ^lab-[0-9a-f]{12}$ && "$tag" =~ ^[a-z0-9_-]+$ && $(cat work/$pod/active) == "work/$pod/$tag" ]]
+mapfile -t identity < "work/$pod/$tag/identity"
+export MODEL="${identity[2]}" ARTIFACT="${identity[1]}"
+[[ $ARTIFACT =~ ^[a-f0-9]{64}$ && $MODEL =~ ^qwen4-[a-z0-9-]+$ ]]
+for job in "$@";do
+  [[ "$job" =~ ^[a-z0-9_-]+$ ]]
+  name=$tag-$job
+  log=work/$pod/$tag/$job.log
+  test ! -e "$log"
+  echo "$(date -u +%T) $name"
+  case "$job" in
+    compass|bridge0|bridge1|repeat)
+       bin/lab run "$job" "$name" --effort off --endpoint isolated --artifact "$ARTIFACT" --model "$MODEL" > "$log"
+       grep -m1 '"correct"' "$log";;
+    smoke|preserve|codecheck)
+       python3 -B -m experiments.gateway "$name" "$job" > "$log";;
+    dev|validation|final|dev-review|validation-review|final-review)
+       mode=strict
+       if [[ "$job" == *-review ]];then mode=review;fi
+       INTERFACE=$mode python3 -B -m experiments.gateway "$name" referee "${job%-review}" > "$log";;
+    *)exit 2;;
+  esac
+done

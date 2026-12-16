@@ -1,0 +1,80 @@
+#!/bin/bash
+# Scoped helper for bin/exclusive's named lab pod only.
+set -euo pipefail
+source bin/control
+pod=$1; shift
+[[ "$pod" =~ ^lab-[0-9a-f]{12}$ && -f work/$pod/pod.json ]]
+k(){ bin/cluster k "$@"; }
+editor(){ k exec -i "$pod" -c editor -- sh -ec 'cd /tmp; exec "$@"' sh "$@"; }
+serve(){ k exec "$pod" -c serve -- sh -ec "$1"; }
+[[ $(k get pod "$pod" -o jsonpath='{.spec.containers[1].name}') == serve ]]
+[[ $(k get pod "$pod" -o jsonpath='{.metadata.uid}') == "$(cat work/$pod/uid)" ]]
+case "$1" in
+  prepare)
+    editor sh -ec 'test ! -f engine.pid; df -h /tmp; ls -lh /pi /base; python -V'
+    for f in rad exporter;do editor sh -c "cat > $f.py" < experiments/$f.py;done
+    editor sha256sum rad.py exporter.py
+    serve 'ls /opt/radiance/bin; command -v setsid; cat /sys/class/drm/card*/device/mem_info_vram*; sha256sum /opt/radiance/bin/radiance'
+    exit;;
+  stop)
+    bin/engine "$pod" stop
+    if [[ -e work/$pod/active ]]; then
+        out=$(cat work/$pod/active)
+        serve 'cat /tmp/peak.log' > "$out/memory"
+        mv work/$pod/active "$out/stopped"
+    fi
+    exit;;
+  start) ;;
+  *) exit 2;;
+esac
+tag=$2;arm=$3
+[[ "$tag" =~ ^[a-z0-9_-]+$ && "$arm" =~ ^[a-z0-9_-]+$ ]]
+out=work/$pod/$tag
+mkdir "$out"
+date -u > "$out/start"
+serve 'test ! -e /tmp/engine.pid'
+dep=qwen4radpi512
+case "$arm" in
+  pi) root=pi;;
+  base) root=base;dep=qwen4rad512;;
+  *) root=tmp; editor python exporter.py "$arm" > "$out/export.json";;
+esac
+path=$(editor sh -ec 'set -- "$1"/*.rad;test "$#" -eq 1 && test -f "$1";echo "$1"' sh "/$root")
+[[ "$path" =~ ^/(pi|base|tmp)/[a-zA-Z0-9._-]+\.rad$ ]]
+if [[ $root == tmp ]];then [[ $path == /tmp/candidate.rad ]];fi
+serve "test -f '$path'"
+k get configmap llama-config -o "go-template={{index .data \"$dep.yaml\"}}" > "$out/source.yaml"
+cmp "work/audit/$dep.yaml" "$out/source.yaml"
+sed -E "s|^    model: /models/.*|    model: $path|;s/0.0.0.0/127.0.0.1/;s/port: 18103/port: 18105/" "$out/source.yaml" > "$out/engine.yaml"
+grep -q 'host: 127.0.0.1, port: 18105' "$out/engine.yaml"
+grep -qF "model: $path" "$out/engine.yaml"
+editor sh -ec 'cat > engine.yaml' < "$out/engine.yaml"
+model=$(awk '/^  qwen4/{sub(/:$/,"",$1); print $1}' "$out/engine.yaml")
+[[ "$model" =~ ^qwen4-[a-z0-9-]+$ ]]
+binary=$(serve 'sha256sum /opt/radiance/bin/radiance'|cut -d' ' -f1)
+[[ "$binary" == 0a70734e3b4e70f4b244288808761773134d30344770a0661360d282e09f522b ]]
+digest=$(editor python -c 'from exporter import filehash;import sys;print(filehash(open(sys.argv[1],"rb")))' "$path")
+[[ "$digest" =~ ^[0-9a-f]{64}$ ]]
+case "$arm" in
+  pi|noop) [[ $digest == "$(awk '/\/pi\//{print $1}' work/audit/digest)" ]];;
+  base) [[ $digest == "$(awk '/\/base\//{print $1}' work/audit/digest)" ]];;
+  *) ! grep -q "$digest" work/audit/digest || exit 1;;
+esac
+printf '%s\n' "$arm" "$digest" "$model" "$binary" > "$out/identity"
+echo "$out" > work/$pod/active
+serve 'setsid /opt/radiance/bin/radiance --config /tmp/engine.yaml >/tmp/engine.log 2>&1 </dev/null & echo $! >/tmp/engine.pid'
+serve 'setsid sh -c '\''p=$(cat /tmp/engine.pid); while kill -0 "$p" 2>/dev/null && ! grep -q "^State:.*Z" /proc/$p/status;do
+   cat /sys/class/drm/card*/device/mem_info_vram_used; sleep 1;done'\'' >/tmp/peak.log 2>&1 </dev/null &'
+for i in {1..100};do
+    if curl -qfsS --max-time 3 http://127.0.0.1:28105/health > "$out/health" 2>/dev/null;then
+        serve 'cat /tmp/engine.log' > "$out/startup"
+        curl -qfsS http://127.0.0.1:28105/v1/models > "$out/models.json"
+        grep -qF "$model" "$out/models.json"
+        date -u > "$out/ready"
+        echo "Ready $arm $model $digest"
+        exit 0
+    fi
+    serve 'p=$(cat /tmp/engine.pid);kill -0 "$p" && ! grep -q "^State:.*Z" /proc/$p/status' || break
+    sleep 2
+done
+serve 'tail -30 /tmp/engine.log';exit 1
