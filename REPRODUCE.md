@@ -57,6 +57,12 @@ bin/atlas python -m experiments.status_sources extract summary graph
 bin/atlas python -m experiments.status_use boundary causal report figures
 bin/atlas python -m experiments.match_causal pair keys downstream summarize_all plot
 bin/atlas python -m experiments.residual_transport run report view
+bin/atlas python -m experiments.late_attention collect summary draw
+bin/atlas python -m experiments.self_attention collect report draw
+bin/atlas python -m experiments.shared_value gather compute report draw
+bin/atlas python -m experiments.value_origin collect compute report draw
+bin/atlas python -m experiments.value_split compute report draw
+bin/atlas python -m experiments.value_receivers compute report recap draw
 ```
 
 The second block assumes the archived low-level analysis caches are present, including the original trace files, alongside their PNG renderings. The analysis cannot be regenerated from a chat transcript alone. Use [the gallery](work/figures/index.html) for the complete set, with these starting points.

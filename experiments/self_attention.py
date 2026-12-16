@@ -1,7 +1,7 @@
 """Calibrate write estimates by reconstructing each operand of the last-position exchange."""
 import sys,json
 import numpy as np
-from itertools import permutations,product
+from itertools import permutations
 from .late_attention import bank,projected,delta,TERMS,COORDS,original_site,WORK,C,plt,publish,read
 from .recurrent import relative
 
