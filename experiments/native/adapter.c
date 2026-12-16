@@ -38,7 +38,7 @@ const RadKernelInfo* rad_kernel_at(int i){
     if(!get)get=stock("rad_kernel_at");
     const RadKernelInfo* k=get(i);
     if(i<0||i>=640||!k||!k->op||k->domain!=RAD_DOMAIN_DEVICE||!k->launch)return k;
-    if(strcmp(k->op,"attn_paged")&&strcmp(k->op,"attn_paged_gate_had_quant")&&strcmp(k->op,"kv_store")&&strcmp(k->op,"layernorm")&&strcmp(k->op,"hc_read")&&strcmp(k->op,"hc_write_read")&&
+    if(strcmp(k->op,"rmsnorm")&&strcmp(k->op,"qk_norm_rope_gate")&&strcmp(k->op,"attn_paged")&&strcmp(k->op,"attn_paged_gate_had_quant")&&strcmp(k->op,"kv_store")&&strcmp(k->op,"layernorm")&&strcmp(k->op,"hc_read")&&strcmp(k->op,"hc_write_read")&&
        strcmp(k->op,"hc_enter")&&strcmp(k->op,"hc_write"))return k;
     if(!native[i]){
         info[i]=*k;native[i]=k->launch;info[i].launch=fn[i];

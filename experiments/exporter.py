@@ -26,12 +26,15 @@ def bf(raw,shape,mode,delta):
     if mode=='merge':n,stride=4,1152
     if mode=='pos':n,stride=2304,1152
     if mode=='gain':n,stride=2048,1
+    if mode=='query':
+        assert tuple(shape)==(256,)
+        n,stride=256,1
     assert len(src)%(n*stride)==0
     for start in range(0,len(src),n*stride):
         for i in range(start,start+stride):
             group=range(i,i+n*stride,stride)
             values=[lut[src[j]] for j in group]
-            mean=0 if mode=='gain' else sum(values)/n
+            mean=-1. if mode=='query' else 0 if mode=='gain' else sum(values)/n
             shift=0
             for j,value in zip(group,values):
                 w=value+(value-mean)*delta if delta else value
@@ -43,6 +46,8 @@ def bf(raw,shape,mode,delta):
     return res.tobytes(),dict(relative_l2=math.sqrt(error/energy),changed=count,max_mean_shift=drift)
 def specification(name):
     mode,sign=name.split('_')
+    if mode=='query':
+        return mode,{'low':-.25,'high':.25}[sign],['blk.31.attn_q_norm.weight']
     if mode=='swap':
         assert sign in ['early','late']
         return mode,0,[f'blk.{i}.attn_{j}.weight' for i in range(3 if sign=='early' else 23,20 if sign=='early' else 40,4) for j in ['k','qg','v','output']]
@@ -81,9 +86,15 @@ def export(name):
                 stats={'source':'base'}
             else:
                 assert dtype==3 and enc==1 and n==math.prod(shape)*2
-                method={'v.patch.weight':'patch','v.pos.weight':'pos','v.merger.fc1.weight':'merge','v.merger.fc2.weight':'gain','v.merger.fc2.bias':'gain'}[k]
+                method={'blk.31.attn_q_norm.weight':'query','v.patch.weight':'patch','v.pos.weight':'pos','v.merger.fc1.weight':'merge','v.merger.fc2.weight':'gain','v.merger.fc2.bias':'gain'}[k]
                 assert mode in (method,'roundtrip')
                 new,stats=bf(raw,shape,method,delta)
+                if method=='query':
+                    def effective(raw):return [1+lut[x] for x in array.array('H',raw)]
+                    before,after=effective(raw),effective(new)
+                    norm=sum(x*x for x in before)
+                    stats.update(effective_gain=sum(x*y for x,y in zip(before,after))/norm,
+                                 effective_rounding=math.sqrt(sum((y-x*(1+delta))**2 for x,y in zip(before,after))/norm))
                 assert (raw==new)==(name=='noop')
             assert len(new)==n
             f.seek(off);assert f.write(new)==n
