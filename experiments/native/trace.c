@@ -15,6 +15,7 @@ static _Thread_local struct {
     size_t used;
     int mode,encoder,n,mm,nrec,vi,hi,att,kv,bad;
     int patch_layer,patch_row,patch_count,patched;
+    char geometry[16384]; int gn;
     int n_qg; double wadd[10],eps[10]; long long rot[10];
     Entry e[MAXREC];
 } t;
@@ -38,12 +39,56 @@ static void substitute(void *x,int rows,int width,RadStream stream){
     int rc=rad_memcpy_async((unsigned char*)x+(size_t)r*width*2,t.mem+CAP,bytes,stream);
     if(rc<0)t.bad++;else t.patched=1;
 }
+/* Record shapes for a bounded development prefill. No string formatting on device. */
+#define NOTE(...) do { if(t.gn>=0 && t.gn<(int)sizeof(t.geometry)-1){ \
+    int written=snprintf(t.geometry+t.gn,sizeof(t.geometry)-t.gn,__VA_ARGS__); \
+    if(written>0)t.gn+=written;} }while(0)
+static void geometry(const char *op,const RadArgs *a,int h){
+    NOTE("%d %s",h,op);
+    for(int j=0;j<a->n_p;j++){
+        const RadParam *p=a->p+j;
+        if(p->kind==RAD_P_INT)NOTE(" %s=%lld",p->key,p->ival);
+        if(p->kind==RAD_P_F64)NOTE(" %s=%.10g",p->key,p->dval);
+        if(p->kind==RAD_P_STR&&p->sval)NOTE(" %s=%s",p->key,p->sval);
+    }
+    NOTE("\n");
+    for(int j=0;j<a->n_t;j++){
+        const RadTensor *x=a->t+j;
+        if(!x->data){NOTE(" %d absent\n",j);continue;}
+        NOTE(" %d dt=%d contiguous=%d",j,x->dtype,rad_tensor_is_contiguous(x));
+        for(int k=0;k<x->rank;k++)NOTE(" %lld/%lld",(long long)x->shape[k],(long long)x->stride[k]);
+        NOTE("\n");
+    }
+}
+static void feature(int kind,int h,const RadTensor *x,int n,int minwidth,int maxwidth,int tail,RadStream s){
+    if(!x->data||!rad_tensor_is_contiguous(x)||n<=0)return;
+    int64_t count=rad_tensor_numel(x);
+    if(count%n||count<minwidth*n||count>maxwidth*n)return;
+    int w=x->dtype==RAD_F32?4:x->dtype==RAD_BF16||x->dtype==RAD_F16?2:x->dtype==RAD_I8?1:0;
+    if(w)take(kind+(int)x->dtype*100,h,tail?n-1:0,tail?1:n,count/n,w,x->data,s);
+}
 int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
     if(!t.mode)return fn(a,s);
     int vision=t.encoder&&!strcmp(op,"layernorm");
     int read=!t.encoder&&(!strcmp(op,"hc_read")||!strcmp(op,"hc_write_read"));
     int h=t.hi,v=t.vi;
-    int audit=!t.encoder&&(t.mode==12||t.mode==13||t.mode==6);
+    int audit=!t.encoder&&(t.mode==12||t.mode==13||t.mode==6||t.mode==14);
+    int detailed=!t.encoder && t.mode==14 && h>=73 && h<=77 && (h%2==1);
+    int gate=detailed&&(!strcmp(op,"gdn_gated_norm_had_quant_i8")||!strcmp(op,"gdn_gated_rmsnorm"));
+    if(detailed&&h==73&&(!strncmp(op,"gdn_",4)||!strcmp(op,"gemm_nt_q")||!strcmp(op,"hc_write")))
+        geometry(op,a,h);
+    if(detailed&&!strcmp(op,"gdn_chunk_scan")&&a->n_t>=9){
+        feature(50,h,a->t+0,t.n,2048,4096,1,s);
+        feature(51,h,a->t+1,t.n,2048,4096,0,s);
+        feature(52,h,a->t+2,t.n,4096,4096,0,s);
+        feature(53,h,a->t+4,t.n,32,32,0,s);
+        feature(54,h,a->t+5,t.n,32,32,0,s);
+    }
+    if(gate&&a->n_t>=4){
+        feature(55,h,a->t,t.n,4096,4096,1,s);
+        feature(56,h,a->t+1,t.n,4096,4096,1,s);
+        feature(57,h,a->t+2,1,128,4096,1,s);
+    }
     if(audit&&!strcmp(op,"hc_write")&&a->n_t>=3&&fits(a->t,t.n,2048)){
         if(t.mode==13&&t.patch_layer==h)substitute(a->t[0].data,t.n,2048,s);
         take(26,h,t.n-1,1,2048,2,a->t[0].data,s);
@@ -123,6 +168,10 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
         t.att++;
     }
     int result=fn(a,s);
+    if(gate&&a->n_t>=4){
+        feature(58,h,a->t+3,t.n,4096,4096,1,s);
+        if(a->n_t>=5)feature(59,h,a->t+4,t.n,32,32,1,s);
+    }
     if(outproj)take(42,h,t.n-1,1,2048,2,a->t[4].data,s);
     if(separate&&fits(a->t+2,t.n,4096))take(35,t.n_qg-1,t.n-1,1,4096,2,a->t[2].data,s);
     if(att&&(t.mode==7||t.mode==9||t.mode==11)&&a->n_t>=8&&fits(a->t+7,t.n,4096)){
@@ -165,6 +214,7 @@ void capture_step(RadCtx*c,const RadBatch*b,void(*fn)(RadCtx*,const RadBatch*)){
     if(!t.mem)t.mem=rad_dev_alloc(CAP+DONOR,RAD_MEM_HOST_PINNED);
     if(!t.mem){fprintf(stderr,"study: no staging\n");fn(c,b);return;}
     t.mode=mode;t.encoder=!!b->enc;t.n=b->enc?b->enc_n_patch:b->n_tok;t.mm=b->n_mm_rows;
+    t.gn=0;t.geometry[0]=0;
     t.n_qg=t.nrec=t.used=t.bad=t.vi=t.hi=t.att=t.kv=t.patched=0;
     t.patch_layer=l;t.patch_row=r;t.patch_count=n;
     RadStream s=rad_stream(c);
@@ -186,6 +236,10 @@ void capture_step(RadCtx*c,const RadBatch*b,void(*fn)(RadCtx*,const RadBatch*)){
     }
     fn(c,b);
     if(rad_stream_sync(s)<0)t.bad++;
+    if(mode==14&&!b->enc){
+        FILE *f=fopen("/tmp/gdn-geometry","w");
+        if(f){fputs(t.geometry,f);fclose(f);}
+    }
     if(mode==9&&!b->enc){
         FILE *f=fopen("/tmp/geometry","w");
         if(f){
