@@ -12,8 +12,8 @@ serve(){ k exec "$pod" -c serve -- sh -ec "$1"; }
 case "$1" in
   prepare)
     editor sh -ec 'test ! -f engine.pid; df -h /tmp; ls -lh /pi /base; python -V'
-    for f in rad exporter;do editor sh -c "cat > $f.py" < experiments/$f.py;done
-    editor sha256sum rad.py exporter.py
+    for f in rad exporter radplanes;do editor sh -c "cat > $f.py" < experiments/$f.py;done
+    editor sha256sum rad.py exporter.py radplanes.py
     serve 'ls /opt/radiance/bin; command -v setsid; cat /sys/class/drm/card*/device/mem_info_vram*; sha256sum /opt/radiance/bin/radiance'
     exit;;
   stop)
@@ -49,7 +49,7 @@ sed -E "s|^    model: /models/.*|    model: $path|;s/0.0.0.0/127.0.0.1/;s/port: 
 grep -q 'host: 127.0.0.1, port: 18105' "$out/engine.yaml"
 grep -qF "model: $path" "$out/engine.yaml"
 if [[ ${INSTRUMENT:-off} == trace ]];then
-    [[ $arm == pi || $arm == base || $arm == query_high || $arm == query_low ]]
+    [[ $arm == pi || $arm == base || $arm == query_high || $arm == query_low || $arm == amp || $arm == bound || $arm == sham || $arm == address ]]
     sed -i 's|port: 18105}|port: 18105, radiance-home: "/tmp/study:/opt/radiance/share/radiance"}|' "$out/engine.yaml"
     editor sh -ec 'sha256sum study/architectures/*.so study/kernels/*.so study/staging.so' > "$out/plugins"
 fi

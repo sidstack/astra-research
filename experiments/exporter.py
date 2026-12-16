@@ -65,8 +65,19 @@ def export(name):
         open('last.json','w').write('[]')
     st=os.lstat(DST)
     assert stat.S_ISREG(st.st_mode) and st.st_nlink==1 and st.st_size==p.size
-    if name=='noop':
+    params={};program=None
+    extra=os.path.exists('/tmp/programs/locked.json')
+    if extra:
+        import radplanes
+        inventory=json.load(open('/tmp/programs/locked.json'))
+        assert set(inventory)==set(radplanes.NAMES)
+    if extra and name in radplanes.NAMES:
+        params,program=radplanes.read_program(name)
+        assert inventory[name]==program
+        mode,delta,keys='program',0,radplanes.targets(name)
+    elif name=='noop':
         mode,delta,keys='roundtrip',0,['v.merger.fc1.weight','v.patch.weight','v.pos.weight','v.merger.fc2.weight','v.merger.fc2.bias']
+        if extra:keys+=list(radplanes.SHAPES)
     else:mode,delta,keys=specification(name)
     if mode=='swap':
         b=Rad('base');assert p.entries==b.entries and filehash(b.f)==BASE
@@ -80,7 +91,10 @@ def export(name):
         for k in keys:
             off,n,shape,enc,dtype=p.entries[k]
             raw=p.read(off,n)
-            if mode=='swap':
+            if extra and k in radplanes.SHAPES:
+                assert enc==3 and dtype is None and (name=='noop' or mode=='program')
+                new,stats=radplanes.apply(name,k,raw,shape,params)
+            elif mode=='swap':
                 new=b.read(off,n)
                 assert raw!=new
                 stats={'donor':'base'}
@@ -104,5 +118,7 @@ def export(name):
         assert os.fstat(f.fileno()).st_size==p.size
         with open('last.tmp','w') as note:json.dump(keys,note)
         os.replace('last.tmp','last.json')
-    print(json.dumps(dict(name=name,parent=PI,delta=delta,edits=log,elapsed=time.monotonic()-t)))
+    evidence=dict(name=name,parent=PI,delta=delta,edits=log,elapsed=time.monotonic()-t)
+    if program is not None:evidence['program']=program
+    print(json.dumps(evidence))
 if __name__=='__main__':export(sys.argv[1])
