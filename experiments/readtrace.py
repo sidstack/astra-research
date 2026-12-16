@@ -22,8 +22,8 @@ def decode(path):
             dtype=k//100
             if dtype==3:x=bf(blob)
             else:x=np.frombuffer(blob,{1:'<f4',2:'<f2',8:'i1'}[dtype])
-        elif k==40:x=np.frombuffer(blob,'i1')
-        elif k in (41,43):x=np.frombuffer(blob,'<f4')
+        elif k in (40,60):x=np.frombuffer(blob,'i1')
+        elif k in (41,43,61):x=np.frombuffer(blob,'<f4')
         else:x=bf(blob)
         out[k,layer]=x.reshape(m,d)
     return header,out

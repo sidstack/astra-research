@@ -21,7 +21,7 @@ def segmentation(d,i):
 
 def factors(d,h,chunk,scheme,eps):
     rec,c,v,x,z,w,p=scan(d,h,chunk,scheme,eps)
-    wave=z*sigmoid(z)
+    wave=sigmoid(z)
     inv=(np.mean(x*x,axis=1,keepdims=True)+eps)**-.5
     assert np.allclose(p,x*inv*w*wave,atol=1e-5)
     return dict(W=w,scale=inv,wave=wave,p=p,activation=get(d,h).reshape(32,128),weight=c,value=v,
