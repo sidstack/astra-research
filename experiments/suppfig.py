@@ -44,7 +44,7 @@ def draw():
             v=[a[k] for k in cols]
             bars=ax.bar(np.arange(len(cols))+.16*(j-2),v,width=.155,color=COL[j],label=LABEL[j])
             ax.bar_label(bars,fontsize=8,padding=2)
-        ax.set(xticks=range(len(cols)),xticklabels=labels,ylim=(0,total+1.5),title=ttl)
+        ax.set(xticks=range(len(cols)),xticklabels=labels,ylim=(0,total+3.5),title=ttl)
         ax.axhline(total,lw=.6,color='white',alpha=.4)
     bars(axes[0,0],orig,['success','saved','premature'],['Complete','Persisted','False done'],24,'Original six-action desktop   ·   /24')
     bars(axes[0,1],scores,['next','status','invalid'],['Next action','State class','Invalid action'],48,'New development layouts   ·   /48')
@@ -75,7 +75,7 @@ def draw():
     publish('supplemental-gates',f,dict(source=sha(source.read_bytes()),order=['pi']+list(NAMES),desktop=orig,replica=scores,states=states,
        guard=[t['guard'] for t in arms],flags=[t['flags'] for t in arms],changes=[t['changes'] for t in arms],secondary=d['secondary']))
     for lab,t,s in zip(LABEL,states,scores):print(lab,s,'fixed',t['constant'],t['selection'],t['saved'])
-    fig,axs=plt.subplots(2,5,figsize=(16,8.5),height_ratios=[3,5],layout='constrained')
+    fig,axs=plt.subplots(2,5,figsize=(16,9),height_ratios=[3,5])
     for j,u in enumerate(states):
         a=axs[0,j];cm=np.asarray(u['confusion'])
         a.imshow(cm,cmap='Blues',vmin=0,vmax=max(8,max(max(y) for t in states for y in t['confusion'])))
@@ -90,11 +90,12 @@ def draw():
                 M[ix,k]=(r^k) if r>=0 else 4
         ax.imshow(M,cmap=ListedColormap(['#5ac6ac','#e09b51','#be92da','#fb7788','#52617f']),vmin=0,vmax=4,aspect='auto')
         ax.set(xticks=range(4),xticklabels=labels,yticks=range(12),yticklabels=list(range(0,12,2))+list(range(1,12,2)) if j==0 else [],
-           title='Selection %d/%d   ·   Saved %d/%d'%(u['selection'].get('forward',0),24,u['saved'].get('forward',0),24))
+           title='Choice %d/%d   ·   Save %d/%d'%(u['selection'].get('forward',0),24,u['saved'].get('forward',0),24))
         ax.axhline(5.5,color='white',lw=1.5);ax.tick_params(axis='x',rotation=30,labelsize=8)
         ax.set_xticks(np.arange(.5,4,1),minor=True);ax.set_yticks(np.arange(.5,12,1),minor=True);ax.grid(which='minor',color='#172637',lw=1.5)
         if not j:ax.set_ylabel('Stamp above line   ·   Studio below')
-    axs[1,2].legend(handles=[Patch(color=c,label=k) for c,k in zip(['#5ac6ac','#e09b51','#be92da','#fb7788','#52617f'],['Both right','Save error','Selection error','Both wrong','Invalid'])],loc='upper center',ncols=5,bbox_to_anchor=(.5,-.23),fontsize=9)
+    fig.subplots_adjust(top=.90,left=.065,right=.985,hspace=.47,bottom=.14,wspace=.22)
+    fig.legend(handles=[Patch(color=c,label=k) for c,k in zip(['#5ac6ac','#e09b51','#be92da','#fb7788','#52617f'],['Both right','Save error','Selection error','Both wrong','Invalid'])],loc='lower center',ncols=5,bbox_to_anchor=(.5,.01),fontsize=9)
     fig.suptitle('Decoded state by true state   ·   P pending, S saved     /     Lower panels count correctly directed flips at fixed other factor')
     publish('state-errors',fig,dict(states=states,labels=LABEL,legend=labels,source=sha(source.read_bytes())))
 
