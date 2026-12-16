@@ -47,6 +47,18 @@ class AttentionTests(unittest.TestCase):
         z=np.ones_like(k)
         a,_=factorize(q[:,0],z,v[:,:,0])
         np.testing.assert_allclose(a,0,atol=1e-12)
+    def test_walsh_circuit(self):
+        from .comparator import select,G,U,E
+        # A single product arises only through query vs value selection.
+        q=G[:,None,None];k=np.tile([[[1.],[-1.]]],(4,1,1))
+        v=k*U[:,None,None]
+        p,r=select(q,k,v,E[:,None]*np.tanh(1),np.ones((1,2)))
+        expected=np.zeros((1,9));expected[0,6]=2*np.tanh(1)
+        np.testing.assert_allclose(p,expected,atol=1.e-12)
+        # A same-token K by V comparison also generates the product.
+        p,_=select(np.ones_like(q),k*G[:,None,None],v,E[:,None]*np.tanh(1),np.ones((1,2)))
+        expected[0,4]=expected[0,6];expected[0,6]=0
+        np.testing.assert_allclose(p,expected,atol=1.e-12)
     def test_exact_reference(self):
         self.assertAlmostEqual(maxflip(np.ones((2,3,12)))[0,0],2/4096)
         self.assertTrue(np.all(maxflip(np.zeros((1,12)))==1))
