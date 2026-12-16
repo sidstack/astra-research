@@ -48,7 +48,12 @@ cmp "work/audit/$dep.yaml" "$out/source.yaml"
 sed -E "s|^    model: /models/.*|    model: $path|;s/0.0.0.0/127.0.0.1/;s/port: 18103/port: 18105/" "$out/source.yaml" > "$out/engine.yaml"
 grep -q 'host: 127.0.0.1, port: 18105' "$out/engine.yaml"
 grep -qF "model: $path" "$out/engine.yaml"
-editor sh -ec 'cat > engine.yaml' < "$out/engine.yaml"
+if [[ ${INSTRUMENT:-off} == trace ]];then
+    [[ $arm == pi || $arm == base ]]
+    sed -i 's|port: 18105}|port: 18105, radiance-home: "/tmp/study:/opt/radiance/share/radiance"}|' "$out/engine.yaml"
+    editor sh -ec 'sha256sum study/architectures/*.so study/kernels/*.so study/staging.so' > "$out/plugins"
+fi
+editor sh -ec 'cat > engine.yaml'  < "$out/engine.yaml"
 model=$(awk '/^  qwen4/{sub(/:$/,"",$1); print $1}' "$out/engine.yaml")
 [[ "$model" =~ ^qwen4-[a-z0-9-]+$ ]]
 binary=$(serve 'sha256sum /opt/radiance/bin/radiance'|cut -d' ' -f1)

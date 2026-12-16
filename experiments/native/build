@@ -1,0 +1,18 @@
+#!/bin/bash
+set -euo pipefail
+d=$PWD/work/build
+export LD_LIBRARY_PATH=$d/usr/lib/x86_64-linux-gnu
+cc="$d/usr/bin/x86_64-linux-gnu-gcc-15"
+flags=(-fPIC -std=gnu11 -O2 -Iwork/sdk/radiance -I"$d" -fno-stack-protector -shared -Wall)
+mkdir -p "$d/study"/{architectures,kernels}
+seq 0 639 |sed 's/.*/ENTRY(&)/' > "$d/indices.h"
+"$cc" "${flags[@]}" experiments/native/trace.c -Wl,-soname,/tmp/study/staging.so -o "$d/study/staging.so"
+for path in architectures/qwen4exp_fp8.so kernels/libr4d.so kernels/libgeneric.so;do
+  extra=()
+  if [[ $path == architectures/* ]];then extra=(-DARCH);fi
+  stock=/opt/radiance/share/radiance/$path
+  # Record an ordinary DT_NEEDED dependency on the installed ABI library without copying its code.
+  "$cc" "${flags[@]}" -Wl,-soname,"$stock" -x c /dev/null -o "$d/needed.so"
+  "$cc" "${flags[@]}" "${extra[@]}" -DSTOCK="\"$stock\"" experiments/native/adapter.c -Wl,--no-as-needed "$d/needed.so" "$d/study/staging.so" -o "$d/study/$path"
+done
+(cd "$d"; sha256sum study/*/*.so study/staging.so; tar cf study.tar study)
