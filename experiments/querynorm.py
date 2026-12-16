@@ -10,7 +10,7 @@ def verify(run,geo):
         ans,x,d=load(run,path.parent.name)
         for j,(_,wadd,eps,rot) in enumerate(a):
             assert int(rot)==rot and 0<=rot<256 and 0<=eps<=1.e-4 and wadd in [0,1]
-            t=d[34,j].reshape(16,2,256)[:,0,:]
+            t=d[34,j].reshape(16,2,256)[:,0,:] if (34,j) in d else np.stack([d[100+k,j].ravel() for k in range(16)])
             q=d[32 if rot else 35,j].reshape(16,256)
             norm=t/np.sqrt(np.mean(t**2,axis=1,keepdims=True)+np.float32(eps))
             def difference(shift):

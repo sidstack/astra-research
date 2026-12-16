@@ -83,7 +83,7 @@ def export(name):
             if mode=='swap':
                 new=b.read(off,n)
                 assert raw!=new
-                stats={'source':'base'}
+                stats={'donor':'base'}
             else:
                 assert dtype==3 and enc==1 and n==math.prod(shape)*2
                 method={'blk.31.attn_q_norm.weight':'query','v.patch.weight':'patch','v.pos.weight':'pos','v.merger.fc1.weight':'merge','v.merger.fc2.weight':'gain','v.merger.fc2.bias':'gain'}[k]

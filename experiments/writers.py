@@ -13,14 +13,14 @@ def fp8lut():
     v=np.where(j<128,vals,-vals)
     v[[127,255]]=np.nan
     return v.astype('f4')
-def loadweights():
+def loadweights(source='writer'):
     digests={}
     with (WORK/'audit/tensors.jsonl').open() as f:
         for line in f:
             t=json.loads(line)
             if isinstance(t[0],str):digests[t[0]]=t[6]
     out={}
-    with (WORK/'audit/writer.bin').open('rb') as f:
+    with (WORK/'audit'/(source+'.bin')).open('rb') as f:
         while hdr:=f.readline():
             key,n,shape,enc,dtype,signature,layout,planes=json.loads(hdr)
             blob=f.read(n)

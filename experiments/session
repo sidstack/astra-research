@@ -49,7 +49,7 @@ sed -E "s|^    model: /models/.*|    model: $path|;s/0.0.0.0/127.0.0.1/;s/port: 
 grep -q 'host: 127.0.0.1, port: 18105' "$out/engine.yaml"
 grep -qF "model: $path" "$out/engine.yaml"
 if [[ ${INSTRUMENT:-off} == trace ]];then
-    [[ $arm == pi || $arm == base ]]
+    [[ $arm == pi || $arm == base || $arm == query_high || $arm == query_low ]]
     sed -i 's|port: 18105}|port: 18105, radiance-home: "/tmp/study:/opt/radiance/share/radiance"}|' "$out/engine.yaml"
     editor sh -ec 'sha256sum study/architectures/*.so study/kernels/*.so study/staging.so' > "$out/plugins"
 fi

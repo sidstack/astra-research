@@ -43,6 +43,22 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
     int vision=t.encoder&&!strcmp(op,"layernorm");
     int read=!t.encoder&&(!strcmp(op,"hc_read")||!strcmp(op,"hc_write_read"));
     int h=t.hi,v=t.vi;
+    int audit=!t.encoder&&(t.mode==12||t.mode==13||t.mode==6);
+    if(audit&&!strcmp(op,"hc_write")&&a->n_t>=3&&fits(a->t,t.n,2048)){
+        if(t.mode==13&&t.patch_layer==h)substitute(a->t[0].data,t.n,2048,s);
+        take(26,h,t.n-1,1,2048,2,a->t[0].data,s);
+        if(fits(a->t+1,t.n,4))take(27,h,t.n-1,1,4,2,a->t[1].data,s);
+        if(a->t[1].dtype==RAD_F32 && rad_tensor_is_contiguous(a->t+1)&&rad_tensor_numel(a->t+1)==4*t.n)
+            take(43,h,t.n-1,1,4,4,a->t[1].data,s);
+    }
+    int outproj=audit&&!strcmp(op,"gemm_nt_q")&&a->n_t>=5&&h>=45&&(h%2==1)&&
+        fits(a->t+4,t.n,2048)&&rad_tensor_numel(a->t)==t.n*4096&&
+        a->t[0].dtype==RAD_I8&&a->t[1].dtype==RAD_F32&&rad_tensor_numel(a->t+1)==t.n*32&&
+        rad_tensor_is_contiguous(a->t)&&rad_tensor_is_contiguous(a->t+1);
+    if(outproj){
+        take(40,h,t.n-1,1,4096,1,a->t[0].data,s);
+        take(41,h,t.n-1,1,32,4,a->t[1].data,s);
+    }
     if(vision){
         t.vi++;
         if(!fits(a->t,t.n,1152))t.bad++;
@@ -54,7 +70,8 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
     }
     if(read){
         t.hi++;
-        if((t.mode==9||t.mode==11)&&h>0&&!strcmp(op,"hc_write_read")){
+        if((audit||t.mode==9||t.mode==11)&&h>0&&!strcmp(op,"hc_write_read")){
+            if(t.mode==13&&t.patch_layer==h&&fits(a->t+5,t.n,2048))substitute(a->t[5].data,t.n,2048,s);
             if(fits(a->t+5,t.n,2048))take(26,h,t.n-1,1,2048,2,a->t[5].data,s);
             if(a->n_t>=12&&fits(a->t+11,t.n,4))take(27,h,t.n-1,1,4,2,a->t[11].data,s);
         }
@@ -67,9 +84,9 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
     }
     int att=!t.encoder&&(!strcmp(op,"attn_paged")||!strcmp(op,"attn_paged_gate_had_quant"));
     int ki=t.kv,ai=t.att;
-    long long width=0,m=0;
+    long long width=0;
     int separate=!t.encoder&&t.mode==9&&!strcmp(op,"rmsnorm")&&
-        rad_args_geti(a,"n",&width)&&width==256&&rad_args_geti(a,"M",&m)&&m==16*t.n;
+        rad_args_geti(a,"n",&width)&&width==256&&a->n_t>=3&&fits(a->t+2,t.n,4096);
     if(separate||(!t.encoder&&t.mode==9&&!strcmp(op,"qk_norm_rope_gate"))){
         int j=t.n_qg++;
         int strided=separate&&a->n_t>=3&&a->t[0].rank>=2&&a->t[0].dtype==RAD_BF16&&
@@ -77,7 +94,10 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
               rad_tensor_numel(a->t)==4096*t.n&&fits(a->t+2,t.n,4096);
         if(j>=10||!(strided||fits(a->t,t.n,8192)))t.bad++;
         else{
-            take(34,j,t.n-1,1,8192,2,a->t[0].data,s);
+            if(strided){
+                for(int head=0;head<16;head++)
+                    take(100+head,j,((t.n-1)*16+head)*2,1,256,2,a->t[0].data,s);
+            }else take(34,j,t.n-1,1,8192,2,a->t[0].data,s);
             t.wadd[j]=t.eps[j]=-111.;t.rot[j]=separate?0:-1;
             for(int u=0;u<a->n_p;u++){
                 const RadParam *p=a->p+u;
@@ -103,6 +123,7 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
         t.att++;
     }
     int result=fn(a,s);
+    if(outproj)take(42,h,t.n-1,1,2048,2,a->t[4].data,s);
     if(separate&&fits(a->t+2,t.n,4096))take(35,t.n_qg-1,t.n-1,1,4096,2,a->t[2].data,s);
     if(att&&(t.mode==7||t.mode==9||t.mode==11)&&a->n_t>=8&&fits(a->t+7,t.n,4096)){
         take(33,ai,t.n-1,1,4096,2,a->t[7].data,s);
@@ -122,7 +143,7 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
                 take(22,h,0,t.n,2048,2,a->t[5].data,s);
         }else t.bad++;
         if(fits(a->t,t.n,8192)){
-            if(t.mode==9||t.mode==11)take(25,h,t.n-1,1,8192,2,a->t[0].data,s);
+            if(audit||t.mode==9||t.mode==11)take(25,h,t.n-1,1,8192,2,a->t[0].data,s);
             if(t.mode==2&&h==t.patch_layer)take(24,h,0,t.n,8192,2,a->t[0].data,s);
         }else t.bad++;
     }
@@ -147,8 +168,8 @@ void capture_step(RadCtx*c,const RadBatch*b,void(*fn)(RadCtx*,const RadBatch*)){
     t.n_qg=t.nrec=t.used=t.bad=t.vi=t.hi=t.att=t.kv=t.patched=0;
     t.patch_layer=l;t.patch_row=r;t.patch_count=n;
     RadStream s=rad_stream(c);
-    if((mode==4&&!b->enc)||(mode==5&&b->enc)||((mode==6||mode==8||mode==10)&&!b->enc)){
-        if(!donor(mode==4?2048:mode==5?1152:(mode==8||mode==10)?4096:8192)){t.bad++;t.mode=1;}
+    if((mode==4&&!b->enc)||(mode==5&&b->enc)||((mode==6||mode==8||mode==10||mode==13)&&!b->enc)){
+        if(!donor((mode==4||mode==13)?2048:mode==5?1152:(mode==8||mode==10)?4096:8192)){t.bad++;t.mode=1;}
     }
     if(b->enc){take(1,-1,0,4,t.n,4,b->enc_coord,s);
         if(mode==2)take(9,-1,0,t.n,1536,2,b->enc_pixels,s);
