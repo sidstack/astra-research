@@ -1,0 +1,32 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+run="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
+[[ $(findmnt -T "$run" -n -o FSTYPE) == tmpfs ]]
+cd "$run"
+if mountpoint -q "$run/astra-lab"; then
+  findmnt -T "$run/astra-lab" -n -o SOURCE,FSTYPE
+  exit
+fi
+mkdir -p astra-lab astra-link
+test -z "$(ls -A astra-lab)"
+cd astra-link
+export TMPDIR="$PWD" PYTHONDONTWRITEBYTECODE=1
+if ! command -v sshfs >/dev/null && [[ ! -x usr/bin/sshfs ]]; then
+python3 -B - <<'PY'
+import subprocess,urllib.request,hashlib,pathlib
+s=subprocess.check_output(['apt-cache','show','--no-all-versions','sshfs'],text=True)
+d=dict(line.split(': ',1) for line in s.splitlines() if ': ' in line and not line.startswith(' '))
+data=urllib.request.urlopen('https://archive.ubuntu.com/ubuntu/'+d['Filename'],timeout=25).read()
+if hashlib.sha256(data).hexdigest()!=d['SHA256']: raise ValueError('package mismatch')
+pathlib.Path('sshfs.deb').write_bytes(data)
+subprocess.run(['dpkg-deb','-x','sshfs.deb','.'],check=True)
+PY
+fi
+tailscale status --json |python3 -B -c 'import sys,json;print("\n".join("100.79.89.100 "+key for p in json.load(sys.stdin)["Peer"].values() if p["HostName"]=="atlas" and "100.79.89.100" in p["TailscaleIPs"] for key in p["sshHostKeys"]))' > known_hosts
+grep -q '^100.79.89.100 ' known_hosts
+binary=$(command -v sshfs || echo "$PWD/usr/bin/sshfs")
+systemd-run --user --collect --unit=astra-lab-link "$binary" -f -o "reconnect,ServerAliveInterval=15,ServerAliveCountMax=3,StrictHostKeyChecking=yes,UserKnownHostsFile=$PWD/known_hosts,BatchMode=yes,UpdateHostKeys=no,dir_cache=no,cache=no" siddu@100.79.89.100:/home/siddu/Projects/astra-lab "$run/astra-lab"
+for i in {1..30}; do mountpoint -q "$run/astra-lab" && break; sleep 0.2; done
+mountpoint -q "$run/astra-lab" || { journalctl --user -u astra-lab-link -n 6 --no-pager;exit 1; }
+findmnt -T "$run/astra-lab" -n -o SOURCE,FSTYPE

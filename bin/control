@@ -1,0 +1,6 @@
+#!/bin/bash
+# Source from bash on NAB6 before other tools. No secret is loaded.
+if ! mountpoint -q /run/user/"$(id -u)"/astra-lab; then echo 'Atlas is not mounted';return 1; fi
+export TMPDIR="/run/user/$(id -u)/astra-link" PYTHONDONTWRITEBYTECODE=1
+export XDG_CACHE_HOME="$TMPDIR/cache" MPLCONFIGDIR="$TMPDIR/mpl" GIT_OPTIONAL_LOCKS=0
+umask 077

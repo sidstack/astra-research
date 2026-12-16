@@ -1,0 +1,9 @@
+Start an independent six-hour research session in this directory. Read AGENTS.md, README.md and docs/GPU.md. Work autonomously, starting with a clean baseline. Use only this study's evidence. Do not retrieve related sessions, memory, reports, predictions or experimental code from elsewhere.
+
+Investigate transferable computer use in Qwen4/Pi. Study perception, spatial reasoning, mental simulation, 3D understanding, object permanence, visual abstraction and self-verification. Form your own hypotheses. Invent visual instruments in Python, inspect the figures yourself and check any patterns numerically and causally. Research public papers and source code as needed.
+
+Use forward passes and gradient-free weight-space programming. Compare the base and deployed Pi checkpoints where informative. Separate runtime observations, harness problems and actual persistent edits. Preserve all originals. Prefer reversible changes, tested in the served format. Have Qwen perform the evaluated work. Protect coding, reasoning, language, grounding and tool use.
+
+Before searching, freeze splits, controls, budgets and go/no-go criteria. Establish transfer with genuinely unseen applications, layouts, workflows and scenes. Keep the final evaluation blind. Measure regressions and failures as carefully as improvements. Finish with reproducible evidence, a decision, limitations and rollback instructions. An honest negative result is valid.
+
+Use Atlas for all storage and compute, with NAB6 only as the control and inference gateway. If cluster access is needed, request Pocket ID with the applicable scope and duration and continue independent work while waiting. Stop by six hours, earlier if all justified routes are exhausted or there is a real blocker. Reserve time for cleanup. Restore and verify the starting serving profile before finishing.

@@ -1,0 +1,65 @@
+#!/bin/bash
+# Run inside a dedicated operator shell only for an approved idle interruption.
+set -euo pipefail
+umask 077
+cd "$(dirname "$0")/.."
+source bin/control
+[[ ${1:-} == --approved-idle-window && ${2:-} =~ ^[1-9][0-9]?$ ]] || { echo 'usage: bin/exclusive --approved-idle-window MINUTES' >&2;exit 2; }
+minutes=$2
+((minutes>=5 && minutes<=90))
+[[ ${KUBECONFIG:-} == /run/user/*/dev-*/task.kubeconfig ]]
+bin/cluster check
+k(){ bin/cluster k "$@"; }
+# Check credential lifetime without printing the bearer or requesting any other grant.
+python3 -B - "$minutes" <<'PY'
+import os,json,time,sys,base64
+t=json.load(open(os.environ['KUBECONFIG']))['users'][0]['user']['token'].split('.')[1]
+exp=json.loads(base64.urlsafe_b64decode(t+'='*(-len(t)%4)))['exp']
+if exp-time.time()<60*(int(sys.argv[1])+15):raise SystemExit('shorten reservation or obtain a new grant')
+PY
+expected="qwen4-35b-a3b-iq4r-pi-radiance-mtp-512k"
+ready(){ bin/lab status | python3 -B -c 'import json,sys;sys.exit(0 if json.load(sys.stdin)==[[sys.argv[1],"ready"]] else 1)' "$expected"; }
+ready
+k get deploy -o json |python3 -B -c 'import json,sys;assert {d["metadata"]["name"]:d["spec"]["replicas"] for d in json.load(sys.stdin)["items"] if d["spec"]["replicas"]}=={"llama-router":1,"qwen4radpi512":1}'
+pod="lab-$(python3 -B -c 'import secrets;print(secrets.token_hex(6))')"
+mkdir -p "work/$pod"
+file="work/$pod/pod.json"
+python3 -B tools/pod.py gpu "$pod" "$((minutes*60+240))" > "$file"
+k create --dry-run=server -f "$file" -o name
+for i in 1 2; do
+  test -z "$(ss -Hnt state established '( sport = :8098 )')"
+  k exec deploy/qwen4radpi512 -- curl -fsS http://127.0.0.1:18105/metrics | awk '/^vllm:num_requests_(running|waiting)\{/{n++;busy+=$NF}END{exit(n!=2 || busy!=0)}'
+  sleep 3
+done
+echo "Session: $pod. Leave this shell alive. Type release to restore."
+attempt=0
+restore(){
+    trap - EXIT INT TERM HUP
+    set +e
+    if [[ -n ${forward:-} ]]; then kill "$forward" 2>/dev/null;wait "$forward" 2>/dev/null;fi
+    if ((attempt)); then
+        k delete pod "$pod" --ignore-not-found --wait=true --timeout=110s || { echo "CHECK NOW: release $pod and restore router manually" >&2;exit 1; }
+    fi
+    k scale deploy/llama-router --replicas=1 || { echo 'Router restoration failed' >&2;exit 1; }
+    k rollout status deploy/llama-router --timeout=150s || exit 1
+    for _ in {1..60}; do if ready 2>/dev/null; then echo 'Pi ready';return 0;fi; sleep 3;done
+    echo 'Verify router manually now' >&2;exit 1
+}
+trap restore EXIT
+trap 'exit 1' INT TERM HUP
+k scale deployment/llama-router --current-replicas=1 --replicas=0
+k rollout status deploy/llama-router --timeout=150s
+active(){ k get pods --field-selector='status.phase!=Succeeded,status.phase!=Failed' -o name; }
+for i in {1..90};do live=$(active);[[ -z "$live" ]] && break;sleep 1;done
+live=$(active);test -z "$live"
+k get deploy -o json |python3 -B -c 'import json,sys;assert all(d["spec"]["replicas"]==0 for d in json.load(sys.stdin)["items"])'
+attempt=1
+k create -f "$file"
+k wait --for=condition=Ready "pod/$pod" --timeout=120s
+# Replace the wrapper with the actual client so that the handback kills only this port forward.
+"$HOME/.local/bin/kubectl" --cache-dir="$TMPDIR/kube-cache" --kubeconfig="$KUBECONFIG" -n dev-gpu port-forward "pod/$pod" 28105:18105 --address 127.0.0.1 > "work/$pod/forward.log" 2>&1 &
+forward=$!
+sleep 2; kill -0 "$forward"
+echo "Pod ready: $pod. Engine still needs launching. Deadline $minutes minutes."
+read -r -t "$((minutes*60))" cmd || exit 1
+[[ "$cmd" == release ]]

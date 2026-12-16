@@ -1,0 +1,17 @@
+work/
+.env*
+__pycache__/
+*.pyc
+*.kubeconfig
+*.pem
+*.key
+*.rad
+*.gguf
+*.safetensors
+*.npz
+*.npy
+*.log
+*.bin
+.cache/
+.venv/
+secrets/

@@ -1,0 +1,58 @@
+#!/bin/bash
+# Invoke only after the exclusive GPU pod is running and its images have been audited.
+set -euo pipefail
+umask 077
+cd "$(dirname "$0")/.."
+source bin/control
+pod=${1:?lab pod name}
+[[ "$pod" =~ ^lab-[a-f0-9]{12}$ && -f work/$pod/pod.json ]]
+mode=${2:?pi, base, copy or stop}
+k(){ bin/cluster k "$@"; }
+serve(){ k exec "$pod" -c serve -- "$@"; }
+if [[ $mode == stop ]]; then
+    serve sh -ec 'test -f /tmp/engine.pid || exit 0
+      p=$(cat /tmp/engine.pid)
+      if kill -0 "$p" 2>/dev/null; then
+        grep -q radiance "/proc/$p/comm"
+        kill -TERM "$p"
+        for i in $(seq 1 60);do
+          if ! kill -0 "$p" 2>/dev/null || grep -q "^State:.*Z" "/proc/$p/status";then break;fi
+          sleep 1
+        done
+        if kill -0 "$p" 2>/dev/null;then grep -q "^State:.*Z" "/proc/$p/status";fi
+      fi
+      rm /tmp/engine.pid'
+    exit
+fi
+case "$mode" in
+ pi) dep=qwen4radpi512; prefix=/pi;;
+ base) dep=qwen4rad512; prefix=/base;;
+ copy) dep=qwen4radpi512; prefix=/tmp;;
+ *) exit 2;;
+esac
+serve sh -ec 'test ! -e /tmp/engine.pid'
+path=$(serve sh -ec 'set -- "$1"/*.rad; test "$#" -eq 1 && test -f "$1"; echo "$1"' sh "$prefix")
+[[ $path =~ ^/(base|pi|tmp)/[A-Za-z0-9_.-]+\.rad$ ]]
+serve test -f "$path"
+if [[ $mode == copy ]];then [[ $path == /tmp/candidate.rad ]];fi
+log="work/$pod/$mode-$(date +%s)"
+k get configmap llama-config -o "go-template={{index .data \"$dep.yaml\"}}" > "$log.source.yaml"
+python3 -B - "$log.source.yaml" "$path" > "$log.yaml" <<'PY'
+import sys,re,pathlib
+s=pathlib.Path(sys.argv[1]).read_text()
+if len(re.findall(r'(?m)^\s+model:\s*/models/[^\n]+',s))!=1 or '18105' not in s:raise SystemExit('inspect live format and port')
+s=re.sub(r'(?m)^(\s+model:)\s*/models/[^\n]+',lambda m:m[1]+' '+sys.argv[2],s)
+print(s.replace('0.0.0.0','127.0.0.1'))
+PY
+k exec -i "$pod" -c serve -- sh -ec 'cat > /tmp/engine.yaml' < "$log.yaml"
+serve sha256sum /opt/radiance/bin/radiance "$path" |tee "$log.sha256"
+serve sh -ec 'setsid /opt/radiance/bin/radiance --config /tmp/engine.yaml >/tmp/engine.log 2>&1 </dev/null & echo $! >/tmp/engine.pid'
+for _ in {1..100};do
+    if curl -qfsS --max-time 3 http://127.0.0.1:28105/health >/dev/null 2>&1;then
+        serve cat /tmp/engine.log > "$log.startup"
+        echo "Check served model ID and complete a smoke request before evaluation."
+        exit 0
+    fi
+    sleep 2
+done
+serve tail -n 30 /tmp/engine.log;exit 1

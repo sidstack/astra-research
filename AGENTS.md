@@ -1,0 +1,9 @@
+# Independent study
+
+Read PROMPT.md, README.md and docs/GPU.md. Work only within this project, the dedicated Atlas environment, the specified operations interfaces and public research sources. This is a fresh session. Do not search parent directories, chat history, memories, other workspaces, old experiment folders, other agents, model answers or cached research for suggestions or results. Do not import benchmark or artifact history. If accidentally exposed, record what was seen and move those cases to development.
+
+This folder is a mount of a standalone repository on Atlas. On the Paseo control host begin with `source bin/control` in each Bash shell. Write files under this project. Use `bin/atlas` for Python, venv, tools, rendering, storage and heavy work. Do not clone, download, cache or build on NAB6 drives. No credentials in the project. No external transfer of images, prompts, model data, traces or results. Do not publish or push. Access approvals and GPU handback are specified in docs/GPU.md.
+
+Read-only host exceptions are the authenticated router via the supplied client, trusted Atlas SSH metadata, the temporary task credential, kubectl, the development access broker, ~/homelab/docs/worker-access.md and ~/homelab/dev/gpu/README.md for operational rules. Use isolated scratch copies for experiments. Never edit production configuration or checkpoints. No unrestricted cluster context. Do not treat this project as an access-control sandbox.
+
+This study has no inherited hypothesis, selected intervention, preferred layer, score target or assumed model weakness. Keep visual and numerical evidence together. Save your protocol and keep the evaluator independent of your proposed edit. Do not send a final-test task's answers, scene metadata or scoring rules to the actor. Honor explicit subsequent user instructions.

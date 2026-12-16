@@ -1,0 +1,37 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+[[ $(hostname -s) == siddu-NAB6 ]] || { echo 'Use the NAB6 control shell.' >&2; exit 2; }
+run=/run/user/$(id -u)
+export TMPDIR="$run/astra-link" PYTHONDONTWRITEBYTECODE=1
+case "${1:-}" in
+  request)
+    [[ $# == 3 && $2 =~ ^([1-9]|1[0-2])$ && -n $3 ]] || { echo 'bin/cluster request HOURS "specific reason"' >&2;exit 2; }
+    exec "$HOME/homelab/bin/dev-access.py" use dev-gpu --agent "Astra Lab" --hours "$2" --reason "$3";;
+  check|inventory|k|close) ;;
+  *) echo 'bin/cluster {request,check,inventory,k,close}'; exit 2;;
+esac
+cfg=${KUBECONFIG:?Set the returned process-local KUBECONFIG first}
+[[ "$cfg" == "$run"/dev-*/task.kubeconfig && "$cfg" == "$(realpath "$cfg")" && -O "$cfg" && $(stat -c %a "$cfg") == 600 && $(dirname "$(dirname "$cfg")") == "$run" ]] || { echo 'Expected private temporary broker file' >&2;exit 2; }
+kc(){ "$HOME/.local/bin/kubectl" --cache-dir="$TMPDIR/kube-cache" --kubeconfig="$cfg" "$@"; }
+[[ $(kc config view --minify -o jsonpath='{..namespace}') == dev-gpu ]]
+check(){
+    local expected=$1 answer code=0; shift
+    answer=$(kc auth can-i "$@") || code=$?
+    [[ "$answer" == "$expected" && ( "$code" == 0 || ( "$expected" == no && "$code" == 1 ) ) ]] || { echo "Unexpected RBAC for $*" >&2;exit 1; }
+    echo "$answer  $*"
+}
+case "$1" in
+  check)
+    check yes create deployments.apps
+    check yes create pods/exec
+    check yes get secrets
+    check no get secrets -n immich
+    check no create pods -n flux-system
+    check no get secrets -n system-upgrade
+    check no create roles.rbac.authorization.k8s.io
+    check no patch resourcequotas;;
+  inventory) kc -n dev-gpu get deployments,pods,svc,pvc; kc -n dev-gpu get lease gpu -o 'custom-columns=NAME:.metadata.name,HOLDER:.spec.holderIdentity';;
+  k) shift; kc -n dev-gpu "$@";;
+  close) rm -- "$cfg"; rmdir -- "$(dirname "$cfg")"; echo 'Local credential removed. Unset KUBECONFIG in this shell.';;
+esac

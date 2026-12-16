@@ -1,0 +1,17 @@
+#!/bin/bash
+# Run a command with the lab interpreter and private Atlas storage.
+set -euo pipefail
+umask 077
+[[ $# -gt 0 ]] || { echo 'usage: bin/atlas python -B script.py' >&2; exit 2; }
+if [[ $(hostname -s) == atlas ]]; then
+    cd "$HOME/Projects/astra-lab"
+    export LAB_STATE="$HOME/.local/share/astra-lab"
+    export PATH="$LAB_STATE/env/bin:$LAB_STATE:$PATH" PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
+    export TMPDIR="$LAB_STATE/tmp" XDG_CACHE_HOME="$LAB_STATE/cache" MPLCONFIGDIR="$LAB_STATE/mpl" UV_CACHE_DIR="$LAB_STATE/cache/uv" OPENBLAS_NUM_THREADS=1 MPLBACKEND=Agg
+    mkdir -p "$TMPDIR" "$XDG_CACHE_HOME" "$MPLCONFIGDIR"
+    exec "$@"
+fi
+runtime="/run/user/$(id -u)"
+test -s "$runtime/astra-link/known_hosts"
+cmd=$(python3 -B -c 'import shlex,sys;print(shlex.join(sys.argv[1:]))' "$@")
+exec ssh -T -o StrictHostKeyChecking=yes -o BatchMode=yes -o UpdateHostKeys=no -o "UserKnownHostsFile=$runtime/astra-link/known_hosts" siddu@100.79.89.100 "cd /home/siddu/Projects/astra-lab && exec bin/atlas $cmd"

@@ -1,0 +1,13 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+cd "$(dirname "$0")/.."
+if [[ $(hostname -s) != atlas ]]; then
+    [[ $(findmnt -T "$PWD" -n -o SOURCE) == siddu@100.79.89.100:/home/siddu/Projects/astra-lab ]]
+    export TMPDIR="/run/user/$(id -u)/astra-link" PYTHONDONTWRITEBYTECODE=1
+fi
+case "${1:-help}" in
+  status|run|grade|compare) exec python3 -B tools/runner.py "$@";;
+  generate|draw|test|viz) exec bin/atlas python -B -m tools.studio "$@";;
+  *) echo 'bin/lab {status,generate,run,grade,compare,draw,viz,test} --help';;
+esac
