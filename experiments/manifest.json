@@ -1,0 +1,1021 @@
+{
+  "version": 1,
+  "source_scope": "Tracked study files except this manifest",
+  "hash": "SHA-256",
+  "source": {
+    ".gitignore": {
+      "sha256": "3c1516d47e996edb78c60f7ab3439b52869577eb89e992bf6f828dcad1b21ed4",
+      "executable": false
+    },
+    "AGENTS.md": {
+      "sha256": "cac09a549c6a444559b8bdb2190a8ffc168000e2d3a9e5068e49582bcef83889",
+      "executable": false
+    },
+    "PROMPT.md": {
+      "sha256": "0b134791be8c2075b2f486c8f5e839352641a29a8eb411ba34b24fabb3c67363",
+      "executable": false
+    },
+    "README.md": {
+      "sha256": "6b8815d78c186470cb243779b3284eb66cfef8eccaca88e088342bd38e206079",
+      "executable": false
+    },
+    "REPORT.md": {
+      "sha256": "7353d96f8ea0e3d48cf8866ed347fe8c07bfb2323d891659ee33fb8f7a50d49f",
+      "executable": false
+    },
+    "REPRODUCE.md": {
+      "sha256": "2417274ead73d4a4d5287c0cc004a0e890a5d232a98d844bb4ffcf337ff4dafc",
+      "executable": false
+    },
+    "bin/atlas": {
+      "sha256": "cf48a68a9afa74d3f4868d482a4147523a5d5a79e0bab25cb68b7512856754bd",
+      "executable": true
+    },
+    "bin/cluster": {
+      "sha256": "dd77a9347668a23a57dd6b7503c4d2526a8f49ac378db7c0cae6474908dd7f05",
+      "executable": true
+    },
+    "bin/control": {
+      "sha256": "483bb4c318a8a001491e76764402ed7f1be639463f87b60fcc9a024591c0beb3",
+      "executable": true
+    },
+    "bin/engine": {
+      "sha256": "4ae6b6371f01de0d5ebd38ed7551ed056fd69b2e17fa04aa7197f73ede24d75c",
+      "executable": true
+    },
+    "bin/exclusive": {
+      "sha256": "1c301c246917c0be88cb09f9d9b58aea18eb343b1416f80e8968212f7c9923ee",
+      "executable": true
+    },
+    "bin/lab": {
+      "sha256": "111f430f10b8e4f035b9745e852c6542ab8e22617d7a7de9b98335fd778aa0e8",
+      "executable": true
+    },
+    "bin/remount": {
+      "sha256": "842b9b2ae88cc05ecc875c4ede93a329cae181768a0ad617b16ba5389a369f75",
+      "executable": true
+    },
+    "docs/ACCESS.md": {
+      "sha256": "625a5ccd33f9e9ef55dff9c85c061a5f7d66970eeccdc1f3675ae691b8803ed8",
+      "executable": false
+    },
+    "docs/GPU.md": {
+      "sha256": "3ebb4c1b06303c0d0e6e3750876245b9c6f0eba3b0e952d95669d59bcac78fb8",
+      "executable": false
+    },
+    "docs/TOOLS.md": {
+      "sha256": "b5b774487b099f680aa885d4904949858d4e61853c0a52b9bb84c828a19882e8",
+      "executable": false
+    },
+    "experiments/METHODS.md": {
+      "sha256": "d94b143d3ddbe2d2a955c119c3dcbd2429508cb9a86935ab5b658b23cde8ef50",
+      "executable": false
+    },
+    "experiments/action-computation.md": {
+      "sha256": "c4777b733c5ff6a162ae209eaa24dcf185fff04b5f04f3cc588c699e2a24d4b8",
+      "executable": false
+    },
+    "experiments/action_copy.py": {
+      "sha256": "fcf75ca24da348837b315e6c01c969917b98ec29cc97c013dce09797475334c9",
+      "executable": false
+    },
+    "experiments/action_figures.py": {
+      "sha256": "a4dbb5710c8e6cbc1e3b513f73cb05109a508b30ea4064644d54ba4205380938",
+      "executable": false
+    },
+    "experiments/action_path.py": {
+      "sha256": "2746d242a2e725bd51bccec379b8135bf1d544f91149e651414813a5403ab19c",
+      "executable": false
+    },
+    "experiments/action_swaps.py": {
+      "sha256": "203b6c26c2e0d702fe7a913b5ae5214785aca3b7748ae0a6a1c4e84aee79f754",
+      "executable": false
+    },
+    "experiments/addresses.py": {
+      "sha256": "066eb92e4c7275444c9c4cf4d75b5ffc9865bf29360696d73f653d0198d14f3f",
+      "executable": false
+    },
+    "experiments/angle_attention.py": {
+      "sha256": "28c202880f0cea673352fa01bdc23f134b66fdf4009e14b4ab1d8869049f9f54",
+      "executable": false
+    },
+    "experiments/angle_causal.py": {
+      "sha256": "79422b8abc4fb063f8776cc98a4df27de5c9ac2716f0eae0fd153a7526c3b565",
+      "executable": false
+    },
+    "experiments/attention.py": {
+      "sha256": "f72162b630ca87714e6f0571555d563e6ddc79cd00f0a2504131a044aae9ac0b",
+      "executable": false
+    },
+    "experiments/attention_gate.py": {
+      "sha256": "db610bf480b39713e9e4332fea52c1b2c6ad040be9af6a08e66f7e0bd16b3dc7",
+      "executable": false
+    },
+    "experiments/attstats.py": {
+      "sha256": "6b7154c5c8f0e8f568a7bb0c2960aa19ab5b5025d72e92759802e7d53216653d",
+      "executable": false
+    },
+    "experiments/axis.py": {
+      "sha256": "65732ef3ac7525d4b130eb09e8f92acba3089ea15fe21ab7e4f5125da47bbd85",
+      "executable": false
+    },
+    "experiments/binding.py": {
+      "sha256": "312b2332520945101d072bde7b82ba2482bf187d500daa695a99516324931843",
+      "executable": false
+    },
+    "experiments/board_figures.py": {
+      "sha256": "e101919a31915f29e2d11c5ba24d7f20c1ab97879d00fea90a78d1759b67558e",
+      "executable": false
+    },
+    "experiments/board_writes.py": {
+      "sha256": "33ab16758be6a1f190a4498cdbba370fba03118d9eb49c30711242d65f527af6",
+      "executable": false
+    },
+    "experiments/boundary.py": {
+      "sha256": "84114de1cd0df3156e0399c8708955e81bdbeb3eb873f4507d79d959659c7f7e",
+      "executable": false
+    },
+    "experiments/broadcast.py": {
+      "sha256": "17e4b9704df0db14a5d3c1420eb9883f8a21651ea8b1f7d0007371acfac116d9",
+      "executable": false
+    },
+    "experiments/causality.py": {
+      "sha256": "e2541e8410779bc1342979fda7f8574043f1d28f91678f08e3d2a4bf9589d2de",
+      "executable": false
+    },
+    "experiments/change_boards.py": {
+      "sha256": "b4f819d3c65992d4e41a60f238c6d08d312a1242e534ba5ed0f533de8961cb90",
+      "executable": false
+    },
+    "experiments/check_programs.py": {
+      "sha256": "c70dcf089486aadbf91711119a842f18181f0fda6bc70a8a56a8a95fafaea7ed",
+      "executable": false
+    },
+    "experiments/checks.py": {
+      "sha256": "401e4c239dd386173819afdf8389e894f79dcb7825be15f52128deaff9254755",
+      "executable": false
+    },
+    "experiments/codecheck.py": {
+      "sha256": "2a31089d6d185c342effe744e6120306990571d04126a43fa4fad7428f781b97",
+      "executable": false
+    },
+    "experiments/command_edits.py": {
+      "sha256": "254480e2905ea341db6b2a394210305854132b5f98a3b4802a2c78e1123e6846",
+      "executable": false
+    },
+    "experiments/command_end_figures.py": {
+      "sha256": "c0b17181739878f4899a9663e774c2f1362b139963eb933f5b2030b9c06daee5",
+      "executable": false
+    },
+    "experiments/command_figures.py": {
+      "sha256": "0f5af9980451bdc9ae37f034e25b513c179113bcd1a3b2fa5378a44e4f6666b1",
+      "executable": false
+    },
+    "experiments/command_last.py": {
+      "sha256": "a1e3a74a2d3a40c98956f99363d0d6cf4f55ae491dc0b9052a4d8278353fab15",
+      "executable": false
+    },
+    "experiments/command_linear.py": {
+      "sha256": "db45e2344e4cd6c4bc378970fe31b24c67091f3a99490386653728c0c25de3ec",
+      "executable": false
+    },
+    "experiments/command_response.py": {
+      "sha256": "dc4ac99263d7f964513e3ef3e254a24fdb5273b9366d12149782d2a35fb3c0fa",
+      "executable": false
+    },
+    "experiments/command_route.py": {
+      "sha256": "8d61bae455551d7a308a5c82a8b12edf33c6521b4c2ce365bcf7ff76ef367f96",
+      "executable": false
+    },
+    "experiments/command_stats.py": {
+      "sha256": "1970853754050f0cf417a62fdbacfa4bc9a9960285cb0236bd9187eae9382f76",
+      "executable": false
+    },
+    "experiments/comparator.py": {
+      "sha256": "49aa4b79f550e4220096c08ec71f1fcd5a771ee5fbff740865d321b988c0c9f3",
+      "executable": false
+    },
+    "experiments/composition.py": {
+      "sha256": "def159366a2c303463a97af8601f282b6915b9b22941cab484954a5635551b41",
+      "executable": false
+    },
+    "experiments/constant.py": {
+      "sha256": "7e87920b0f99e060d44a0e7465853172d825994a24836a06b066a52c51cfe882",
+      "executable": false
+    },
+    "experiments/construct.py": {
+      "sha256": "779d73d89897b5ec3000a4f78d63bd9a14179fa5ef3d58dff9f434664e984349",
+      "executable": false
+    },
+    "experiments/cost.py": {
+      "sha256": "0053ff513106792f8b8f0afd5e4f67680b5a167394f034b22f45bb0bf69992a9",
+      "executable": false
+    },
+    "experiments/desktops.py": {
+      "sha256": "ac4c9a980f7f1f4295f3ff789b2fb881a891ff7a62997858a10cda9c197a6866",
+      "executable": false
+    },
+    "experiments/devturn.py": {
+      "sha256": "ed48cb3827e802473cc441d56bfcafe5dc295f8dcfc34ea3ebb217823fe5d7c9",
+      "executable": false
+    },
+    "experiments/diagnose.py": {
+      "sha256": "73452a20ad57ae1e9cc403049f5770a24b94293abcf8dae7aed852e735906552",
+      "executable": false
+    },
+    "experiments/digit_channel.py": {
+      "sha256": "cd8a6ef60b76b85a11ae5320e4b7b3ffe13e3e2accc94a0c0f20eecafaf15c8d",
+      "executable": false
+    },
+    "experiments/digit_figures.py": {
+      "sha256": "5991c6df4c4c86542d81c8b446e3dfd7391becab035bc38ef7dc245882f4a983",
+      "executable": false
+    },
+    "experiments/divergence.py": {
+      "sha256": "43ce3f3d8ad75dc04de16874ad3b2f8d46ff0c7bfd432bb8b46fea1cef71c738",
+      "executable": false
+    },
+    "experiments/downstream.py": {
+      "sha256": "b48e7dab8cf655d98693d39fd6eb208382dccff687b3f9ee6aba9b3acd88c366",
+      "executable": false
+    },
+    "experiments/earlyprobe.py": {
+      "sha256": "48943daa83aff40e9f9a29e2dd1f5c05e6f4ca5de674af6d0e74b6ee4f2f9541",
+      "executable": false
+    },
+    "experiments/evaluate": {
+      "sha256": "9487cc014575dac810820fcfa7844e7e3ed503c07f3f6d54de17cdfee245f420",
+      "executable": true
+    },
+    "experiments/evidence.py": {
+      "sha256": "0365099ed15c14dc0aa70537dadbc67124ca08d21f8a5018c0448e6739dca7e8",
+      "executable": false
+    },
+    "experiments/exclusive": {
+      "sha256": "ee7572217deeb8b5c3dfe0bba3c7a22bc5e89431e3ac8603d914120a55aae450",
+      "executable": true
+    },
+    "experiments/expert_math.py": {
+      "sha256": "31d068925adb893887e3e121815aa270e82d156b2d9bfd00c2948ef57fb9e6b1",
+      "executable": false
+    },
+    "experiments/expert_source.py": {
+      "sha256": "1f8b01ca49b7c17748980245687f6d39353400be78384c892921fc8753e87dc0",
+      "executable": false
+    },
+    "experiments/exporter.py": {
+      "sha256": "a609cf90fd381bc81c9fa94abd95dd06444168322c4452b79dc14adf78e99799",
+      "executable": false
+    },
+    "experiments/factor_attention.py": {
+      "sha256": "eed748349b956c37a1c2b712615c12cf23ecf12c111aced69820eddc51326a31",
+      "executable": false
+    },
+    "experiments/features.py": {
+      "sha256": "906ad22aa5dd4aae1f67864b17fd1cb64372c0cdbd0d5014fb4b9bb53d4882ab",
+      "executable": false
+    },
+    "experiments/ffn_content.py": {
+      "sha256": "04ab7c7c9a6f8355a3dc94502c595096414c16fc645b5402e7e81c1cfece1635",
+      "executable": false
+    },
+    "experiments/field_role.py": {
+      "sha256": "4dc1b43c2a45abfb083bc6836e2cf6bf3e50a1e0299364899946ce9231361e81",
+      "executable": false
+    },
+    "experiments/flow.py": {
+      "sha256": "2616b48ee4d5727bd64a4afcf9b297a5ed6b8865860edb2e6b96610bb26891c3",
+      "executable": false
+    },
+    "experiments/frames.py": {
+      "sha256": "44a18854f938a4ca4a4b790179021cd5e6b1a30e97120622ee51f1515195ff59",
+      "executable": false
+    },
+    "experiments/frozen.json": {
+      "sha256": "bca409fb6c99e8786154daa640236c9a61029a53cb1ce63f0011edfdd00c63bc",
+      "executable": false
+    },
+    "experiments/gate_figures.py": {
+      "sha256": "d69e7cab8f273a0a7dd05ec82b0a19f41d23604ae20585e95c6aaf35210faefc",
+      "executable": false
+    },
+    "experiments/gate_source.py": {
+      "sha256": "91f7f9e5947f8e4c3d2e446d3fe1a5c0e1f625f55c2ed23a937a92148db7453c",
+      "executable": false
+    },
+    "experiments/gateway.py": {
+      "sha256": "42a375d91964c98306ab8d1f083c6a6f163bd645032d738b27f7a4e6a746e076",
+      "executable": false
+    },
+    "experiments/grounddecode.py": {
+      "sha256": "4145100a55c43474fe0f31f3b46445d29d73f2daf155cb675baa32ae6add9c09",
+      "executable": false
+    },
+    "experiments/head.py": {
+      "sha256": "1ddc947bedcf4b07da30e94727b5798aa91e2648b94573ece4224be45ac9e938",
+      "executable": false
+    },
+    "experiments/headpath.py": {
+      "sha256": "28ebf879f69e53804c24020c6d41461461bf7c4605151c9a7d2c525d19cb1ef0",
+      "executable": false
+    },
+    "experiments/interaction.py": {
+      "sha256": "e2193f3da756aca91a0464bef35208f9280b3a0cd127485338967f4e8e4dbfa1",
+      "executable": false
+    },
+    "experiments/interface.py": {
+      "sha256": "981da08e778c3ad29c83ce4031f67817a74b7a42177b1f96f8834fd7c43cc75f",
+      "executable": false
+    },
+    "experiments/intervene.py": {
+      "sha256": "19b494702d1d373a0bf3171896ad2f43fbe71c5ba59840de7d6568af3e52267e",
+      "executable": false
+    },
+    "experiments/inventory.py": {
+      "sha256": "237295de3c3e7a95271ee0d4825faff82a0146f9ee8b233b4a060bf7e288bdb9",
+      "executable": false
+    },
+    "experiments/key_pressure.py": {
+      "sha256": "d3a4cf45ce562ff821951e92ad7a7b981030118a4b11d55dd6d791530f654976",
+      "executable": false
+    },
+    "experiments/keymap.py": {
+      "sha256": "a40a51682c34d0cf0bfc9050c876d60f5262ceddee1a81f9e9c72178b214d1ad",
+      "executable": false
+    },
+    "experiments/keyswap.py": {
+      "sha256": "7ef5f6e2b0a2c31c04b4999549b8c7e1781a1c24d93333912daae07a425996df",
+      "executable": false
+    },
+    "experiments/keytrial.py": {
+      "sha256": "cc8f6c6559bf070b54458f94cacd44531667b61f0ac3fa061fd108c111d7b107",
+      "executable": false
+    },
+    "experiments/last_read.py": {
+      "sha256": "cdf7a8d7068d72a20bf6d4e82784dfdd7cf9bf426c4d79023e286ff563b36602",
+      "executable": false
+    },
+    "experiments/late_attention.py": {
+      "sha256": "64e30721ae152c807ea491d38509456757760221f60c1414ae7c163ab6538d48",
+      "executable": false
+    },
+    "experiments/latepaths.py": {
+      "sha256": "3fcb2d82dbd6519f6805b19a6b705c354eca41948b3419ec82d69fbd79a4d2a1",
+      "executable": false
+    },
+    "experiments/ledger.md": {
+      "sha256": "37bb439176efba962b91e9a40ae5aa00bc1a9b5cd0d41bcee0f66bb62c8df767",
+      "executable": false
+    },
+    "experiments/livefig.py": {
+      "sha256": "062e4e42e52d10f95d2e490172c522f73330c56543e9bacde06e49939ab3d0ca",
+      "executable": false
+    },
+    "experiments/liveproof.py": {
+      "sha256": "8ffdb334bcbabb277d18e6ef883afc7f69403ecf5a012f256b8146013c4a494e",
+      "executable": false
+    },
+    "experiments/local_match.py": {
+      "sha256": "2ddab33a07f0701b00040cd65ad67d7928fba30100328f5639e0f757172f0340",
+      "executable": false
+    },
+    "experiments/longer.py": {
+      "sha256": "587e7e4aa092b43b22551530f0a69baf2934c5866cccf101d20a53b3a9503095",
+      "executable": false
+    },
+    "experiments/maps.py": {
+      "sha256": "6943008d49ff80274092fb1dade8466b411588be3925d1027223afdd2e5ad452",
+      "executable": false
+    },
+    "experiments/mark_use.py": {
+      "sha256": "6848fe5973e7788fc173679e7ca2a2f495600f64de55d538a4d85a9b777c5b1e",
+      "executable": false
+    },
+    "experiments/match_causal.py": {
+      "sha256": "35629419a206feed7a34ea2a208ef1eb9ca46e39d64cb53da5cabb7024032230",
+      "executable": false
+    },
+    "experiments/match_receiver.py": {
+      "sha256": "d222ae50a102241f887e383bc52c108a025b48203268f5d17bf50f5e29a073e2",
+      "executable": false
+    },
+    "experiments/match_transport.py": {
+      "sha256": "2975f88461d3af6c2a0ead9d6f0aeabacfe33bf75ea3faf6372aac5ed5efddff",
+      "executable": false
+    },
+    "experiments/mechanism.py": {
+      "sha256": "3027d42cf434812d78ebc080be99b2212583696d16eecd982ef97ac26fbba8c7",
+      "executable": false
+    },
+    "experiments/memoryswap.py": {
+      "sha256": "7d256150e6487bbb80b76aa8c8424a667b7347296bf6e1508959405d149f53a5",
+      "executable": false
+    },
+    "experiments/merger.py": {
+      "sha256": "7e86a7e263ac6c51540ff4fe84aa347f3ebf7ce3bdb10e3e30e75cb7f4e5c6cb",
+      "executable": false
+    },
+    "experiments/metrics.py": {
+      "sha256": "98bd690b7c78455d5f7bf21367fbd0f7fd6a3b8714504a54fe4689d333a02f76",
+      "executable": false
+    },
+    "experiments/moe_audit.py": {
+      "sha256": "254d6e0160f1b6b222c7d77f22a970e68b9174087779f7a2a1a56c31fda040b9",
+      "executable": false
+    },
+    "experiments/moe_source.py": {
+      "sha256": "ea5247dc216f59fddc4dc0b9c55d5ad1a674344e316aeeee1167308557dc182b",
+      "executable": false
+    },
+    "experiments/motion_figures.py": {
+      "sha256": "8bab7b357e9644fa490d23f5a0102d1118068b778cd19e5bd1e09bf962090c2d",
+      "executable": false
+    },
+    "experiments/moving_mark.py": {
+      "sha256": "642640ab6227a780e549ed49d685461665ae3a471ef08eef75b6c71e2b69316f",
+      "executable": false
+    },
+    "experiments/native/README.md": {
+      "sha256": "7245b526df91450ce9229a289ea8167669634b863edc8a238876e937db9a5475",
+      "executable": false
+    },
+    "experiments/native/adapter.c": {
+      "sha256": "77dfdc64326b868dc0afc7606b5e13f91324f3747acaba726b9f65fe74c6d6ef",
+      "executable": false
+    },
+    "experiments/native/build": {
+      "sha256": "e58acac94cf7038ee349ec63447113d306047bd1e32393bed7758035004c86cf",
+      "executable": false
+    },
+    "experiments/native/prefix.py": {
+      "sha256": "8c87d553d9ef1d26a551c0103069e8e43f411b74fc44f43fcd013d98185c8c77",
+      "executable": false
+    },
+    "experiments/native/trace.c": {
+      "sha256": "f514e02ea5593f2688a059dfbd9418b3bd3b0f4f691feb252caaecab1c95684c",
+      "executable": false
+    },
+    "experiments/native/worker.py": {
+      "sha256": "df5d2da2c7bf330274c831efbe05a0b6859ed1dff61ef969d1f788f78b66a262",
+      "executable": false
+    },
+    "experiments/onehead.py": {
+      "sha256": "edc25806936e2dda9f2ca4169ad02e1a156ee60b61af2708161ffe1ec518af78",
+      "executable": false
+    },
+    "experiments/opponents.py": {
+      "sha256": "336e6fae37fe1c73d6eb4d27393d03cf403714af091b8294f66f8570ba3445f3",
+      "executable": false
+    },
+    "experiments/optics.py": {
+      "sha256": "5496707d978c1e4fc64d2f4d2377e928db5e88cf6b1006f2b566bddc813c6bbe",
+      "executable": false
+    },
+    "experiments/overview.py": {
+      "sha256": "fcf27e28ba48919182e0a504a2888ad8430c4ba4423e0183053fa6c9cb4dea7b",
+      "executable": false
+    },
+    "experiments/paired.py": {
+      "sha256": "c2fa538cd94d783a6d388cba32d0540a4998ff0874d31bc3a124bb8a016c1846",
+      "executable": false
+    },
+    "experiments/patchrelay.py": {
+      "sha256": "953e548b403404e7747e81c583cec73e798739e53577bcee0e47af1746b33e0d",
+      "executable": false
+    },
+    "experiments/phase.py": {
+      "sha256": "3a5b599281577aa6c4c4d843e31e373562bdb7b47142532ed1ad5a3bf3bc0afe",
+      "executable": false
+    },
+    "experiments/population.py": {
+      "sha256": "77e2e24248d2e245c5c79cfa021715d5c7afc3de59463fcdd7ee6cd2d30b22b0",
+      "executable": false
+    },
+    "experiments/prefix_audit.py": {
+      "sha256": "c5e7953b9d7451ddaaef6945c1aec17fa4443a5c00a834b27e30f922cf731a37",
+      "executable": false
+    },
+    "experiments/preserve.py": {
+      "sha256": "6e186aab05c516270edbe89ca5624b44a383322f4ddebd291572ef139083bf8d",
+      "executable": false
+    },
+    "experiments/probequery.py": {
+      "sha256": "7e1d0cbd926894b13b6c1b7c58d4d39fe187d3bd65442d5285f5597dfd97526a",
+      "executable": false
+    },
+    "experiments/program-lock.json": {
+      "sha256": "c7430d8153fa0be665839912157d07a240255a53f321fc3b2c8be9c753a0df32",
+      "executable": false
+    },
+    "experiments/protocol.md": {
+      "sha256": "4617105293455c6ce9d5c9dbc427b842f97ecc2f8a34890be1d41e1defcb6d49",
+      "executable": false
+    },
+    "experiments/provenance.json": {
+      "sha256": "fc324872eedbb552a78709259a6d437f4bdc78e2c39935b76f063faa90b1c5d0",
+      "executable": false
+    },
+    "experiments/qt.sh": {
+      "sha256": "796cc31d9b5d86b65f8f13b83dae1cf15fe257b61ac9789b3cfd0eab7c502b3b",
+      "executable": false
+    },
+    "experiments/query.py": {
+      "sha256": "52bc678704c0994111874697fb46404f77314dca353cb1a3efa9e61351ca7d96",
+      "executable": false
+    },
+    "experiments/query_account.py": {
+      "sha256": "f3ae88ad65142e65fd155d0cdb28cc7eefcc516e1f11f3e8e786afc0ef5a4040",
+      "executable": false
+    },
+    "experiments/querynorm.py": {
+      "sha256": "4ec362d78cfb9391dac343b092d85cf0058aa9d851d573b4588e9627defa9423",
+      "executable": false
+    },
+    "experiments/rad.py": {
+      "sha256": "1686af785ac14c73d85022b5c0d36c6c79720d880c0828c5cb0fd12944ede43e",
+      "executable": false
+    },
+    "experiments/radplanes.py": {
+      "sha256": "5eaa7e09b33044df8623f96fc0d5cef0e82b6f867fda8386d4e986f75145e748",
+      "executable": false
+    },
+    "experiments/raster_path.py": {
+      "sha256": "d37786ce4b1dbea26d7daca8394566ffeb9178bf5de1e47948aaa535e1158472",
+      "executable": false
+    },
+    "experiments/readstate.py": {
+      "sha256": "67fe968b09805cca1bb402c3b395a59b5af454e48fff519bd67e3880bf4fe4de",
+      "executable": false
+    },
+    "experiments/readtrace.py": {
+      "sha256": "22a0fb9472290ceaeb2fc606853e7dad450628749f1e9d343e9e7463ee4aa966",
+      "executable": false
+    },
+    "experiments/realize.py": {
+      "sha256": "8101713877c015e6c1b309cfb8bee488b2529e83568114c8a122fd796eee1484",
+      "executable": false
+    },
+    "experiments/rebuild.py": {
+      "sha256": "d9bf7d40f20964e9800617572cabc52962e2cd246aff2292c1e71a5ea50522db",
+      "executable": false
+    },
+    "experiments/receiver_audit.py": {
+      "sha256": "8d8d24907878f500db177af08fcbe99f637247ab0259d9092d9e0ee3c39ee5c6",
+      "executable": false
+    },
+    "experiments/receiver_figures.py": {
+      "sha256": "c2d2f51384625a0f29a96f32a4b0e07f8beec80241f99d38907d8820fea32bf2",
+      "executable": false
+    },
+    "experiments/receiver_query.py": {
+      "sha256": "2ecf26406de51d7447df35722325991d2c478f1add0a302a9c46289ce2591940",
+      "executable": false
+    },
+    "experiments/receiver_source.py": {
+      "sha256": "b11a91ae4340545b83097c4e1f28c5512d5fb84c095c4b8afa716e5ac523e3a5",
+      "executable": false
+    },
+    "experiments/recparts.py": {
+      "sha256": "f5271b5ff9af77dae9c50a88f6b5ab8775435e578d1a0b92f1e658d67078c330",
+      "executable": false
+    },
+    "experiments/recurrent.py": {
+      "sha256": "d515e780397364aeda3e5a0eb4b6a3a1b5d79571c98da3320d40e99915e24604",
+      "executable": false
+    },
+    "experiments/recurrent_route.py": {
+      "sha256": "a5af50aaf352661c3a6b66a71613323c560f9fc90cd0de5541a15be0878052b6",
+      "executable": false
+    },
+    "experiments/referee.py": {
+      "sha256": "1b4aaeb220d936549d834b0d6b3ee38b224f1a7e636bb4506ee8854514fb0c54",
+      "executable": false
+    },
+    "experiments/regions.py": {
+      "sha256": "76b9956ef2eb6fbbd72515c2cc7bf87987fff84c28337309d59ce5cc127f9379",
+      "executable": false
+    },
+    "experiments/relay_path.py": {
+      "sha256": "25695622fda4b955d2833ea48539478dc07b6ae625c84db8e82ff106a5731583",
+      "executable": false
+    },
+    "experiments/repair.py": {
+      "sha256": "659a97f5ea9f104aa3c6355743d0118e81cebbede550ae3c7c72552c29282661",
+      "executable": false
+    },
+    "experiments/replay_dev.py": {
+      "sha256": "d182cf229ced4ab7e3e12bfedd212573f09bdcc75dd4630b1aa4015901772023",
+      "executable": false
+    },
+    "experiments/replicate.py": {
+      "sha256": "367b7c0c2b5ffdffb9664d83a9e68be4210a9705cce7246bc533b630a516069e",
+      "executable": false
+    },
+    "experiments/replication.json": {
+      "sha256": "a7904e63e19f927078d1c4663ec7ae4562380693b9f3d219f9273bf77425ebb3",
+      "executable": false
+    },
+    "experiments/replication.md": {
+      "sha256": "78f9af3bd1374fb204429159948a9f230a6bec625ebee7da3412ea831b22c99f",
+      "executable": false
+    },
+    "experiments/reproles.py": {
+      "sha256": "8f4429ddcaa956045274145d239e73614ac4ecde6e7a990805a1ef46a4eea5b9",
+      "executable": false
+    },
+    "experiments/reptrace.py": {
+      "sha256": "44765b48a4d54210f9ce47492cf7b2fdbef84d1b7d771d457f201a5ab56a1f53",
+      "executable": false
+    },
+    "experiments/request_audit.py": {
+      "sha256": "5fcb710bf1fb215a9e9287a736b4cc85839603a5ea0627d7371915f959082b8c",
+      "executable": false
+    },
+    "experiments/residual_axis.py": {
+      "sha256": "79f2f027ebd4665a8ac014fe5fc14275594114341b4fc60616dad126f4fa579a",
+      "executable": false
+    },
+    "experiments/residual_transport.py": {
+      "sha256": "151bdf164a07f488c995dbff4b1661ab8fb0317b9c1861cbec48fcbb19806a3f",
+      "executable": false
+    },
+    "experiments/results.py": {
+      "sha256": "e420965ce83c1ede8ad3cf4d7fbb3b8f890121abf459487cb27fdd948c1d60c7",
+      "executable": false
+    },
+    "experiments/retention.py": {
+      "sha256": "16f3a6725dbd17272589c1a1d88cd68bf3141524a9b4d17128b3f32500612ddd",
+      "executable": false
+    },
+    "experiments/rolemaps.py": {
+      "sha256": "5d5376c62be9bf6c0653ba97a139024ddb05e6a292cbeb8dc5c642fe36a60758",
+      "executable": false
+    },
+    "experiments/rule_figures.py": {
+      "sha256": "cd98008e74f9df30d398a34921cc3a7f1b715e4bcda26daf806784247156c696",
+      "executable": false
+    },
+    "experiments/rules.py": {
+      "sha256": "d3a504877d1a33485983a0e672893d91a7c6c5fc1bf389400303dd1953bfe053",
+      "executable": false
+    },
+    "experiments/sample.py": {
+      "sha256": "b15d77febc2f79fe32a077cc478bbcd1ae2347a229c0806b21a86bc058412668",
+      "executable": false
+    },
+    "experiments/scales.py": {
+      "sha256": "db19b31b119ed9866e7b6a98c27997fe11aed036addaa6fe0599ffaf9b2f8f7c",
+      "executable": false
+    },
+    "experiments/sceneaudit.py": {
+      "sha256": "3da38eb43bdabe032cceeb57b6571fbeef1a84094471d6644b8488cc74b0aa7c",
+      "executable": false
+    },
+    "experiments/screen.py": {
+      "sha256": "b2064ff3526e2d86f6c4b74fb39429955c5b59046a807ffbda5b25fc16ff22e7",
+      "executable": false
+    },
+    "experiments/search.md": {
+      "sha256": "01b70f0367dc0778f0d0b76d9bde05f3a95307cf0fb383580047ff0517ecf5f7",
+      "executable": false
+    },
+    "experiments/selecttrace.py": {
+      "sha256": "ef5228746947ccd8494649c6e5623f122dd2d342e4b1cd5ce3d6ee9686cda1cd",
+      "executable": false
+    },
+    "experiments/self_attention.py": {
+      "sha256": "0b660b1a69e98c2b65582ae66453c7f043f5ec4eb35710d498f3f4342717e0e5",
+      "executable": false
+    },
+    "experiments/session": {
+      "sha256": "294b6a012c20aa539c4872b534945ec4ca5cc962bb399630ce60214850cb8ff6",
+      "executable": true
+    },
+    "experiments/shared_value.py": {
+      "sha256": "1e10ad8fa77e450ee69dde5d910daa2f1d10259fe1d5bbebfbae3883de4b44a3",
+      "executable": false
+    },
+    "experiments/signed_attention.py": {
+      "sha256": "083e8e98c9156c5c9290827c46afba95206aa13e126a5bdf9b780e54e7ed48df",
+      "executable": false
+    },
+    "experiments/signed_gate.py": {
+      "sha256": "8ac998a4015d90069ad07ae62d6ba6ae4218090d037610dc3b178833740e554a",
+      "executable": false
+    },
+    "experiments/smoke.py": {
+      "sha256": "4d2822b8cf8d109d4bf42a4e926f7280a724cc184a3b9513d9c7a71b7c1f5e7c",
+      "executable": false
+    },
+    "experiments/soft_logic.py": {
+      "sha256": "866346dcef746624894f2717681555ed7d549d8d39934901f2388a734c9dcf04",
+      "executable": false
+    },
+    "experiments/spatial-computation.md": {
+      "sha256": "f9d841cddbd441027e1de7cc480653f07efe32925f00d51cbbe9d5493063f04a",
+      "executable": false
+    },
+    "experiments/spatial_emergence.py": {
+      "sha256": "4bc78a17c270170aab7aba53ceacaf92409105776d210f7de7d78e47381ceb3b",
+      "executable": false
+    },
+    "experiments/splits.json": {
+      "sha256": "45f36d0736c62bc5b005608d0cc6e9b53af9a3acecd8cda59ea4f68c1a1d72bd",
+      "executable": false
+    },
+    "experiments/splits.py": {
+      "sha256": "e2b67f0b51485dc5dc3c180ceeed1cbf7a7f843358be3bef5c785879d5081daa",
+      "executable": false
+    },
+    "experiments/state.py": {
+      "sha256": "5b769c2f986cb25c4a7fbd65ff478d40970824c7c46352dbd8ad87da6ea34be1",
+      "executable": false
+    },
+    "experiments/state_effect.py": {
+      "sha256": "cc21247c827ea6bdadb138ccae843808d79741eaa92d5bdb1d5cb1f52856cc90",
+      "executable": false
+    },
+    "experiments/status_exchange.py": {
+      "sha256": "dc2951adb147af559a6c1352b7657a32329d7cabb46c38a14c558792bda7cacd",
+      "executable": false
+    },
+    "experiments/status_geometry.py": {
+      "sha256": "689e6c83f503a39f2e8330268d52130df9364243b3f0162f3dec17a6aa04584e",
+      "executable": false
+    },
+    "experiments/status_path.py": {
+      "sha256": "0531ea55060e9f926ad63ab6165848fa74a9fa2417223e7392b596f7647233fc",
+      "executable": false
+    },
+    "experiments/status_sources.py": {
+      "sha256": "321aaa489f0ba326ec75c9da4379d1a9650292272a0a714bc69423dab9f17307",
+      "executable": false
+    },
+    "experiments/status_use.py": {
+      "sha256": "10832321b77d4d17514520766836f3da8b506aab224c2bf9cae254dac86197e8",
+      "executable": false
+    },
+    "experiments/study_audit.py": {
+      "sha256": "7df2a2df57719307aafb6ee52c7a7e3ba6db5c0fb1dc304810a1f816a5d3c098",
+      "executable": false
+    },
+    "experiments/supp_eval.py": {
+      "sha256": "a93e2da2c577abdef6b0e58c09f21dbc4abeafa4f09153812b2f9b93b5462143",
+      "executable": false
+    },
+    "experiments/supp_traces.py": {
+      "sha256": "19ff2426e6804f377ea5b115531aeb9d68aba564d73b342a90fcf7547e73b06d",
+      "executable": false
+    },
+    "experiments/suppfig.py": {
+      "sha256": "6632bbc64b158004b7e7d78a00e3fe7957a045882713750e498561e43539fda7",
+      "executable": false
+    },
+    "experiments/supplement.md": {
+      "sha256": "a9757477f4b9984bdbebbbb884bf8e86feca42a6190b34332212711722c2dbc3",
+      "executable": false
+    },
+    "experiments/targetmap.py": {
+      "sha256": "4943bd8bc7d281b127741e8b80f1bcaca00e2845c214a04570787ad822e5c87f",
+      "executable": false
+    },
+    "experiments/test_checks.py": {
+      "sha256": "ba98719dff512d6b75ab3854049bb74451661745ea006b757e74e9ab0f429896",
+      "executable": false
+    },
+    "experiments/test_geometry.py": {
+      "sha256": "6b713914025a3b295cabf00de38003f27be3deac22044173d0d08d611dd2dda2",
+      "executable": false
+    },
+    "experiments/test_neural.py": {
+      "sha256": "303853b575d006c576e84624c09dc842fd85292b703bac753ab50d06f57e1da4",
+      "executable": false
+    },
+    "experiments/test_paths.py": {
+      "sha256": "1cfd514c50cbeb3b6c8f1c2d0b653cefc4596df5be66c75bb51bb5887a3b83c4",
+      "executable": false
+    },
+    "experiments/test_receivers.py": {
+      "sha256": "bfc06d4401ae64daea175436ee2ab19ae3edc67673350e29dbf81e5579912810",
+      "executable": false
+    },
+    "experiments/test_recurrent.py": {
+      "sha256": "997f110da11692c3d4e214caa8a7530b69e672b841aa85f0ef0b1a7ad860ae85",
+      "executable": false
+    },
+    "experiments/test_write.py": {
+      "sha256": "db040f549d0b3835acbd145faaf4f21e91c0d4c37a61976be8b74c504362b364",
+      "executable": false
+    },
+    "experiments/trace.py": {
+      "sha256": "1a1a3e05ac7175bb7060aa61528a0cd3525250e7e602df273355aaf11918bc69",
+      "executable": false
+    },
+    "experiments/trajcheck.py": {
+      "sha256": "d2584f4d24ac17762930b03064d6cea67bd6a8c11c9ada10a1a9da8d8cf55dd4",
+      "executable": false
+    },
+    "experiments/transcription.py": {
+      "sha256": "2840dfcb0afa907b002b2c284482a15cf8c434b766903e19b5cac8918c823080",
+      "executable": false
+    },
+    "experiments/transfer-read.md": {
+      "sha256": "cdd202aba3558900f6ac0db95c709e99e67f75f2f11c056142359b597553850e",
+      "executable": false
+    },
+    "experiments/transfer_angle.py": {
+      "sha256": "79f8f08358a4e8b0d73f9f940273a982e8a3a15c785cd7c75043cc9a29eb27ed",
+      "executable": false
+    },
+    "experiments/transfer_read.py": {
+      "sha256": "2cc6d6af6c9ef664782801bd03f1b4921b53a06276565c0db5cadf057634aa2f",
+      "executable": false
+    },
+    "experiments/value_origin.py": {
+      "sha256": "ffd836e33b7fef4582130a55b68178e96b007abbc46b07681d1dc931b33cdd16",
+      "executable": false
+    },
+    "experiments/value_receivers.py": {
+      "sha256": "16628204a81469a5b254f9f4ce85e2470504204bdade63d4354c28f018745309",
+      "executable": false
+    },
+    "experiments/value_split.py": {
+      "sha256": "319224667b43e49cea6a6e50439c591b7ca5428f8fc33f6aaaad51ac64c0f075",
+      "executable": false
+    },
+    "experiments/vision_gain.py": {
+      "sha256": "6e26c9b0e8f2eecca28f3d3ba0618bd6c818965b9bb8a8f551d9e06cd6717fc9",
+      "executable": false
+    },
+    "experiments/weightpath.py": {
+      "sha256": "b0908e0da0f5c9892a978bdb07edfa89492a483df10ad5f2da5f4c17a0ad41e7",
+      "executable": false
+    },
+    "experiments/wording.py": {
+      "sha256": "b14de1b66900857b7cc3029c0316e94b6208a4be537053ead3f1a5f240e8a922",
+      "executable": false
+    },
+    "experiments/wordrows.py": {
+      "sha256": "d5bc1cd6d19e681d06f0bf3ee72bcff927023e6226f72f36be7b3bf0179347a0",
+      "executable": false
+    },
+    "experiments/writer_source.py": {
+      "sha256": "d2fca95d36ffff0585cd129a0d62b75a8fd729818c2066369ae509f1a21ef1d4",
+      "executable": false
+    },
+    "experiments/writeread.py": {
+      "sha256": "420fddf4486b679d6160659e1d679a1c593e7cbe9a2ffef47ac0cd4bf10cd586",
+      "executable": false
+    },
+    "experiments/writers.py": {
+      "sha256": "372bf909cf139c1347fe1c4c33b33ed1c8151219b78a914ac68e291044515c13",
+      "executable": false
+    },
+    "requirements.lock": {
+      "sha256": "21b09f3d016577f2db755d9b9b2141470d4160379cad4016d70dab59b6ece0a5",
+      "executable": false
+    },
+    "tests/test_lab.py": {
+      "sha256": "77e82b9725957df156865852f0a01f2a48cf2f320a77eee2822ed769fae9dfc8",
+      "executable": false
+    },
+    "tests/test_pod.py": {
+      "sha256": "ddfd2277d2cc59d9d0eb91c7fbfb4cb0d893ac30bc28d339fafd0f40320447c7",
+      "executable": false
+    },
+    "tools/__init__.py": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "executable": false
+    },
+    "tools/pod.py": {
+      "sha256": "8f20e51d11b00ff76a00e5a3594de12ff114998019feb6f8d26b97351a9bc801",
+      "executable": false
+    },
+    "tools/runner.py": {
+      "sha256": "8bb7c640816b9136bb2f821a4fb7dbdbb2d6bab07ab06795ec8dc171185dc32d",
+      "executable": false
+    },
+    "tools/studio.py": {
+      "sha256": "d0479f1b0da954e478fe74f9761f1634d0a90c3cd6d7737477448adc7260d604",
+      "executable": false
+    },
+    "tools/tasks.py": {
+      "sha256": "8d7a5377662bc1b64b9931fad7b905bfcad3657fc494b231ce82246661750c0e",
+      "executable": false
+    }
+  },
+  "private": {
+    "path": "work/evidence/evidence.sha256",
+    "sha256": "585a568f51938f05e13e51230d11485dc88e4cbbaaa70620791ddb0bac9b2068",
+    "files": 29889,
+    "bytes": 20843654843
+  },
+  "environment": {
+    "python": "3.14.4",
+    "implementation": "CPython",
+    "system": "Linux",
+    "architecture": "x86_64",
+    "requirements": {
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "fonttools": "4.69.1",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pillow": "12.1.1",
+      "pyparsing": "3.3.4",
+      "python-dateutil": "4.0.0",
+      "tzdata": "2026.6"
+    },
+    "qt": {
+      "shiboken6": {
+        "version": "6.12.1",
+        "entries": 66
+      },
+      "PySide6_Essentials": {
+        "version": "6.12.1",
+        "entries": 2504
+      }
+    },
+    "record_tree_sha256": "7c30470435832512f2a2a42a8f45ada3bd731c48842c803ae4917fd4080f7ad6",
+    "native_packages": {
+      "fonts-dejavu-core_2.37-8build1_all.deb": "f4606b12eb41ddf7932d3a1ebc2019f9bbf90d0824943a2dc0c77a00f43019f2",
+      "libegl1_1.7.0-3_amd64.deb": "cf2a6549bbc4339671901bde97c0ca41c380c5783179ef68977bf86151f03766",
+      "libfontconfig1_2.17.1-3ubuntu1_amd64.deb": "72ba4fc43155566b46442b741a6892d5d1f1581ba58cdfd037aabf47ad9080f7",
+      "libgl1_1.7.0-3_amd64.deb": "83ec3a454b28e947a6886e9ae8167e129e25d7a2fd741aaffcdca76eddff5955",
+      "libglvnd0_1.7.0-3_amd64.deb": "db2cd8cff67e3e210f5223dfe41f000efd4d3d887ab05bda2e88c4a622f12b36",
+      "libglx0_1.7.0-3_amd64.deb": "e0b75c32f773201ebca2184d94dfc34f6e09470c7cf6e425d48b270e516fd909",
+      "libx11-6_2%3a1.8.13-1ubuntu0.1_amd64.deb": "495363a728a03c9a9eee73439ec15a6ea78d6ec544a696c2e97dc5f3559547ae",
+      "libxau6_1%3a1.0.11-1build2_amd64.deb": "6c0b2dd4654db30449754e6e1adf84a34d8a8d7dddeb75f8c9c463ad86645274",
+      "libxcb1_1.17.0-2ubuntu1_amd64.deb": "069e64705e4a5721a223b4d22643bbaeaa63a6efbb56ebd3d7c4a31c4a26fa1c",
+      "libxdmcp6_1%3a1.1.5-2_amd64.deb": "d5d51e67063ff11e81698d8ee90bab5af763dc0a793929f33712bb74e7633768",
+      "libxkbcommon0_1.13.1-1_amd64.deb": "7988d2375d10277ab4a54641aa6181accfaf3f5d25e48b050bf42a9583d4f926"
+    },
+    "installed_usr_sha256": "9d2a76b6b75eea00e96c09c2a633f79d30eff1c31778ea5e869b3cbe7e416703"
+  },
+  "linked_files": {
+    "REPORT.md": 75,
+    "REPRODUCE.md": 25,
+    "experiments/METHODS.md": 18,
+    "work/figures/index.html": 541
+  },
+  "verified": {
+    "table_rows": 11,
+    "programs_reproduced": 4,
+    "decision": "retain unchanged Pi",
+    "validation": false,
+    "final": false,
+    "edits": {
+      "original": 12,
+      "supplemental": 4
+    },
+    "resources": {
+      "calls": 13985,
+      "max_tokens": 777856,
+      "actual_tokens": 255482,
+      "transport": 0,
+      "http_minutes": 53.317,
+      "windows": [
+        {
+          "start": 1797428864,
+          "end": 1797433203,
+          "seconds": 4339,
+          "live_checks": 2
+        },
+        {
+          "start": 1797433455,
+          "end": 1797434541,
+          "seconds": 1086,
+          "live_checks": 2
+        },
+        {
+          "start": 1797435331,
+          "end": 1797438032,
+          "seconds": 2701,
+          "live_checks": 2
+        }
+      ],
+      "exclusive_seconds": 8126
+    },
+    "requests_verified": 13985,
+    "capture_pairs": 4846,
+    "donors": 3504,
+    "replayed": {
+      "episodes": 240,
+      "turns": 1411,
+      "guards": 960,
+      "new": 288
+    },
+    "test_counts": {
+      "tools": 5,
+      "research": 46
+    },
+    "rebuild": {
+      "exact_files": 124,
+      "exact_figure_sets": 23
+    },
+    "paired_figures": 132,
+    "stimulus_sheets": 1
+  }
+}
