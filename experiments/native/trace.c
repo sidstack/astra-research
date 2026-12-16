@@ -13,7 +13,7 @@ typedef struct {int kind,layer,r,n,d,off,bytes,status;} Entry;
 static _Thread_local struct {
     unsigned char *mem;
     size_t used;
-    int mode,encoder,n,mm,nrec,vi,hi,bad;
+    int mode,encoder,n,mm,nrec,vi,hi,att,kv,bad;
     int patch_layer,patch_row,patch_count,patched;
     Entry e[MAXREC];
 } t;
@@ -60,7 +60,28 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
             else t.bad++;
         }
     }
+    int att=!t.encoder&&(!strcmp(op,"attn_paged")||!strcmp(op,"attn_paged_gate_had_quant"));
+    int ki=t.kv,ai=t.att;
+    if(!t.encoder&&!strcmp(op,"kv_store")&&t.mode==7){
+        if(a->n_t>=2&&fits(a->t,t.n,512)&&fits(a->t+1,t.n,512)){
+            take(30,ki,0,t.n,512,2,a->t[0].data,s);
+            take(31,ki,0,t.n,512,2,a->t[1].data,s);
+            t.kv++;
+        }
+    }
+    if(att&&(t.mode==7||t.mode==8)){
+        if(!fits(a->t,t.n,4096))t.bad++;
+        else{
+            if(t.mode==8&&t.patch_layer==ai)substitute(a->t[0].data,t.n,4096,s);
+            take(32,ai,t.n-1,1,4096,2,a->t[0].data,s);
+        }
+        t.att++;
+    }
     int result=fn(a,s);
+    if(att&&t.mode==7&&a->n_t>=8&&fits(a->t+7,t.n,4096)){
+        take(33,ai,t.n-1,1,4096,2,a->t[7].data,s);
+    }
+    
     if(read&&a->n_t>=6){
         if(fits(a->t+5,t.n,2048)){
             take(21,h,t.n-1,1,2048,2,a->t[5].data,s);
@@ -90,11 +111,11 @@ void capture_step(RadCtx*c,const RadBatch*b,void(*fn)(RadCtx*,const RadBatch*)){
     if(!t.mem)t.mem=rad_dev_alloc(CAP+DONOR,RAD_MEM_HOST_PINNED);
     if(!t.mem){fprintf(stderr,"study: no staging\n");fn(c,b);return;}
     t.mode=mode;t.encoder=!!b->enc;t.n=b->enc?b->enc_n_patch:b->n_tok;t.mm=b->n_mm_rows;
-    t.nrec=t.used=t.bad=t.vi=t.hi=t.patched=0;
+    t.nrec=t.used=t.bad=t.vi=t.hi=t.att=t.kv=t.patched=0;
     t.patch_layer=l;t.patch_row=r;t.patch_count=n;
     RadStream s=rad_stream(c);
-    if((mode==4&&!b->enc)||(mode==5&&b->enc)||(mode==6&&!b->enc)){
-        if(!donor(mode==4?2048:mode==5?1152:8192)){t.bad++;t.mode=1;}
+    if((mode==4&&!b->enc)||(mode==5&&b->enc)||((mode==6||mode==8)&&!b->enc)){
+        if(!donor(mode==4?2048:mode==5?1152:mode==8?4096:8192)){t.bad++;t.mode=1;}
     }
     if(b->enc){take(1,-1,0,4,t.n,4,b->enc_coord,s);
         if(mode==2)take(9,-1,0,t.n,1536,2,b->enc_pixels,s);

@@ -1,7 +1,7 @@
 """Offline decoding and integrity tests for v48 captures."""
 from tools.runner import *
 from pathlib import Path
-import numpy as np,struct
+import numpy as np,struct,sys
 def bf(b):return (np.frombuffer(b,'<u2').astype('<u4')<<16).view('<f4')
 def head():
     b=(WORK/'audit/head.bin').read_bytes()
