@@ -152,14 +152,15 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
             }
         }
     }
-    if(!t.encoder&&!strcmp(op,"kv_store")&&t.mode==7){
+    if(!t.encoder&&!strcmp(op,"kv_store")&&(t.mode==7||t.mode==16)){
         if(a->n_t>=2&&fits(a->t,t.n,512)&&fits(a->t+1,t.n,512)){
-            take(30,ki,0,t.n,512,2,a->t[0].data,s);
-            take(31,ki,0,t.n,512,2,a->t[1].data,s);
+            if(t.mode==16&&ki==t.patch_layer)substitute(a->t[0].data,t.n,512,s);
+            if(t.mode==7||ki==t.patch_layer)take(30,ki,0,t.n,512,2,a->t[0].data,s);
+            if(t.mode==7||ki==t.patch_layer)take(31,ki,0,t.n,512,2,a->t[1].data,s);
             t.kv++;
         }
     }
-    if(att&&(t.mode==7||t.mode==8||t.mode==9||t.mode==10||t.mode==11)){
+    if(att&&(t.mode==7||t.mode==8||t.mode==9||t.mode==10||t.mode==11||t.mode==16)){
         if(!fits(a->t,t.n,4096))t.bad++;
         else{
             if(t.mode==8&&t.patch_layer==ai)substitute(a->t[0].data,t.n,4096,s);
@@ -174,7 +175,7 @@ int observe(const char *op,RadLaunchFn fn,const RadArgs *a,RadStream s){
     }
     if(outproj)take(42,h,t.n-1,1,2048,2,a->t[4].data,s);
     if(separate&&fits(a->t+2,t.n,4096))take(35,t.n_qg-1,t.n-1,1,4096,2,a->t[2].data,s);
-    if(att&&(t.mode==7||t.mode==9||t.mode==11)&&a->n_t>=8&&fits(a->t+7,t.n,4096)){
+    if(att&&(t.mode==7||t.mode==9||t.mode==11||t.mode==16)&&a->n_t>=8&&fits(a->t+7,t.n,4096)){
         take(33,ai,t.n-1,1,4096,2,a->t[7].data,s);
     }
     
@@ -218,8 +219,8 @@ void capture_step(RadCtx*c,const RadBatch*b,void(*fn)(RadCtx*,const RadBatch*)){
     t.n_qg=t.nrec=t.used=t.bad=t.vi=t.hi=t.att=t.kv=t.patched=0;
     t.patch_layer=l;t.patch_row=r;t.patch_count=n;
     RadStream s=rad_stream(c);
-    if((mode==4&&!b->enc)||(mode==5&&b->enc)||((mode==6||mode==8||mode==10||mode==13)&&!b->enc)){
-        if(!donor((mode==4||mode==13)?2048:mode==5?1152:(mode==8||mode==10)?4096:8192)){t.bad++;t.mode=1;}
+    if((mode==4&&!b->enc)||(mode==5&&b->enc)||((mode==6||mode==8||mode==10||mode==13||mode==16)&&!b->enc)){
+        if(!donor(mode==16?512:(mode==4||mode==13)?2048:mode==5?1152:(mode==8||mode==10)?4096:8192)){t.bad++;t.mode=1;}
     }
     if(b->enc){take(1,-1,0,4,t.n,4,b->enc_coord,s);
         if(mode==2)take(9,-1,0,t.n,1536,2,b->enc_pixels,s);
