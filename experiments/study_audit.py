@@ -14,6 +14,7 @@ def write(p,obj):
     p.parent.mkdir(parents=True,exist_ok=True)
     data=json.dumps(obj,indent=2,ensure_ascii=False,allow_nan=False)+'\n'
     if p.is_file() and p.read_text()==data:return
+    if (OUT/'evidence.sha256').exists():raise ValueError(f'Changed sealed evidence {p.name}')
     tmp=p.with_suffix('.tmp')
     tmp.write_text(data)
     tmp.replace(p)
@@ -77,7 +78,7 @@ def controls():
     for d in sorted(WORK.glob('lab-*'),key=lambda r:int((r/'began').read_text())):
         begin=int((d/'began').read_text())
         end=int((d/'handed-back').read_text())
-        assert 0<end-begin<90*60+120
+        assert 0<end-begin<=90*60
         assert read(d/'handback-status')==[[screen.ID,'ready']]
         name=f'handback{len(windows)+1}'
         q=read(WORK/'smoke'/name/'responses.json')
@@ -95,11 +96,11 @@ def decision():
     skeleton=fixed()
     consumed=controls()
     paths=[WORK/'screen.json',WORK/'original-decision.json',WORK/'programs/preliminary.json',WORK/'programs/development.json']
-    before={str(p):digest(p) for p in paths}
+    before={str(p.relative_to(WORK.parent)):digest(p) for p in paths}
     screen.decision()
     realize.verify()
     supp_eval.finish()
-    assert before=={str(p):digest(p) for p in paths}
+    assert before=={str(p.relative_to(WORK.parent)):digest(p) for p in paths}
     screen_data,orig,_,supp=map(read,paths)
     assert orig['selected'] is None and not any(t['eligible'] for t in orig['arms'])
     assert not supp['passed'] and not any(supp[k] for k in ('screen_pass','deployment','validation','final'))
@@ -143,11 +144,11 @@ def decision():
     print('Confirmed decisions,',len(arms),'records,',sum(t['desktop']['steps'] for t in arms if 'desktop' in t),'strict desktop turns')
 def section(name):
     for title,prefixes in [
-        ('01   Decisions and controls','screen dev-gates supplemental weight-realization collateral live- interfaces state-errors reasoning-budget checkpoint-composition trajectory action-readback anatomy boundary study'),
-        ('02   Control identity and persistence','binding target- state- replication ground- role- field- key- local- match- factor- spatial-emergence raster- comparator softmax routing'),
-        ('03   Causal routes','memory recurrent single- late- head- sender- opposite- downstream- query-account write- prefix-'),
-        ('04   Choice of action and spelling','action- word- lexical- command- expert- ffn-'),
-        ('05   Direction and motion','angle- arrow- direction- axis- cross- mark motion moving- spatial-erasure signed-'),
+        ('01   Decisions and controls','screen dev-gates supplemental weight-realization collateral live- interfaces state-errors reasoning-budget checkpoint-composition trajectory action-readback anatomy boundary study pi-first-score'),
+        ('02   Control identity and persistence','binding target- state- replication ground- role- field- key- local- match- factor- spatial-emergence raster- comparator softmax routing status- value- shared-value'),
+        ('03   Causal routes','memory recurrent single- late- head- sender- opposite- downstream- query-account write- prefix- query- direct- causal last-self'),
+        ('04   Choice of action and spelling','action- word- lexical- command- expert- ffn- wording-'),
+        ('05   Direction and motion','angle- arrow- direction- axis- cross- mark motion moving- spatial-erasure signed- turn-table'),
         ('06   Printed answers and spatial rules','digit- choice- depth- rule- spatial-phase vision-scale verification verify- broadcast conditional-'),
         ('07   Visual and layer controls','')]:
         if not prefixes or any(name.startswith(t) for t in prefixes.split()):return title
@@ -155,7 +156,7 @@ def figures():
     root=WORK/'figures'
     keys={p.stem for p in root.glob('*.png')}
     paired={p.stem for p in root.glob('*.json')}
-    assert paired=={p.stem for p in root.glob('*.html')} and keys-paired=={'bridge-contact'} and paired<=keys
+    assert paired=={p.stem for p in root.glob('*.html') if p.name!='index.html'} and keys-paired=={'bridge-contact'} and paired<=keys
     items=[]
     for name in sorted(keys,key=lambda n:(section(n),n)):
         assert re.fullmatch('[a-z0-9-]+',name)
@@ -175,12 +176,18 @@ body{margin:3vw auto;width:94vw;max-width:1450px;background:#0c1521;color:#ecf5f
 main{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(350px,100%),1fr))}
 h1{margin:0}h2{font-size:1.2rem;color:#77e1cd;margin:2.5em 0 1em}h3{margin:.7em 0 .25em;font-size:1rem}
 article{background:#122333;border:1px solid #203a51;border-radius:12px;padding:14px}
+input{display:block;width:min(30em,95%);padding:.65em;border:1px solid #52738f;border-radius:.4em;background:#152a40;color:inherit;font:inherit;margin:1em 0}
+[hidden]{display:none}output{color:#b4c9db}
 img{width:100%;aspect-ratio:1.6;object-fit:contain}a{color:#86cfff;margin-right:1em;text-decoration:none}
 a:hover{text-decoration:underline}p{color:#acc2d6;max-width:80ch}nav{line-height:2.2}small{color:#bbd5e4}
 </style><header><small>ASTRA LAB &nbsp; / &nbsp; QWEN4 PI &nbsp; / &nbsp; 16 DEC 2026</small>
 <h1>Development evidence</h1>
 <p>Retain Pi. No weight program passed the development gates. Validation and final evaluation remain sealed.
-Open a panel for its full resolution image or use the measurements link to inspect its numerical evidence. The bridge contact sheet displays stimuli only.</p></header>''']
+Open a panel for its full resolution image or use the measurements link to inspect its numerical evidence. The bridge contact sheet displays stimuli only.</p>
+<nav><a href="../../REPORT.md">Study report</a><a href="../../REPRODUCE.md">Verification</a>
+<a href="../../experiments/METHODS.md">Methods</a><a href="../evidence/panels.json">Decision data</a></nav>
+<label>Find a plot by name or topic<input id="find" type="search" placeholder="Try status, command or motion"></label>
+<output id="count" aria-live="polite"></output></header>''']
     sections=sorted(set(t['section'] for t in items))
     index.append('<nav>'+''.join(f'<a href="#s{i}">{s}</a> ' for i,s in enumerate(sections))+'</nav>')
     for i,s in enumerate(sections):
@@ -190,13 +197,35 @@ Open a panel for its full resolution image or use the measurements link to inspe
             link=f'<a href="{n}.json">Measurements</a> <a href="{n}.html">Paired view</a>' if t['metrics'] else 'Stimuli only'
             index.append(f'<article><a href="{n}.png"><img loading="lazy" alt="{n}" src="{n}.png"></a><h3>{n}</h3>{link}</article>')
         index.append('</main>')
-    index.append('</html>')
+    index.append("""<script>
+const field=document.querySelector('#find'), rows=Array.from(document.querySelectorAll('article'))
+function filter(){
+ const words=field.value.toLowerCase().split(/[\\s-]+/).filter(Boolean)
+ let count=0
+ for(const item of rows){
+  const heading=item.parentElement.previousElementSibling
+  const text=(heading.textContent+' '+item.querySelector('h3').textContent).toLowerCase()
+  item.hidden=!words.every(word=>text.includes(word))
+  if(!item.hidden)count++
+ }
+ document.querySelectorAll('main').forEach(main=>{
+  main.previousElementSibling.hidden=main.hidden=!main.querySelector('article:not([hidden])')
+ })
+ document.querySelector('#count').textContent=count+' of '+rows.length+' images'
+}
+field.addEventListener('input',filter)
+filter()
+</script></html>""")
     write(OUT/'figures.json',items)
-    (WORK/'figures/index.html').write_text('\n'.join(index))
+    p=WORK/'figures/index.html'
+    data='\n'.join(index)
+    if not p.is_file() or p.read_text()!=data:
+        if (OUT/'evidence.sha256').exists():raise ValueError('Changed sealed gallery')
+        p.write_text(data)
     print('Verified',len(paired),'PNG, JSON and HTML sets, plus one standalone stimulus sheet')
 def sources():
     # Explicit inclusion. Never traverse work/referee, environment files, credentials or unrelated directories.
-    trees=['audit','runs','smoke','guard','trace','scenes','relay','plans','programs','desktop','repair','replication','figures']
+    trees=['audit','sdk','bridge-incomplete','runs','smoke','guard','trace','scenes','relay','plans','programs','desktop','repair','replication','figures']
     for base in [WORK/d for d in trees]+sorted(WORK.glob('lab-*')):
         assert base.is_dir() and not base.is_symlink()
         for p in sorted(base.rglob('*')):
@@ -204,15 +233,20 @@ def sources():
             if p.is_file():yield p
     for ext in ('.json','.npz','.hash'):
         yield from sorted(WORK.glob('*'+ext))
-    for p in ['decision.json','figures.json','panels.json']:
-        if (OUT/p).exists():yield OUT/p
+    for name in ['precision_alts.py','explore_precision.py','qtlib/sums']:
+        yield WORK/name
+    for name in ['study.tar','first-study.tar','keypatch.tar','programs.tar','prefix/study.tar']:
+        yield WORK/'build'/name
+    for p in ['decision.json','figures.json','panels.json','replay.json','requests.json','programs.json','tests.json','rebuild.json']:
+        yield OUT/p
 def manifest(check=False):
     rows=[];size=0
     for path in sources():
         assert not path.is_symlink() and path.is_relative_to(WORK) and 'referee' not in path.parts
-        rows.append(digest(path)+'  '+str(path)+'\n')
+        rows.append(digest(path)+'  '+str(path.relative_to(WORK.parent))+'\n')
         size+=path.stat().st_size
     dst=OUT/'evidence.sha256'
+    assert rows and len(rows)==len(set(rows))
     if check:
         assert dst.read_text()==''.join(rows),'Mismatch in private evidence manifest'
     else:
