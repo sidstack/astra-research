@@ -52,7 +52,7 @@ def pairwise(g,f,A,W,parts):
     val=mu('weight')*np.einsum('thd,hd->th',diff('value'),signedX)
     factor=np.stack([parts@addr,parts@val])
     scalars=dict(gate=gated,norm=rms,injection=injection,address=float(addr.sum()),value=float(val.sum()),
-            scan=signal-factor.sum(),quant=head_score.sum()-raw,proj=projected-head_score.sum(),rounding=change-injection-projected)
+            scan=signal-factor.sum(),quant=float(head_score.sum())-raw,proj=projected-float(head_score.sum()),rounding=change-injection-projected)
     assert abs(change-sum(scalars.values()))<.001
     return dict(score=change,head=head_score.tolist(),factors=scalars,by_location=factor.tolist(),
                 gate_heads=(precode*w*mu('x')*mu('scale')*diff('wave')).sum(1).tolist(),

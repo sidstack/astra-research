@@ -7,6 +7,7 @@ keys+=[f'blk.{i}.attn_hc_inject.weight' for i in (23,31,35,39)]
 keys+=['blk.31.attn_q_norm.weight']
 if len(sys.argv)>1 and sys.argv[1]=='recurrent':keys=[f'blk.{i}.ssm_out.weight' for i in (36,37,38)]
 if len(sys.argv)>1 and sys.argv[1]=='vision':keys=[k for k in p.entries if k.startswith('v.merger.') or k in ('v.pos.weight','v.patch.weight')]
+if len(sys.argv)>1 and sys.argv[1]=="key":keys=["blk.23.attn_k.weight","blk.23.attn_k_norm.weight"]
 for k in keys:
     off,n,shape,enc,dtype=p.entries[k]
     raw=p.read(off,n)
