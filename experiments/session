@@ -58,7 +58,17 @@ model=$(awk '/^  qwen4/{sub(/:$/,"",$1); print $1}' "$out/engine.yaml")
 [[ "$model" =~ ^qwen4-[a-z0-9-]+$ ]]
 binary=$(serve 'sha256sum /opt/radiance/bin/radiance'|cut -d' ' -f1)
 [[ "$binary" == 0a70734e3b4e70f4b244288808761773134d30344770a0661360d282e09f522b ]]
-digest=$(editor python -c 'from exporter import filehash;import sys;print(filehash(open(sys.argv[1],"rb")))' "$path")
+digest=$(editor python -c '
+import hashlib,os,sys
+with open(sys.argv[1],"rb") as f:
+    total=os.fstat(f.fileno()).st_size
+    h=hashlib.sha256()
+    while buf:=f.read(8<<20):
+        h.update(buf)
+        if f.tell()%(4<<30)==0:
+            print("SHA verification",sys.argv[2],f.tell(),"/",total,file=sys.stderr,flush=True)
+    assert f.tell()==total
+    print(h.hexdigest())' "$path" "$tag")
 [[ "$digest" =~ ^[0-9a-f]{64}$ ]]
 case "$arm" in
   pi|noop) [[ $digest == "$(awk '/\/pi\//{print $1}' work/audit/digest)" ]];;
