@@ -19,7 +19,7 @@ def relay(name,job,args):
             data=json.loads(line)
             if not data:break
             if not iso:assert status()==[(ID,'ready')]
-            if job=='referee':setup(data,mode)
+            if job in ('referee','repair'):setup(data,mode)
             text=data['text']
             if 'png' in data:
                 text=[dict(type='text',text=text),dict(type='image_url',image_url=dict(url='data:image/png;base64,'+data['png']))]
@@ -37,7 +37,7 @@ def relay(name,job,args):
                     server=result.get('system_fingerprint'),calls=m.get('tool_calls'),logprobs=c.get('logprobs'))
             except (OSError,TimeoutError) as e:
                 reply=dict(answer='',finish='transport',error=type(e).__name__,code=getattr(e,'code',None))
-            if job=="referee":normalize(reply,mode)
+            if job in ('referee','repair'):normalize(reply,mode)
             reply.update(request=sha(body),ms=round((time.monotonic()-t)*1000,2))
             log.write(json.dumps(dict(request=reply['request'],limit=data['limit'],ms=reply['ms'],finish=reply['finish'],usage=reply.get('usage'),code=reply.get('code')))+'\n');log.flush()
             p.stdin.write(json.dumps(reply)+'\n');p.stdin.flush()
