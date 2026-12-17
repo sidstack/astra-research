@@ -1,5 +1,7 @@
 # Astra Lab
 
+**17 December 2026 · Keep stock Pi.** [Coordinate interference and static weight edits](studies/coordinate-interference/README.md) · [Astra04](studies/astra04/README.md) · [Astra03.5](studies/astra03.5/README.md) · [Deferred research](studies/FOLLOWUP.md)
+
 **[Astra05 · Programming a spatial rotation into Qwen4](studies/astra05/README.md)** · [Visual brief](studies/astra05/BRIEF.pdf) · [Scores](studies/astra05/RESULTS.md) · [Archive index](ARCHIVE.md)
 
 The original Astra03 workspace instructions follow. The study directories contain archived research.

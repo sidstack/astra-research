@@ -1,0 +1,11 @@
+panel,arm,stop,early,balanced_accuracy_pct,auc
+04A,pi,27,52,82.031,0.91345
+04A,repeat,26,47,81.445,0.9209
+04A,base,30,61,84.961,0.92969
+04A,swap_early,31,53,88.086,0.92871
+04A,swap_late,28,55,83.008,0.89575
+fast,pi,26,57,79.492,0.90576
+fast,sham,26,51,80.664,0.9082
+fast,bound,24,52,77.344,0.89636
+fast,amp,31,57,87.305,0.9325
+fast,repeat,25,53,78.711,0.8877
