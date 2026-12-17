@@ -1,0 +1,746 @@
+{
+  "transfer": {
+    "images": 256,
+    "scores": {
+      "pi": [
+        238,
+        81
+      ],
+      "swirt": [
+        240,
+        82
+      ],
+      "zero53": [
+        240,
+        82
+      ],
+      "base": [
+        238,
+        83
+      ],
+      "swicore": [
+        240,
+        82
+      ],
+      "sham": [
+        235,
+        81
+      ],
+      "multiply23": [
+        260,
+        95
+      ]
+    },
+    "changes": {
+      "pi": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            88,
+            8,
+            3
+          ],
+          [
+            3,
+            54,
+            19
+          ],
+          [
+            0,
+            8,
+            73
+          ]
+        ],
+        "new_pairs": 22,
+        "lost_pairs": 8
+      },
+      "swirt": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            85,
+            10,
+            3
+          ],
+          [
+            5,
+            53,
+            18
+          ],
+          [
+            1,
+            7,
+            74
+          ]
+        ],
+        "new_pairs": 21,
+        "lost_pairs": 8
+      },
+      "zero53": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            85,
+            10,
+            3
+          ],
+          [
+            5,
+            53,
+            18
+          ],
+          [
+            1,
+            7,
+            74
+          ]
+        ],
+        "new_pairs": 21,
+        "lost_pairs": 8
+      },
+      "base": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            86,
+            10,
+            5
+          ],
+          [
+            4,
+            50,
+            18
+          ],
+          [
+            1,
+            10,
+            72
+          ]
+        ],
+        "new_pairs": 23,
+        "lost_pairs": 11
+      },
+      "swicore": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            85,
+            10,
+            3
+          ],
+          [
+            6,
+            53,
+            17
+          ],
+          [
+            0,
+            7,
+            75
+          ]
+        ],
+        "new_pairs": 20,
+        "lost_pairs": 7
+      },
+      "sham": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            86,
+            11,
+            5
+          ],
+          [
+            4,
+            53,
+            16
+          ],
+          [
+            1,
+            6,
+            74
+          ]
+        ],
+        "new_pairs": 21,
+        "lost_pairs": 7
+      },
+      "multiply23": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            91,
+            0,
+            0
+          ],
+          [
+            0,
+            70,
+            0
+          ],
+          [
+            0,
+            0,
+            95
+          ]
+        ],
+        "new_pairs": 0,
+        "lost_pairs": 0
+      }
+    },
+    "new_over_both_parents": 19,
+    "lost_from_both_parents": 7,
+    "exclusive_edited": 16,
+    "lost_from_all": 4
+  },
+  "replicate": {
+    "images": 192,
+    "scores": {
+      "pi": [
+        185,
+        64
+      ],
+      "swirt": [
+        184,
+        66
+      ],
+      "zero53": [
+        184,
+        66
+      ],
+      "base": [
+        192,
+        70
+      ],
+      "swicore": [
+        184,
+        66
+      ],
+      "sham": [
+        182,
+        65
+      ],
+      "multiply23": [
+        179,
+        54
+      ]
+    },
+    "changes": {
+      "pi": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            53,
+            18,
+            0
+          ],
+          [
+            10,
+            41,
+            6
+          ],
+          [
+            4,
+            12,
+            48
+          ]
+        ],
+        "new_pairs": 6,
+        "lost_pairs": 16
+      },
+      "swirt": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            59,
+            15,
+            0
+          ],
+          [
+            8,
+            43,
+            1
+          ],
+          [
+            0,
+            13,
+            53
+          ]
+        ],
+        "new_pairs": 1,
+        "lost_pairs": 13
+      },
+      "zero53": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            59,
+            15,
+            0
+          ],
+          [
+            8,
+            43,
+            1
+          ],
+          [
+            0,
+            13,
+            53
+          ]
+        ],
+        "new_pairs": 1,
+        "lost_pairs": 13
+      },
+      "base": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            54,
+            16,
+            0
+          ],
+          [
+            10,
+            40,
+            2
+          ],
+          [
+            3,
+            15,
+            52
+          ]
+        ],
+        "new_pairs": 2,
+        "lost_pairs": 18
+      },
+      "swicore": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            60,
+            14,
+            0
+          ],
+          [
+            7,
+            44,
+            1
+          ],
+          [
+            0,
+            13,
+            53
+          ]
+        ],
+        "new_pairs": 1,
+        "lost_pairs": 13
+      },
+      "sham": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            59,
+            16,
+            0
+          ],
+          [
+            7,
+            42,
+            3
+          ],
+          [
+            1,
+            13,
+            51
+          ]
+        ],
+        "new_pairs": 3,
+        "lost_pairs": 14
+      },
+      "multiply23": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            67,
+            0,
+            0
+          ],
+          [
+            0,
+            71,
+            0
+          ],
+          [
+            0,
+            0,
+            54
+          ]
+        ],
+        "new_pairs": 0,
+        "lost_pairs": 0
+      }
+    },
+    "new_over_both_parents": 1,
+    "lost_from_both_parents": 13,
+    "exclusive_edited": 0,
+    "lost_from_all": 8
+  },
+  "novelbind": {
+    "images": 192,
+    "scores": {
+      "pi": [
+        179,
+        27
+      ],
+      "swirt": [
+        173,
+        27
+      ],
+      "zero53": [
+        173,
+        27
+      ],
+      "base": [
+        179,
+        31
+      ],
+      "swicore": [
+        174,
+        28
+      ],
+      "sham": [
+        165,
+        25
+      ],
+      "multiply23": [
+        174,
+        26
+      ]
+    },
+    "changes": {
+      "pi": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            24,
+            13,
+            3
+          ],
+          [
+            19,
+            97,
+            9
+          ],
+          [
+            1,
+            12,
+            14
+          ]
+        ],
+        "new_pairs": 12,
+        "lost_pairs": 13
+      },
+      "swirt": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            30,
+            13,
+            3
+          ],
+          [
+            13,
+            95,
+            11
+          ],
+          [
+            1,
+            14,
+            12
+          ]
+        ],
+        "new_pairs": 14,
+        "lost_pairs": 15
+      },
+      "zero53": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            30,
+            13,
+            3
+          ],
+          [
+            13,
+            95,
+            11
+          ],
+          [
+            1,
+            14,
+            12
+          ]
+        ],
+        "new_pairs": 14,
+        "lost_pairs": 15
+      },
+      "base": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            26,
+            15,
+            3
+          ],
+          [
+            13,
+            95,
+            9
+          ],
+          [
+            5,
+            12,
+            14
+          ]
+        ],
+        "new_pairs": 12,
+        "lost_pairs": 17
+      },
+      "swicore": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            30,
+            14,
+            2
+          ],
+          [
+            13,
+            93,
+            12
+          ],
+          [
+            1,
+            15,
+            12
+          ]
+        ],
+        "new_pairs": 14,
+        "lost_pairs": 16
+      },
+      "sham": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            34,
+            14,
+            4
+          ],
+          [
+            9,
+            97,
+            9
+          ],
+          [
+            1,
+            11,
+            13
+          ]
+        ],
+        "new_pairs": 13,
+        "lost_pairs": 12
+      },
+      "multiply23": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            44,
+            0,
+            0
+          ],
+          [
+            0,
+            122,
+            0
+          ],
+          [
+            0,
+            0,
+            26
+          ]
+        ],
+        "new_pairs": 0,
+        "lost_pairs": 0
+      }
+    },
+    "new_over_both_parents": 9,
+    "lost_from_both_parents": 8,
+    "exclusive_edited": 6,
+    "lost_from_all": 7
+  },
+  "repeatbind": {
+    "images": 128,
+    "scores": {
+      "pi": [
+        99,
+        11
+      ],
+      "swirt": [
+        109,
+        17
+      ],
+      "zero53": [
+        109,
+        17
+      ],
+      "base": [
+        105,
+        13
+      ],
+      "swicore": [
+        110,
+        18
+      ],
+      "sham": [
+        108,
+        16
+      ],
+      "multiply23": [
+        105,
+        8
+      ]
+    },
+    "changes": {
+      "pi": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            23,
+            16,
+            1
+          ],
+          [
+            8,
+            66,
+            3
+          ],
+          [
+            0,
+            7,
+            4
+          ]
+        ],
+        "new_pairs": 4,
+        "lost_pairs": 7
+      },
+      "swirt": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            26,
+            10,
+            0
+          ],
+          [
+            5,
+            67,
+            3
+          ],
+          [
+            0,
+            12,
+            5
+          ]
+        ],
+        "new_pairs": 3,
+        "lost_pairs": 12
+      },
+      "zero53": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            26,
+            10,
+            0
+          ],
+          [
+            5,
+            67,
+            3
+          ],
+          [
+            0,
+            12,
+            5
+          ]
+        ],
+        "new_pairs": 3,
+        "lost_pairs": 12
+      },
+      "base": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            24,
+            12,
+            0
+          ],
+          [
+            6,
+            69,
+            4
+          ],
+          [
+            1,
+            8,
+            4
+          ]
+        ],
+        "new_pairs": 4,
+        "lost_pairs": 9
+      },
+      "swicore": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            25,
+            11,
+            0
+          ],
+          [
+            6,
+            66,
+            2
+          ],
+          [
+            0,
+            12,
+            6
+          ]
+        ],
+        "new_pairs": 2,
+        "lost_pairs": 12
+      },
+      "sham": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            25,
+            11,
+            0
+          ],
+          [
+            6,
+            68,
+            2
+          ],
+          [
+            0,
+            10,
+            6
+          ]
+        ],
+        "new_pairs": 2,
+        "lost_pairs": 10
+      },
+      "multiply23": {
+        "matrix_rows_reference_columns_edited_0_1_2": [
+          [
+            31,
+            0,
+            0
+          ],
+          [
+            0,
+            89,
+            0
+          ],
+          [
+            0,
+            0,
+            8
+          ]
+        ],
+        "new_pairs": 0,
+        "lost_pairs": 0
+      }
+    },
+    "new_over_both_parents": 2,
+    "lost_from_both_parents": 5,
+    "exclusive_edited": 1,
+    "lost_from_all": 3
+  }
+}

@@ -1,5 +1,9 @@
 # Astra Lab
 
+**[Astra05 · Programming a spatial rotation into Qwen4](studies/astra05/README.md)** · [Visual brief](studies/astra05/BRIEF.pdf) · [Scores](studies/astra05/RESULTS.md) · [Archive index](ARCHIVE.md)
+
+The original Astra03 workspace instructions follow. The study directories contain archived research.
+
 An independent computer-use research workspace. The task is in PROMPT.md. Use the navigation below before collecting measurements.
 
 ## First commands in the NAB6 Paseo shell

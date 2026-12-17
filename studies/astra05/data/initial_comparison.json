@@ -1,0 +1,110 @@
+{
+  "metrics": {
+    "transfer": {
+      "contrasts": {
+        "pi": {
+          "n": 512,
+          "test": 260,
+          "base": 238,
+          "won": 39,
+          "lost": 17,
+          "accuracy": {
+            "delta": 0.04296875,
+            "lower": 0.017578125,
+            "upper": 0.068359375,
+            "n": 64,
+            "cases": 512,
+            "positive": 9991,
+            "draws": 10000,
+            "seed": 50517
+          }
+        },
+        "swirt": {
+          "n": 512,
+          "test": 260,
+          "base": 240,
+          "won": 37,
+          "lost": 17,
+          "accuracy": {
+            "delta": 0.0390625,
+            "lower": 0.013671875,
+            "upper": 0.0625,
+            "n": 64,
+            "cases": 512,
+            "positive": 9980,
+            "draws": 10000,
+            "seed": 50517
+          }
+        },
+        "zero53": {
+          "n": 512,
+          "test": 260,
+          "base": 240,
+          "won": 37,
+          "lost": 17,
+          "accuracy": {
+            "delta": 0.0390625,
+            "lower": 0.013671875,
+            "upper": 0.0625,
+            "n": 64,
+            "cases": 512,
+            "positive": 9980,
+            "draws": 10000,
+            "seed": 50517
+          }
+        },
+        "base": {
+          "n": 512,
+          "test": 260,
+          "base": 238,
+          "won": 44,
+          "lost": 22,
+          "accuracy": {
+            "delta": 0.04296875,
+            "lower": 0.017578125,
+            "upper": 0.068359375,
+            "n": 64,
+            "cases": 512,
+            "positive": 9992,
+            "draws": 10000,
+            "seed": 50517
+          }
+        },
+        "swicore": {
+          "n": 512,
+          "test": 260,
+          "base": 240,
+          "won": 36,
+          "lost": 16,
+          "accuracy": {
+            "delta": 0.0390625,
+            "lower": 0.017578125,
+            "upper": 0.060546875,
+            "n": 64,
+            "cases": 512,
+            "positive": 9994,
+            "draws": 10000,
+            "seed": 50517
+          }
+        },
+        "sham": {
+          "n": 512,
+          "test": 260,
+          "base": 235,
+          "won": 39,
+          "lost": 14,
+          "accuracy": {
+            "delta": 0.048828125,
+            "lower": 0.0234375,
+            "upper": 0.07421875,
+            "n": 64,
+            "cases": 512,
+            "positive": 9999,
+            "draws": 10000,
+            "seed": 50517
+          }
+        }
+      }
+    }
+  }
+}
